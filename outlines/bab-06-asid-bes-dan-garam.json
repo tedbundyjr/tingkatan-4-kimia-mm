@@ -1,0 +1,778 @@
+{
+  "chapter": 6,
+  "slug": "bab-06-asid-bes-dan-garam",
+  "title": "Asid, Bes dan Garam",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 6: ASID, BES DAN GARAM",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "6.1",
+      "title": "Peranan Air dalam Menunjukkan Keasidan dan Kealkalian",
+      "subtopics": [
+        {
+          "code": "6.1.1",
+          "title": "Mendefinisikan asid dan alkali",
+          "nodes": [
+            "Asid mengion di dalam air untuk menghasilkan ion hidrogen, H⁺ (teori Arrhenius)",
+            "HCl(ak) → H⁺(ak) + Cl⁻(ak); HNO₃(ak) → H⁺(ak) + NO₃⁻(ak)",
+            "Ion hidrogen, H⁺ berpadu dengan molekul air membentuk ion hidroksonium, H₃O⁺",
+            "H₃O⁺ ialah ion sebenar dalam larutan; H⁺ digunakan untuk memudahkan penerangan",
+            "Alkali: bahan kimia yang mengion di dalam air menghasilkan ion hidroksida, OH⁻",
+            "Bes: bahan yang bertindak balas dengan asid menghasilkan garam dan air sahaja",
+            "Oksida logam (MgO) dan hidroksida logam (Ca(OH)₂) ialah bes",
+            "Bes yang larut di dalam air dipanggil alkali; NaOH(ak) → Na⁺(ak) + OH⁻(ak)",
+            "NH₃(ak) + H₂O(ce) ⇌ NH₄⁺(ak) + OH⁻(ak) — pengionan separa, ammonia akueus ialah alkali",
+            "Ubat gigi beralkali meneutralkan asid pada gigi; cuka berasid digunakan menjeruk cili"
+          ]
+        },
+        {
+          "code": "6.1.2",
+          "title": "Menyatakan maksud kebesan asid",
+          "nodes": [
+            "Kebesan asid: bilangan ion hidrogen, H⁺ yang boleh dihasilkan oleh satu molekul asid yang mengion",
+            "Asid monoprotik menghasilkan 1 ion H⁺ per molekul asid, contoh asid hidroklorik, HCl",
+            "Asid diprotik menghasilkan 2 ion H⁺ per molekul asid, contoh asid sulfurik, H₂SO₄",
+            "Asid triprotik menghasilkan 3 ion H⁺ per molekul asid, contoh asid fosforik, H₃PO₄",
+            "Asid karbonik, H₂CO₃ menghasilkan 2 ion H⁺ per molekul, maka asid diprotik",
+            "Asid formik, HCOOH menghasilkan 1 ion H⁺ per molekul, maka asid monoprotik",
+            "Asid formik, HCOOH digunakan dalam penggumpalan lateks",
+            "Rajah 6.3: HCl (1 ion H⁺), H₂SO₄ (2 ion H⁺) dan H₃PO₄ (3 ion H⁺) mengikut kebesan asid"
+          ]
+        },
+        {
+          "code": "6.1.3",
+          "title": "Mengeksperimen untuk mengkaji peranan air dalam menunjukkan sifat asid dan alkali",
+          "nodes": [
+            "Aktiviti 6.1: mengkaji peranan air dalam menunjukkan sifat keasidan",
+            "Pernyataan masalah: adakah air diperlukan untuk membolehkan asid menunjukkan sifat keasidan?",
+            "Hipotesis: air diperlukan oleh asid untuk menunjukkan sifat keasidan",
+            "Pemboleh ubah: kehadiran air (dimanipulasikan), perubahan warna litmus biru (bergerak balas), jenis asid (dimalarkan)",
+            "Bahan: pepejal asid oksalik C₂H₂O₄, air suling dan kertas litmus biru; radas tabung uji",
+            "Langkah: masukkan pepejal asid oksalik dan litmus biru kering, kemudian tambah 2.0 cm³ air suling",
+            "Tanpa air: litmus biru tidak berubah warna; dengan air: litmus biru lembap bertukar merah",
+            "Kesimpulan: asid hanya menunjukkan sifat keasidannya dengan kehadiran air",
+            "Tanpa air, pepejal asid wujud sebagai molekul — ion hidrogen, H⁺ tidak hadir",
+            "Eksperimen alkali: pelet NaOH dengan litmus merah kering tidak berubah; larutan NaOH → litmus biru",
+            "Tanpa air, ion OH⁻ terikat dalam struktur kekisinya; apabila larut, OH⁻ bergerak bebas",
+            "Gas NH₃ tanpa air hanya wujud sebagai molekul; dengan air mengion menghasilkan ion OH⁻"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.2",
+      "title": "Nilai pH",
+      "subtopics": [
+        {
+          "code": "6.2.1",
+          "title": "Menyatakan maksud pH dan kegunaannya",
+          "nodes": [
+            "Skala pH dengan julat 0 hingga 14 menunjukkan keasidan dan kealkalian larutan akueus",
+            "Larutan pH kurang daripada 7 berasid; pH lebih daripada 7 beralkali; pH 7 neutral",
+            "Semakin berasid semakin rendah nilai pH; semakin beralkali semakin tinggi nilai pH",
+            "pH ialah pengukuran logaritma ke atas kepekatan ion hidrogen dalam larutan akueus",
+            "pH = −log [H⁺], yang mana log ialah logaritma asas 10 dan [H⁺] dalam unit mol dm⁻³",
+            "Penunjuk semesta, meter pH atau kertas pH lazim digunakan untuk menentukan nilai pH",
+            "Kegunaan: ikan badut memerlukan air akuarium dengan nilai pH antara 8.0 hingga 8.3",
+            "Aktiviti 6.2: ukur pH air sabun, teh tarik, jus limau, air kopi, air paip dan minuman berkarbonat",
+            "Aktiviti 6.2: sediakan penunjuk pH dengan kubis ungu dan gunakan untuk mengukur nilai pH bahan"
+          ]
+        },
+        {
+          "code": "6.2.2",
+          "title": "Menghitung nilai pH asid dan alkali",
+          "nodes": [
+            "pH = −log [H⁺]: HNO₃ dengan [H⁺] 0.5 mol dm⁻³ → pH = −(−0.301) = 0.3",
+            "Terbalik: [H⁺] = 10⁻ᵖᴴ; pH 2.0 → [H⁺] = 10⁻² = 0.01 mol dm⁻³ (asid hidroklorik)",
+            "pOH = −log [OH⁻]: NaOH dengan [OH⁻] 0.1 mol dm⁻³ → pOH = −(−1) = 1.0",
+            "Hasil tambah nilai pH dan pOH ialah 14, maka pH = 14 − pOH",
+            "KOH dengan [OH⁻] 0.01 mol dm⁻³ → pOH 2.0 → pH = 14.0 − 2.0 = 12.0",
+            "LiOH dengan pH 12.0 → pOH = 2.0 → [OH⁻] = 10⁻² = 0.01 mol dm⁻³",
+            "Bilangan titik perpuluhan nilai pH berkait dengan angka bererti nilai kepekatan yang diberi",
+            "Jika kepekatan mempunyai 2 angka bererti, nilai pH perlu dibundarkan kepada 2 titik perpuluhan"
+          ]
+        },
+        {
+          "code": "6.2.3",
+          "title": "Mengeksperimen untuk mengkaji hubungan nilai pH dengan kepekatan ion hidrogen dan kepekatan ion hidroksida",
+          "nodes": [
+            "Eksperimen 6.3: mengkaji hubungan kepekatan ion hidrogen, H⁺ dengan nilai pH asid",
+            "Hipotesis: semakin tinggi kepekatan ion hidrogen, H⁺, semakin rendah nilai pH asid",
+            "Pemboleh ubah: kepekatan H⁺ (dimanipulasikan), nilai pH (bergerak balas), jenis asid (dimalarkan)",
+            "Bahan: HCl 0.1, 0.01 dan 0.001 mol dm⁻³; radas bikar 100 cm³ dan meter pH",
+            "Prosedur: tuangkan 20.0 cm³ setiap asid ke tiga bikar berasingan dan ukur pH dengan meter pH",
+            "Apabila kepekatan HCl berkurang, kepekatan H⁺ berkurang dan nilai pH bertambah",
+            "Eksperimen 6.4: larutan NaOH 0.1, 0.01 dan 0.001 mol dm³ untuk kaji [OH⁻] dengan pH",
+            "Apabila kepekatan NaOH berkurang, kepekatan OH⁻ berkurang dan nilai pH berkurang",
+            "Hubungan asid: kepekatan H⁺ bertambah → nilai pH berkurang → keasidan bertambah",
+            "Hubungan alkali: kepekatan OH⁻ bertambah → nilai pH bertambah → kealkalian bertambah"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.3",
+      "title": "Kekuatan Asid dan Alkali",
+      "subtopics": [
+        {
+          "code": "6.3.1",
+          "title": "Mendefinisi asid kuat, asid lemah, alkali kuat dan alkali lemah",
+          "nodes": [
+            "Kekuatan asid bergantung kepada darjah penceraian atau pengionan asid di dalam air",
+            "Asid kuat: asid yang mengion lengkap di dalam air menghasilkan kepekatan H⁺ yang tinggi",
+            "HCl mengion lengkap — tiada molekul HCl wujud, hanya ion H⁺ dan ion Cl⁻ dalam larutan",
+            "Ion H⁺ daripada asid berpadu dengan molekul air membentuk H₃O⁺ melalui ikatan datif",
+            "Asid lemah: asid yang mengion separa di dalam air menghasilkan kepekatan H⁺ yang rendah",
+            "Asid etanoik CH₃COOH mengion separa; darjah penceraian 1.54% (1 daripada 100 molekul mengion)",
+            "CH₃COOH(ak) ⇌ H⁺(ak) + CH₃COO⁻(ak) — anak panah berbalik menunjukkan ion bergabung semula",
+            "Alkali kuat: mengion lengkap menghasilkan kepekatan OH⁻ yang tinggi; NaOH(ak) → Na⁺(ak) + OH⁻(ak)",
+            "Alkali lemah: mengion separa menghasilkan kepekatan OH⁻ yang rendah; ammonia mengion 1.3%"
+          ]
+        },
+        {
+          "code": "6.3.2",
+          "title": "Menerangkan kekuatan asid dan alkali berdasarkan darjah penceraian di dalam air",
+          "nodes": [
+            "Semakin tinggi darjah penceraian, semakin banyak ion H⁺ atau OH⁻, semakin kuat asid atau alkali",
+            "HCl ialah asid kuat dan CH₃COOH asid lemah; kedua-duanya ialah asid monoprotik",
+            "Natrium hidroksida, NaOH ialah alkali kuat; larutan ammonia, NH₃ ialah alkali lemah",
+            "NH₃ yang sama kepekatan dengan KOH mempunyai nilai pH lebih rendah kerana mengion separa",
+            "Nilai pH HNO₃ 0.1 mol dm⁻³ berbeza dengan pH asid oksalik H₂C₂O₄ 0.1 mol dm⁻³",
+            "Asid kuat mengion sepenuhnya manakala asid lemah hanya sebahagian molekul mengion",
+            "Aktiviti simulasi: ubah pelaras kekuatan asid dan perhatikan darjah penceraian serta bilangan ion",
+            "Hubung kaitkan kepekatan ion H⁺ dan OH⁻ dengan darjah penceraian asid dan alkali"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.4",
+      "title": "Sifat-sifat Kimia Asid dan Alkali",
+      "subtopics": [
+        {
+          "code": "6.4.1",
+          "title": "Merumuskan sifat kimia asid (asid dan bes, asid dan logam reaktif, asid dan karbonat logam)",
+          "nodes": [
+            "Sifat fizik asid: berasa masam, litmus biru lembap bertukar merah dan pH kurang daripada 7",
+            "Sifat kimia asid merujuk kepada tindak balas antara asid dengan bahan lain (Aktiviti 6.4)",
+            "Asid + bes → garam + air: H₂SO₄ + CuO → CuSO₄ + H₂O (warna larutan biru)",
+            "Asid + logam reaktif → garam + gas hidrogen: 2HCl + Zn → ZnCl₂ + H₂",
+            "Gas hidrogen, H₂ dikenal pasti dengan menyalakan kayu uji di mulut tabung uji",
+            "Asid + karbonat logam → garam + air + karbon dioksida: 2HNO₃ + CaCO₃ → Ca(NO₃)₂ + H₂O + CO₂",
+            "Gas karbon dioksida dikenal pasti apabila air kapur menjadi keruh",
+            "Bahan ditambah sedikit demi sedikit sambil dikacau dengan rod kaca dalam bikar",
+            "Bahan berlebihan (CuO, marmar, zink) dituras supaya asid habis bertindak balas",
+            "Prosedur hablur: panaskan → turas → sejat hingga 1/3 → sejukkan → turas → bilas → keringkan",
+            "Hablur dibilas dengan sedikit air suling dan dikeringkan antara kertas turas",
+            "Persamaan perkataan: asid + bes → garam + air; asid + logam reaktif → garam + gas hidrogen"
+          ]
+        },
+        {
+          "code": "6.4.2",
+          "title": "Merumuskan sifat kimia alkali (alkali dan asid, alkali dan ion logam, alkali dan garam ammonium)",
+          "nodes": [
+            "Sifat kimia alkali boleh ditentukan melalui Aktiviti 6.5",
+            "Alkali + asid → garam + air: 20.0 cm³ NaOH 1.0 mol dm⁻³ + asid benzoik → hablur garam",
+            "Alkali + garam ammonium → garam + air + gas ammonia: KOH + NH₄Cl → KCl + H₂O + NH₃",
+            "Gas ammonia dikenal pasti dengan kertas litmus merah lembap bertukar biru",
+            "Alkali + ion logam → mendakan hidroksida logam tak terlarutkan + kation daripada alkali",
+            "2NaOH + Mg²⁺ → Mg(OH)₂(p) + 2Na⁺ — mendakan putih magnesium hidroksida",
+            "Penambahan NaOH kepada larutan CuSO₄ membentuk mendakan hidroksida kuprum(II) biru",
+            "2KOH + H₂SO₄ → K₂SO₄ + 2H₂O — contoh tindak balas alkali dengan asid",
+            "Jadual 6.3 merumuskan sifat kimia asid dan alkali beserta contoh persamaan kimia",
+            "Persamaan perkataan: alkali + asid → garam + air; alkali + ion logam → mendakan + kation"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.5",
+      "title": "Kepekatan Larutan Akueus",
+      "subtopics": [
+        {
+          "code": "6.5.1",
+          "title": "Menyatakan maksud kepekatan larutan akueus",
+          "nodes": [
+            "Kepekatan: ukuran yang menunjukkan kuantiti zat terlarut dalam seunit isi padu larutan (1 dm³)",
+            "Semakin banyak zat terlarut, semakin tinggi kepekatan larutan itu",
+            "Kuantiti zat terlarut boleh diukur dalam gram atau mol, maka kepekatan dalam g dm⁻³ dan mol dm⁻³",
+            "Kepekatan (g dm⁻³) = jisim zat terlarut (g) ÷ isi padu larutan (dm³)",
+            "Kepekatan (mol dm⁻³) = bilangan mol zat terlarut (mol) ÷ isi padu larutan (dm³)",
+            "Kepekatan dalam mol dm⁻³ dikenali sebagai kemolaran; unit mol dm⁻³ atau molar (M)",
+            "Mol ialah unit untuk mengukur jisim zat; molar ialah bilangan mol zat dalam isi padu larutan",
+            "Kemolaran = jisim zat terlarut ÷ (jisim molar × isi padu larutan)",
+            "Isi padu dalam unit cm³ perlu ditukar kepada dm³ dengan membahagikan nilai isi padu dengan 1000"
+          ]
+        },
+        {
+          "code": "6.5.2",
+          "title": "Menyelesaikan masalah numerikal berkaitan dengan kepekatan larutan",
+          "nodes": [
+            "40 g CuSO₄ dalam 20 dm³ larutan → kepekatan = 40 ÷ 20 = 2 g dm⁻³",
+            "18 g NaOH dalam 750 cm³ → 750 ÷ 1000 = 0.75 dm³, maka kepekatan 24 g dm⁻³",
+            "10 mol ZnCl₂ dalam 5 dm³ larutan → kemolaran = 10 ÷ 5 = 2 mol dm⁻³",
+            "0.1 mol CaCl₂ dalam 500 cm³ → 0.1 ÷ 0.5 = 0.2 mol dm⁻³",
+            "HNO₃ 0.5 mol dm⁻³: kepekatan = 0.5 × 63 = 31.5 g dm⁻³ (jisim molar HNO₃ = 63 g mol⁻¹)",
+            "LiOH 3.6 g dm⁻³: kemolaran = 3.6 ÷ 24 = 0.15 mol dm⁻³",
+            "Bilangan mol zat terlarut, n = kemolaran × isi padu larutan (dm³) — n = MV",
+            "Jika isi padu larutan dalam unit cm³: n = MV ÷ 1000",
+            "0.5 mol dm⁻³ × 2.0 dm³ larutan KOH → 1.0 mol KOH",
+            "0.2 mol dm⁻³ × 200 cm³ ÷ 1000 → 0.04 mol plumbum(II) nitrat"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.6",
+      "title": "Larutan Piawai",
+      "subtopics": [
+        {
+          "code": "6.6.1",
+          "title": "Menyatakan maksud larutan piawai",
+          "nodes": [
+            "Kebanyakan tindak balas kimia melibatkan larutan akueus bahan tindak balas",
+            "Penyediaan larutan akueus dengan kepekatan yang tepat amat penting",
+            "Larutan piawai ialah larutan yang kepekatannya diketahui dengan tepat",
+            "Dua parameter mesti disukat dengan tepat: jisim zat terlarut dan isi padu air suling",
+            "Jisim zat terlarut ditimbang dengan penimbang elektronik; isi padu disukat dengan kelalang volumetrik",
+            "Kebanyakan bahan tindak balas di makmal disediakan sebagai larutan akueus dengan kepekatan tertentu",
+            "Contoh: mesin pembahagi sirap diisi dengan larutan gula piawai supaya mengeluarkan aras gula mengikut kehendak pembeli"
+          ]
+        },
+        {
+          "code": "6.6.2",
+          "title": "Menghuraikan penyediaan larutan piawai daripada bahan pepejal dan melalui pencairan",
+          "nodes": [
+            "Aktiviti 6.7: sediakan 250 cm³ larutan piawai Na₂CO₃ 1.0 mol dm⁻³ daripada bahan pepejal",
+            "Langkah 1: tentukan jisim Na₂CO₃ dengan rumus jisim = (M × V) ÷ 1000",
+            "Timbang jisim dengan penimbang elektronik; larutkan dengan 100.0 cm³ air suling dalam bikar",
+            "Pindahkan larutan ke kelalang volumetrik melalui corong turas; bilas bikar dan corong turas",
+            "Tambah air suling sehingga hampiri tanda senggatan, kemudian penitis hingga meniskus segaris",
+            "Tutup kelalang volumetrik dan goncangkan sambil telangkupkan beberapa kali sehingga sebati",
+            "NaOH tidak sesuai: bersifat higroskopik dan menyerap CO₂ → 2NaOH + CO₂ → Na₂CO₃ + H₂O",
+            "Jisim NaOH tidak dapat ditimbang dengan tepat, maka larutan piawai NaOH tidak dapat disediakan",
+            "Pepejal asid oksalik H₂C₂O₄·2H₂O juga boleh digunakan menyediakan larutan piawai",
+            "Na₂CO₃ bersifat alkali: CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ memberikan sifat kealkalian",
+            "Pencairan: tambah air kepada larutan stok pekat; bilangan mol zat terlarut tidak berubah",
+            "n₁ = n₂, maka M₁V₁ = M₂V₂ digunakan semasa pencairan larutan piawai",
+            "Aktiviti 6.8: sediakan 100 cm³ Na₂CO₃ 0.2 mol dm⁻³ daripada larutan stok 1.0 mol dm⁻³",
+            "Pipet dibilas dengan larutan Na₂CO₃, bukan air suling; bikar tidak sesuai untuk larutan piawai"
+          ]
+        },
+        {
+          "code": "6.6.3",
+          "title": "Menyelesaikan masalah penghitungan yang melibatkan penyediaan larutan piawai dan pencairan",
+          "nodes": [
+            "75 cm³ asid nitrik 2.0 mol dm⁻³ dicairkan dengan 25 cm³ air suling → isi padu 100 cm³",
+            "M₁V₁ = M₂V₂: (2.0)(75) = (x)(100) → x = 1.5 mol dm⁻³",
+            "HCl 2.0 mol dm⁻³ untuk 250 cm³ HCl 0.2 mol dm⁻³: V₁ = (0.2 × 250) ÷ 2.0 = 25 cm³",
+            "Isi padu larutan selepas pencairan = isi padu larutan stok + isi padu air suling yang ditambah",
+            "25 cm³ larutan stok dipipetkan ke kelalang volumetrik dan ditambah air suling sehingga tanda senggatan",
+            "Latihan: isi padu Na₂CO₃ 2.0 mol dm⁻³ untuk 50 cm³ Na₂CO₃ 0.1 mol dm⁻³",
+            "Latihan: kemolaran NaOH apabila 30 cm³ air ditambah kepada 50 cm³ NaOH 0.5 mol dm⁻³",
+            "Latihan: isi padu larutan apabila 50 cm³ NaNO₃ 1.2 mol dm⁻³ dicairkan kepada 0.5 mol dm⁻³",
+            "Latihan: 200 cm³ air ditambah kepada 50 cm³ H₂SO₄ pekat menghasilkan 0.2 mol dm⁻³ — cari kepekatan asal"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.7",
+      "title": "Peneutralan",
+      "subtopics": [
+        {
+          "code": "6.7.1",
+          "title": "Menyatakan maksud peneutralan",
+          "nodes": [
+            "Peneutralan: tindak balas antara asid dengan alkali (bes) untuk menghasilkan garam dan air sahaja",
+            "Persamaan perkataan: Asid + Alkali → Garam + Air",
+            "Contoh: HNO₃(ak) + KOH(ak) → KNO₃(ak) + H₂O(ce)",
+            "Garam dan air bersifat neutral kerana asid kehilangan keasidannya dan alkali kehilangan kealkaliannya",
+            "Tindak balas sebenar hanya melibatkan gabungan ion H⁺ daripada asid dan ion OH⁻ daripada alkali",
+            "Persamaan ion: H⁺(ak) + OH⁻(ak) → H₂O(ce)",
+            "Ion pemerhati K⁺ dan NO₃⁻ tidak mengalami perubahan, maka dimansuhkan daripada persamaan ion",
+            "Susu magnesia, Mg(OH)₂ meneutralkan lebihan asid hidroklorik dalam perut",
+            "Kapur mati, Ca(OH)₂ bersifat alkali digunakan merawat lebihan asid pada tanah",
+            "Peneutralan digunakan menghasilkan baja urea, kalium sulfat K₂SO₄ dan ammonium nitrat NH₄NO₃"
+          ]
+        },
+        {
+          "code": "6.7.2",
+          "title": "Menentukan kepekatan larutan yang tidak diketahui dengan menjalankan aktiviti pentitratan",
+          "nodes": [
+            "Pentitratan: kaedah analisis kuantitatif menentukan isi padu asid tepat untuk meneutralkan alkali, atau sebaliknya",
+            "Larutan yang diketahui kepekatannya ditambah perlahan-lahan dari buret ke kelalang kon",
+            "Pentitratan berhenti sebaik sahaja penunjuk asid-bes bertukar warna — disebut takat akhir",
+            "Bilaskan pipet dengan larutan KOH dan buret dengan asid nitrik HNO₃ 1.0 mol dm⁻³ sebelum digunakan",
+            "Pipetkan tepat 25.0 cm³ KOH ke kelalang kon, tambah beberapa titis penunjuk fenolftalein",
+            "Isikan buret dengan HNO₃ 1.0 mol dm⁻³, rekod bacaan awal; alirkan perlahan-lahan sambil dipusarkan",
+            "Hentikan apabila warna berubah daripada merah jambu kepada tidak berwarna; rekod bacaan akhir",
+            "Ulang pentitratan tiga kali, rekod dalam Jadual 6.4 dan hitung isi padu purata asid",
+            "Langkah berjaga: mata pada kedudukan larutan semasa mengambil bacaan buret; guna jubin putih",
+            "Semasa takat akhir, semua ion H⁺ meneutralkan semua ion OH⁻ dengan lengkap menghasilkan air",
+            "Fenolftalein: tidak berwarna dalam asid dan neutral, merah jambu dalam alkali",
+            "Metil jingga: merah dalam asid, jingga dalam neutral, kuning dalam alkali",
+            "Jubin putih digunakan supaya perubahan warna larutan dalam kelalang kon mudah diperhatikan"
+          ]
+        },
+        {
+          "code": "6.7.3",
+          "title": "Menyelesaikan masalah numerikal yang melibatkan peneutralan",
+          "nodes": [
+            "Jika a mol asid A meneutralkan b mol alkali B: MₐVₐ ÷ M_bV_b = a ÷ b",
+            "Nisbah mol asid A kepada alkali B ialah a : b berdasarkan pekali persamaan kimia",
+            "Contoh 14: 20 cm³ NaOH 0.25 mol dm⁻³ + HCl 0.2 mol dm⁻³ → V_a = 25 cm³",
+            "Contoh 15: 4.05 g ZnO melengkapkan peneutralan 50 cm³ HNO₃ → kemolaran asid 2 mol dm⁻³",
+            "Langkah: tulis persamaan kimia seimbang, tentukan a dan b, tukar kuantiti kepada bilangan mol",
+            "2HNO₃ + ZnO → Zn(NO₃)₂ + H₂O (nisbah mol HNO₃ : ZnO = 2 : 1)",
+            "Mol ZnO = 4.05 g ÷ 81 g mol⁻¹ = 0.05 mol, maka mol HNO₃ = 0.1 mol",
+            "n = MV ÷ 1000 digunakan untuk menukar bilangan mol asid kepada kemolaran"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.8",
+      "title": "Garam, Hablur dan Kegunaan dalam Kehidupan Harian",
+      "subtopics": [
+        {
+          "code": "6.8.1",
+          "title": "Menyatakan maksud garam",
+          "nodes": [
+            "Garam merupakan suatu sebatian ion",
+            "Garam boleh dihasilkan daripada tindak balas peneutralan antara asid dan alkali (bes)",
+            "Garam: sebatian ion terbentuk apabila ion H⁺ daripada asid digantikan ion logam atau ion ammonium NH₄⁺",
+            "Natrium klorida, NaCl: kation Na⁺ daripada bes dan anion Cl⁻ daripada asid",
+            "Zink klorida, ZnCl₂ daripada tindak balas asid hidroklorik dengan logam zink",
+            "Kalsium klorida, CaCl₂ daripada asid dengan kalsium karbonat (karbonat logam)",
+            "Ammonium klorida, NH₄Cl — kation daripada ammonia akueus, bukan daripada bes",
+            "Garam tidak hanya boleh dihasilkan daripada tindak balas antara asid dan bes sahaja"
+          ]
+        },
+        {
+          "code": "6.8.2",
+          "title": "Mencirikan sifat fizikal hablur garam",
+          "nodes": [
+            "Semua hablur garam mempunyai ciri-ciri fizikal yang tertentu",
+            "Mempunyai permukaan yang rata, sisi yang lurus dan bucu yang tajam",
+            "Mempunyai bentuk geometri tertentu seperti kubus, kuboid, rombus dan prisma",
+            "Hablur yang berlainan mempunyai bentuk geometri yang berbeza",
+            "Mempunyai sudut yang tetap di antara dua permukaan yang bersebelahan",
+            "Hablur yang sama tetapi saiz berbeza tetap mempunyai bentuk geometri yang sama",
+            "Ciri ini wujud kerana zarah-zarah dalam hablur disusun padat dan teratur mengikut corak tertentu",
+            "Aktiviti 6.16: pertumbuhan hablur kuprum(II) sulfat, CuSO₄ dalam tempoh dua minggu"
+          ]
+        },
+        {
+          "code": "6.8.3",
+          "title": "Memberi contoh garam serta kegunaannya dalam kehidupan harian",
+          "nodes": [
+            "Garam lain wujud secara semula jadi sebagai mineral di dalam kerak bumi (contoh: garam Himalaya)",
+            "Natrium klorida mengawal keseimbangan bendalir dalam badan dan mencegah kekejangan otot",
+            "Kandungan garam terlalu tinggi menyebabkan tekanan darah tinggi, strok dan penyakit ginjal",
+            "Ammonium nitrat, NH₄NO₃ digunakan sebagai baja",
+            "Ferum(II) sulfat, FeSO₄ digunakan dalam pestisid untuk membunuh serangga perosak dan rumput",
+            "Kalsium sulfat, CaSO₄ sebagai plaster Paris untuk menyokong tulang yang patah",
+            "Kalium manganat(VII), KMnO₄ digunakan sebagai antiseptik bagi merawat luka",
+            "Garam digunakan dalam bidang pengawetan makanan",
+            "Aktiviti: persembahan multimedia kegunaan pelbagai garam dalam pelbagai bidang"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.9",
+      "title": "Penyediaan Garam",
+      "subtopics": [
+        {
+          "code": "6.9.1",
+          "title": "Mengeksperimen untuk menguji keterlarutan garam dan mengelaskannya kepada garam terlarutkan atau tak terlarutkan",
+          "nodes": [
+            "Eksperimen 6.5: mengkaji keterlarutan pelbagai jenis garam di dalam air",
+            "Hipotesis: sesetengah garam larut, sesetengah garam tidak larut di dalam air",
+            "Pemboleh ubah: jenis garam (dimanipulasikan), keterlarutan (bergerak balas), isi padu dan suhu air, jisim garam (dimalarkan)",
+            "Garam terlarutkan: larut di dalam air pada suhu bilik; garam tak terlarutkan: tidak larut",
+            "Semua garam nitrat serta semua garam ammonium, natrium dan kalium larut di dalam air",
+            "Garam sulfat tidak larut: PbSO₄, BaSO₄ dan CaSO₄",
+            "Garam klorida tidak larut: Hg₂Cl₂, PbCl₂ dan AgCl",
+            "Garam karbonat yang larut: Na₂CO₃, K₂CO₃ dan (NH₄)₂CO₃ sahaja",
+            "PbCl₂ dan PbI₂ tidak larut sejuk tetapi larut dalam air panas membentuk larutan tidak berwarna",
+            "Pepejal PbCl₂ dan PbI₂ terbentuk semula apabila air disejukkan",
+            "Formula kimia merkuri(I) klorida ialah Hg₂Cl₂ kerana atom merkuri cenderung membentuk ikatan Hg–Hg"
+          ]
+        },
+        {
+          "code": "6.9.2",
+          "title": "Menghuraikan penyediaan garam terlarutkan berdasarkan aktiviti yang dijalankan",
+          "nodes": [
+            "Pemilihan kaedah bergantung kepada keterlarutan garam dan jenis garam yang ingin disediakan",
+            "Jenis ammonium, natrium dan kalium: tindak balas peneutralan antara asid dan alkali",
+            "Aktiviti 6.19: sediakan hablur kalium klorida, KCl daripada HCl 2.0 dan KOH 2.0 mol dm⁻³",
+            "Pipet 25.0 cm³ KOH + fenolftalein, titrat dengan HCl 2.0 mol dm⁻³ hingga tidak berwarna",
+            "Isi semula 25.0 cm³ KOH tanpa penunjuk, tambah V cm³ HCl yang sama, dipusarkan sekata",
+            "Tuang ke mangkuk penyejat, panaskan perlahan hingga larutan tepu, biarkan menyejuk",
+            "Larutan tepu dibiarkan sejuk sehingga hablur terbentuk, kemudian dituras dan dibilas, dikeringkan",
+            "Uji kes tepuan: celup rod kaca ke dalam larutan — hablur terhasil bila rod kaca dikeluarkan",
+            "Bukan jenis ammonium/natrium/kalium: asid + bes/oksida logam/logam reaktif/karbonat logam",
+            "Aktiviti 6.20: 20.0 cm³ HNO₃ 2.0 mol dm⁻³ + CuO berlebihan → hablur kuprum(II) nitrat",
+            "Aktiviti 6.21: H₂SO₄ 2.0 mol dm⁻³ + serbuk zink berlebihan → hablur zink sulfat, ZnSO₄",
+            "Serbuk kuprum tidak sesuai digunakan untuk menyediakan garam kuprum(II) sulfat dengan kaedah ini",
+            "Aktiviti karbonat logam: gas karbon dioksida terbebas dan diuji dengan air kapur",
+            "Penulenan: penghabluran semula (Aktiviti 6.23) — larut, panas, turas panas, sejat, sejuk, turas, bilas, kering"
+          ]
+        },
+        {
+          "code": "6.9.3",
+          "title": "Menghuraikan penyediaan garam tak terlarutkan berdasarkan aktiviti yang dijalankan",
+          "nodes": [
+            "Garam tak terlarutkan disediakan melalui tindak balas penguraian ganda dua (tindak balas pemendakan)",
+            "Dua larutan garam yang mengandungi ion-ion garam tak terlarutkan diperlukan",
+            "Contoh: larutan natrium sulfat Na₂SO₄ 2.0 mol dm⁻³ dengan barium klorida BaCl₂ 2.0 mol dm⁻³",
+            "Tindak balas menghasilkan mendakan barium sulfat, BaSO₄ dan larutan natrium klorida, NaCl",
+            "Prosedur: campurkan larutan, turaskan mendakan, bilas dengan air suling dan keringkan",
+            "Persamaan kimia: Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl",
+            "Persamaan ion: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s); Na⁺ dan Cl⁻ ialah ion pemerhati",
+            "Ion-ion dalam kedua-dua larutan bertukar pasangan menghasilkan larutan baharu dan satu mendakan",
+            "Contoh garam tak terlarutkan lain boleh disediakan dengan mencadangkan larutan akueus yang sesuai"
+          ]
+        },
+        {
+          "code": "6.9.4",
+          "title": "Mengeksperimen untuk membina persamaan ion melalui kaedah perubahan berterusan",
+          "nodes": [
+            "Kaedah perubahan berterusan digunakan membina persamaan ion bagi pembentukan garam tak terlarutkan",
+            "Isi padu satu larutan A dimalarkan manakala larutan B ditambah melalui pertambahan isi padu",
+            "Ketinggian mendakan meningkat beransur-ansur dan kemudiannya menjadi malar",
+            "Tabung uji pertama yang mencapai ketinggian mendakan maksimum menandakan bahan tindak balas bertindak balas lengkap",
+            "Eksperimen: 5.00 cm³ larutan Pb(NO₃)₂ 0.5 mol dm⁻³ diisi ke dalam lapan tabung uji sama saiz",
+            "Tambah larutan KI 0.5 mol dm⁻³ mengikut isi padu 1.00 hingga 8.00 cm³, kacau dan biarkan 30 minit",
+            "Rekod warna mendakan, warna larutan di bahagian atas mendakan dan ukur ketinggian mendakan",
+            "Plotkan graf ketinggian mendakan melawan isi padu KI dan tentukan isi padu KI bertindak balas lengkap",
+            "Nisbah mol ion Pb²⁺ dengan ion I⁻ menentukan formula empirik garam tak terlarutkan (PbI₂)",
+            "Memalarkan isi padu Pb(NO₃)₂ dan memanipulasikan isi padu KI bertujuan menentukan nisbah mol ion"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.10",
+      "title": "Tindakan Haba ke atas Garam",
+      "subtopics": [
+        {
+          "code": "6.10.1",
+          "title": "Memerihalkan ujian untuk mengenal pasti gas",
+          "nodes": [
+            "Aktiviti 6.26: mengenal pasti gas yang terbebas melalui ujian gas",
+            "O₂: panaskan kuat pepejal kalium klorat(V), KClO₃ → kayu uji berbara menyala semula",
+            "H₂: ketulan zink + 4.0 cm³ asid sulfurik cair → kayu uji bernyala di mulut tabung uji",
+            "CO₂: pepejal zink karbonat, ZnCO₃ dipanaskan → gas mengeruhkan air kapur",
+            "NH₃: NH₄Cl + NaOH cair dipanaskan → kertas litmus merah lembap bertukar biru",
+            "Cl₂: serbuk MnO₂ + HCl pekat dipanaskan → kertas litmus biru lembap bertukar merah",
+            "HCl: NaCl + H₂SO₄ pekat → rod kaca dicelup larutan ammonia membentuk wasap putih",
+            "SO₂: natrium sulfit Na₂SO₃ + HCl cair → gas mengalir ke KMnO₄ berasid menyahwarnakan larutan",
+            "NO₂: pepejal plumbum(II) nitrat dipanaskan kuat → kertas litmus biru lembap bertukar merah",
+            "Kertas litmus perlu dilembapkan sebelum menguji gas yang terbebas",
+            "Gas dikenal pasti melalui warna, bau, kesan ke atas litmus lembap atau ujian gas",
+            "Larutan KMnO₄ berasid boleh digantikan dengan larutan K₂Cr₂O₇ berasid"
+          ]
+        },
+        {
+          "code": "6.10.2",
+          "title": "Mengeksperimen untuk mengkaji kesan haba ke atas garam",
+          "nodes": [
+            "Eksperimen 6.7: mengkaji kesan haba ke atas garam karbonat dan garam nitrat",
+            "Kebanyakan garam terurai apabila dipanaskan — bandingkan warna garam, baki dan gas terbebas",
+            "Garam karbonat → oksida logam + gas karbon dioksida; contoh ZnCO₃(p) → ZnO(p) + CO₂(g)",
+            "Na₂CO₃ dan K₂CO₃ tidak terurai oleh haba; CaCO₃, ZnCO₃, PbCO₃ dan CuCO₃ terurai",
+            "Air kapur digunakan mengesan gas karbon dioksida (air kapur menjadi keruh)",
+            "Garam nitrat → oksida logam + gas nitrogen dioksida + gas oksigen",
+            "2Pb(NO₃)₂(p) → 2PbO(p) + 4NO₂(g) + O₂(g); gas NO₂ berwarna perang dan bersifat asid",
+            "Hanya sesetengah garam sulfat dan klorida terurai: NH₄Cl(p) → NH₃(g) + HCl(g)",
+            "ZnSO₄(p) → ZnO(p) + SO₃(g); 2FeSO₄(p) → Fe₂O₃(p) + SO₂(g) + SO₃(g)",
+            "Anion: gas CO₂ → garam karbonat; gas NO₂ + O₂ → garam nitrat; gas ammonia → garam ammonium",
+            "Baki kuning semasa panas, putih sejuk → ZnO, kation zink Zn²⁺",
+            "Baki perang semasa panas, kuning sejuk → PbO, kation plumbum(II) Pb²⁺",
+            "Baki hitam → CuO, kation kuprum(II) Cu²⁺; baki perang → ion ferum Fe²⁺ atau Fe³⁺",
+            "Contoh 16: gas perang + baki perang panas/kuning sejuk → garam X ialah Pb(NO₃)₂"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.11",
+      "title": "Analisis Kualitatif",
+      "subtopics": [
+        {
+          "code": "6.11.1",
+          "title": "Mengeksperimen untuk mengenal pasti kation dan anion yang hadir di dalam garam",
+          "nodes": [
+            "Analisis kualitatif: teknik mengenal pasti kation dan anion dalam garam melalui sifat fizik dan kimia",
+            "Urutan: pemerhatian sifat fizik → tindakan haba dan ujian gas → ujian anion → ujian pengesahan kation",
+            "Larutan garam putih tidak berwarna; warna larutan disebabkan kehadiran ion unsur peralihan",
+            "Larutan biru → Cu²⁺; larutan perang → Fe²⁺, Fe³⁺, Cr³⁺; larutan hijau → Fe²⁺ dan Ni²⁺",
+            "Aktiviti 6.27: kaji warna pepejal dan keterlarutan 19 jenis garam dalam air suling",
+            "Empat anion dikenal pasti: karbonat CO₃²⁻, klorida Cl⁻, sulfat SO₄²⁻ dan nitrat NO₃⁻",
+            "Ujian CO₃²⁻: tambah asid cair → gas terbebas mengeruhkan air kapur",
+            "Ujian Cl⁻: HNO₃ cair berlebihan + AgNO₃ → mendakan putih argentum klorida",
+            "Ujian SO₄²⁻: HCl cair berlebihan + BaCl₂ → mendakan putih barium sulfat",
+            "Ujian NO₃⁻: H₂SO₄ cair + FeSO₄ + titis H₂SO₄ pekat → cincin perang FeSO₄·NO",
+            "Asid ditambah berlebihan dahulu untuk mengesan dan menyingkir ion karbonat yang mungkin hadir",
+            "Ujian kation: larutan NaOH dan larutan NH₃ — OH⁻ bergabung ion logam membentuk mendakan hidroksida",
+            "Zn²⁺(aq) + 2OH⁻(aq) → Zn(OH)₂(p): mendakan putih larut dalam alkali berlebihan (Zn²⁺, Al³⁺, Pb²⁺)",
+            "Mendakan putih tidak larut dalam NaOH berlebihan: Mg²⁺ dan Ca²⁺; Cu²⁺ membentuk mendakan biru"
+          ]
+        },
+        {
+          "code": "6.11.2",
+          "title": "Menghuraikan ujian pengesahan bagi mengenal pasti kation dan anion",
+          "nodes": [
+            "Ion Al³⁺ dan Pb²⁺ memberi pemerhatian sama dengan NaOH dan NH₃ — ujian pengesahan diperlukan",
+            "Pb²⁺ + KI → mendakan kuning yang larut dalam air panas dan terbentuk semula apabila sejuk",
+            "Tiada mendakan terbentuk dengan KI mengesahkan kehadiran ion Al³⁺",
+            "Ion NH₄⁺ + reagen Nessler → mendakan perang",
+            "Ion Fe²⁺ + larutan kalium heksasianoferat(III), K₃Fe(CN)₆ → mendakan biru tua",
+            "Ion Fe³⁺ + larutan kalium heksasianoferat(II), K₄Fe(CN)₆ → mendakan biru tua",
+            "Ion Fe³⁺ + larutan kalium tiosianat, KSCN → larutan berwarna merah darah",
+            "K₄Fe(CN)₆ dengan ion Fe²⁺ menghasilkan mendakan biru muda; K₃Fe(CN)₆ dengan Fe³⁺ warna perang kehijauan",
+            "Aktiviti 6.28: larutkan pepejal L2 dengan 25.0 cm³ air suling dan bahagikan kepada 4 bahagian",
+            "Ujian kation L2: larutan NaOH 2.0 mol dm³ berlebihan dan larutan NH₃ 2.0 mol dm³ berlebihan",
+            "Ujian anion L2: panaskan kuat (kayu uji berbara + litmus biru), HCl + BaCl₂, HNO₃ + AgNO₃",
+            "Analisis garam yang tidak diketahui dijalankan sistematik mengikut urutan ujian",
+            "Sikap sistematik dan teliti amat penting supaya deduksi kation dan anion dibuat dengan betul",
+            "Aktiviti: rancang carta alir analisis kualitatif bagi garam Q1 (satu kation dan satu anion)"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Asid mengion dalam air menghasilkan H⁺; alkali mengion menghasilkan OH⁻; bes + asid → garam + air",
+        "Air diperlukan supaya asid dan alkali menunjukkan sifat keasidan dan kealkalian",
+        "Kebesan asid: bilangan H⁺ per molekul — monoprotik HCl, diprotik H₂SO₄, triprotik H₃PO₄",
+        "pH = −log [H⁺]; pH < 7 berasid, pH > 7 beralkali; pOH = −log [OH⁻]; pH + pOH = 14",
+        "Asid atau alkali kuat mengion lengkap; lemah mengion separa (CH₃COOH 1.54%, NH₃ 1.3%)",
+        "Sifat kimia asid: + bes → garam + air; + logam reaktif → garam + H₂; + karbonat → garam + air + CO₂",
+        "Sifat kimia alkali: + asid → garam + air; + garam ammonium → garam + air + NH₃; + ion logam → mendakan",
+        "Kepekatan = kuantiti zat terlarut per unit isi padu; kemolaran M = mol ÷ isi padu (mol dm⁻³)",
+        "Larutan piawai: kepekatan diketahui tepat; jisim zat terlarut dan isi padu air suling disukat tepat",
+        "Pencairan: M₁V₁ = M₂V₂ kerana bilangan mol zat terlarut tidak berubah",
+        "Peneutralan: H⁺ + OH⁻ → H₂O; ditentukan melalui pentitratan dengan fenolftalein atau metil jingga",
+        "Garam: sebatian ion; larut atau tak larut; disediakan oleh peneutralan, tindak balas asid atau penguraian ganda dua",
+        "Analisis kualitatif: sifat fizik → tindakan haba dan ujian gas → ujian anion → ujian pengesahan kation"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "pH = −log [H⁺] (log asas 10; [H⁺] dalam mol dm⁻³)",
+        "[H⁺] = 10⁻ᵖᴴ",
+        "pOH = −log [OH⁻]; [OH⁻] = 10⁻ᵖᴼᴴ",
+        "pH + pOH = 14; pH = 14 − pOH",
+        "Kepekatan (g dm⁻³) = jisim zat terlarut (g) ÷ isi padu larutan (dm³)",
+        "Kemolaran (mol dm⁻³) = bilangan mol zat terlarut ÷ isi padu larutan (dm³)",
+        "Kemolaran = jisim zat terlarut ÷ (jisim molar × isi padu) — unit mol dm⁻³ atau molar (M)",
+        "n = MV; jika isi padu dalam cm³, n = MV ÷ 1000",
+        "M₁V₁ = M₂V₂ (pencairan — bilangan mol zat terlarut tidak berubah)",
+        "MₐVₐ ÷ M_bV_b = a ÷ b (peneutralan; nisbah mol asid : alkali = a : b)",
+        "Asid + alkali → garam + air; H⁺(aq) + OH⁻(aq) → H₂O(ce)",
+        "jisim = (M × V) ÷ 1000 (penyediaan larutan piawai daripada pepejal)",
+        "Tukaran isi padu: 1000 cm³ = 1 dm³; isi padu molar gas 24 dm³ mol⁻¹ pada keadaan bilik",
+        "Unit: kemolaran mol dm⁻³; kepekatan g dm⁻³; kebesan asid bilangan ion H⁺; suhu °C"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Aktiviti 6.1: peranan air menunjukkan sifat asid (asid oksalik + litmus biru + 2.0 cm³ air)",
+        "Sambungan Aktiviti 6.1: peranan air menunjukkan sifat kealkalian (pelet NaOH + litmus merah)",
+        "Aktiviti 6.2: tentukan pH bahan harian dengan penunjuk semesta dan penunjuk kubis ungu",
+        "Eksperimen 6.3: kepekatan H⁺ dengan pH asid (HCl 0.1, 0.01, 0.001 mol dm⁻³, 20.0 cm³)",
+        "Eksperimen 6.4: kepekatan OH⁻ dengan pH alkali (NaOH 0.1, 0.01, 0.001 mol dm⁻³)",
+        "Aktiviti 6.4: sifat kimia asid — asid + bes, asid + logam reaktif, asid + karbonat logam",
+        "Aktiviti 6.5: sifat kimia alkali — alkali + asid, alkali + garam ammonium, alkali + ion logam",
+        "Aktiviti 6.7: sediakan 250 cm³ larutan piawai Na₂CO₃ 1.0 mol dm⁻³ daripada pepejal",
+        "Aktiviti 6.8: sediakan 100 cm³ Na₂CO₃ 0.2 mol dm⁻³ melalui pencairan daripada stok 1.0 mol dm⁻³",
+        "Pentitratan: tentukan kepekatan KOH dengan HNO₃ 1.0 mol dm⁻³ dan penunjuk fenolftalein",
+        "Eksperimen 6.5: keterlarutan garam nitrat, sulfat, klorida, karbonat dan ammonium",
+        "Aktiviti 6.19–6.23: hablur KCl, Cu(NO₃)₂, ZnSO₄ dan penulenan CuSO₄ melalui penghabluran semula",
+        "Kaedah perubahan berterusan: Pb(NO₃)₂ + KI dalam lapan tabung uji, ukur ketinggian mendakan",
+        "Eksperimen 6.7 + Aktiviti 6.26: kesan haba ke atas garam dan ujian lapan jenis gas"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "pH kurang 7 = berasid; lebih 7 = beralkali; tepat 7 = neutral",
+        "Ikan badut hidup sihat pada nilai pH air antara 8.0 hingga 8.3",
+        "Asid etanoik mengion 1.54%; ammonia mengion 1.3% sahaja",
+        "Semua garam nitrat dan garam ammonium larut di dalam air",
+        "NaOH tidak sesuai untuk larutan piawai — higroskopik dan menyerap CO₂",
+        "PbCl₂ dan PbI₂ larut dalam air panas; pepejal terbentuk semula apabila disejukkan",
+        "Fenolftalein: merah jambu dalam alkali, tidak berwarna dalam asid dan neutral",
+        "Metil jingga: merah (asid), jingga (neutral), kuning (alkali)",
+        "Baki pemanasan kuning→putih = ZnO; perang→kuning = PbO; hitam = CuO",
+        "Gas CO₂ mengeruhkan air kapur; gas NO₂ berwarna perang dan bersifat asid",
+        "Reagen Nessler mengesahkan NH₄⁺ (mendakan perang); KSCN mengesahkan Fe³⁺ (merah darah)",
+        "Ubat gigi beralkali meneutralkan asid pada gigi; cuka berasid digunakan menjeruk cili"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Asid — bahan kimia yang mengion di dalam air menghasilkan ion hidrogen, H⁺",
+        "Alkali — bahan kimia yang mengion di dalam air menghasilkan ion hidroksida, OH⁻",
+        "Bes — bahan yang bertindak balas dengan asid untuk menghasilkan garam dan air sahaja",
+        "Kebesan asid — bilangan ion hidrogen, H⁺ yang boleh dihasilkan oleh satu molekul asid yang mengion",
+        "Asid kuat — asid yang mengion lengkap di dalam air menghasilkan kepekatan H⁺ yang tinggi",
+        "Asid lemah — asid yang mengion separa di dalam air menghasilkan kepekatan H⁺ yang rendah",
+        "pH — pengukuran logaritma ke atas kepekatan ion hidrogen dalam suatu larutan akueus",
+        "Kemolaran — bilangan mol zat terlarut dalam 1 dm³ larutan; unit mol dm⁻³",
+        "Larutan piawai — larutan yang kepekatannya diketahui dengan tepat",
+        "Larutan stok — larutan pekat yang dicairkan untuk menghasilkan larutan yang lebih cair",
+        "Peneutralan — tindak balas asid dengan alkali (bes) menghasilkan garam dan air sahaja",
+        "Pentitratan — kaedah analisis kuantitatif menentukan isi padu asid atau alkali yang tepat bagi meneutralkan",
+        "Takat akhir — takat di mana peneutralan berlaku dan penunjuk asid-bes bertukar warna",
+        "Garam — sebatian ion yang terbentuk apabila ion H⁺ daripada asid digantikan ion logam atau NH₄⁺",
+        "Garam terlarutkan — garam yang larut di dalam air pada suhu bilik",
+        "Hablur — pepejal dengan permukaan rata, sisi lurus, bucu tajam dan sudut yang tetap",
+        "Analisis kualitatif — teknik mengenal pasti kation dan anion dalam garam melalui sifat fizik dan kimia",
+        "Penguraian ganda dua — tindak balas dua larutan garam menghasilkan satu larutan baharu dan satu mendakan",
+        "Penghabluran semula — kaedah menulenkan garam terlarutkan melalui pembentukan hablur semula"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Apakah kebesan asid H₂SO₄ dan CH₃COOH berdasarkan maklumat dalam Jadual 1 Penilaian Prestasi 6?",
+        "Mengapakah asid H₂SO₄ dan CH₃COOH pada kemolaran 0.1 mol dm⁻³ mempunyai nilai pH yang berbeza?",
+        "Tulis persamaan kimia tindak balas asid sulfurik dengan zink dan kira isi padu gas terbebas (24 dm³ mol⁻¹).",
+        "Huraikan secara ringkas penyediaan 100 cm³ asid sulfurik 0.05 mol dm⁻³ melalui pencairan.",
+        "Berdasarkan bacaan buret dalam Jadual 2 Penilaian Prestasi 6, hitung isi padu H₂SO₄ 0.5 mol dm⁻³ dan kepekatan NaOH.",
+        "Apakah maksud larutan piawai? Mengapakah natrium hidroksida tidak sesuai digunakan untuk menyediakannya?",
+        "Tentukan nilai pH larutan kalsium hidroksida, Ca(OH)₂ yang berkepekatan 0.05 mol dm⁻³.",
+        "Tulis persamaan ion bagi tindak balas peneutralan HCl dengan Ba(OH)₂ dan H₂SO₄ dengan KOH.",
+        "Kelaskan kepada garam terlarutkan atau tak terlarutkan: NaNO₃, BaSO₄, CaCO₃, AgCl, PbI₂, ZnCl₂.",
+        "Cadangkan larutan akueus untuk menyediakan kalsium sulfat, CaSO₄ dan tulis persamaan ionnya.",
+        "Nyatakan cara menguji gas oksigen, karbon dioksida, ammonia dan sulfur dioksida.",
+        "Gas tidak berwarna mengeruhkan air kapur dan baki kuning semasa panas, putih sejuk — namakan garam itu.",
+        "Huraikan analisis kualitatif bagi larutan yang mengandungi ion Zn²⁺, Al³⁺ dan Pb²⁺."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Asid → H⁺; alkali → OH⁻; bes + asid → garam + air",
+          "Air diperlukan untuk asid dan alkali menunjukkan sifatnya",
+          "Kebesan asid: monoprotik HCl, diprotik H₂SO₄, triprotik H₃PO₄",
+          "pH = −log [H⁺]; pH < 7 asid, > 7 beralkali; pH + pOH = 14",
+          "Kuat mengion lengkap; lemah mengion separa (CH₃COOH, NH₃)",
+          "Asid + logam → garam + H₂; asid + karbonat → garam + air + CO₂",
+          "Alkali + garam ammonium → garam + air + NH₃",
+          "Kepekatan = jisim/mol per isi padu; kemolaran M = mol ÷ dm³",
+          "Larutan piawai: kepekatan tepat; M₁V₁ = M₂V₂ semasa pencairan",
+          "Peneutralan: H⁺ + OH⁻ → H₂O; dipantau dengan pentitratan",
+          "Analisis kualitatif: sifat fizik → haba → ujian anion → kation"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "pH = −log [H⁺]; [H⁺] = 10⁻ᵖᴴ",
+          "pOH = −log [OH⁻]; pH + pOH = 14",
+          "Kepekatan (g dm⁻³) = jisim (g) ÷ isi padu (dm³)",
+          "Kemolaran = mol ÷ isi padu (dm³) — mol dm⁻³ atau M",
+          "n = MV; cm³ → bahagi 1000",
+          "M₁V₁ = M₂V₂ (pencairan)",
+          "MₐVₐ ÷ M_bV_b = a ÷ b (peneutralan)",
+          "jisim = (M × V) ÷ 1000 (larutan piawai)",
+          "H⁺(aq) + OH⁻(aq) → H₂O(ce)",
+          "1000 cm³ = 1 dm³; isi padu molar gas 24 dm³ mol⁻¹"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Aktiviti 6.1: peranan air — asid oksalik + litmus; pelet NaOH + litmus",
+          "Eksperimen 6.3 & 6.4: HCl/NaOH 0.1, 0.01, 0.001 mol dm⁻³ vs pH",
+          "Aktiviti 6.4: asid + bes, logam reaktif, karbonat logam",
+          "Aktiviti 6.5: alkali + asid, garam ammonium, ion logam",
+          "Aktiviti 6.7: 250 cm³ Na₂CO₃ 1.0 mol dm⁻³ daripada pepejal",
+          "Aktiviti 6.8: pencairan 100 cm³ Na₂CO₃ 0.2 mol dm⁻³",
+          "Pentitratan: 25.0 cm³ KOH + HNO₃ 1.0 mol dm⁻³, fenolftalein",
+          "Eksperimen 6.5: keterlarutan nitrat, sulfat, klorida, karbonat",
+          "Penguraian ganda dua: Na₂SO₄ + BaCl₂ → mendakan BaSO₄",
+          "Aktiviti 6.26–6.28: ujian gas, ujian anion, ujian kation L2"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Ikan badut: pH air 8.0–8.3",
+          "CH₃COOH ionisasi 1.54%; NH₃ 1.3%",
+          "Semua garam nitrat dan ammonium larut",
+          "NaOH higroskopik + serap CO₂ → tak sesuai larutan piawai",
+          "PbCl₂, PbI₂ larut air panas, terbentuk semula bila sejuk",
+          "Fenolftalein: merah jambu (alkali); metil jingga: kuning (alkali)",
+          "Baki kuning/putih = ZnO; perang/kuning = PbO; hitam = CuO",
+          "CO₂ → air kapur keruh; NO₂ gas perang; NH₃ → litmus merah biru",
+          "Nessler → mendakan perang (NH₄⁺); KSCN → merah darah (Fe³⁺)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Asid — mengion dalam air menghasilkan H⁺",
+          "Alkali — mengion dalam air menghasilkan OH⁻",
+          "Bes — bertindak balas dengan asid → garam + air",
+          "Kebesan asid — bilangan H⁺ per molekul asid",
+          "pH — logaritma kepekatan ion hidrogen",
+          "Kemolaran — mol zat terlarut dalam 1 dm³ larutan",
+          "Larutan piawai — larutan berkepekatan tepat",
+          "Peneutralan — asid + alkali → garam + air",
+          "Takat akhir — penunjuk asid-bes bertukar warna",
+          "Garam — sebatian ion; H⁺ digantikan ion logam/NH₄⁺",
+          "Hablur — permukaan rata, sisi lurus, bucu tajam, sudut tetap",
+          "Analisis kualitatif — kenal pasti kation dan anion garam"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Apakah kebesan asid H₂SO₄ dan CH₃COOH? Terangkan.",
+          "Mengapakah pH kedua-dua asid pada 0.1 mol dm⁻³ berbeza?",
+          "Tentukan pH larutan Ca(OH)₂ 0.05 mol dm⁻³.",
+          "Huraikan penyediaan 100 cm³ H₂SO₄ 0.05 mol dm⁻³ melalui pencairan.",
+          "Hitung kepekatan NaOH daripada bacaan pentitratan dalam Jadual 2.",
+          "Mengapakah NaOH tidak sesuai untuk menyediakan larutan piawai?",
+          "Tulis persamaan ion peneutralan HCl dengan Ba(OH)₂.",
+          "Kelaskan: NaNO₃, BaSO₄, CaCO₃, AgCl, PbI₂, ZnCl₂.",
+          "Nyatakan cara menguji gas O₂, CO₂, NH₃ dan SO₂."
+        ]
+      }
+    ]
+  ]
+}

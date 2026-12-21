@@ -1,0 +1,518 @@
+{
+  "chapter": 3,
+  "slug": "bab-03-konsep-mol-formula-dan-persamaan-kimia",
+  "title": "Konsep Mol, Formula dan Persamaan Kimia",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 3: KONSEP MOL, FORMULA DAN PERSAMAAN KIMIA",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "3.1",
+      "title": "Jisim Atom Relatif dan Jisim Molekul Relatif",
+      "subtopics": [
+        {
+          "code": "3.1.1",
+          "title": "Maksud Jisim Atom Relatif dan Jisim Molekul Relatif",
+          "nodes": [
+            "Saiz atom amat kecil — bilangan dan jisim suatu atom sukar ditentukan; ahli kimia guna konsep jisim relatif",
+            "Jisim atom relatif (JAR): membandingkan jisim atom sesuatu unsur dengan jisim atom unsur piawai",
+            "Awalnya atom hidrogen (paling ringan) dijadikan piawai: JAR karbon = 12, JAR hidrogen = 1",
+            "Pada tahun 1961, ahli kimia sedunia bersetuju menjadikan atom karbon-12 sebagai atom piawai",
+            "Takrif JAR: jisim purata satu atom unsur ÷ (1/12 × jisim satu atom karbon-12)",
+            "Satu atom karbon-12 diberikan jisim tepat 12 unit; 1/12 jisimnya = 1 unit, iaitu jisim atom hidrogen",
+            "JAR helium ialah 4 — jisim purata satu atom helium ialah 4 kali 1/12 jisim satu atom karbon-12",
+            "Karbon-12 piawai kerana pepejal pada suhu bilik, mudah bergabung dan kelimpahannya 99% → JAR tepat 12.0",
+            "Jisim molekul relatif (JMR): jisim purata satu molekul bahan ÷ (1/12 × jisim satu atom karbon-12)",
+            "Satu molekul air, H₂O mempunyai JMR 18 — jisimnya 18 kali 1/12 jisim satu atom karbon-12",
+            "Aktiviti 3.1 dan 3.2: model sesendal pada neraca dua piring mengkaji JAR dan JMR secara analogi"
+          ]
+        },
+        {
+          "code": "3.1.2",
+          "title": "Menghitung Jisim Molekul Relatif dan Jisim Formula Relatif",
+          "nodes": [
+            "JMR dihitung dengan menjumlahkan JAR bagi semua atom yang membentuk molekul tersebut",
+            "JMR bagi gas oksigen, O₂ = 2(JAR bagi O) = 2(16) = 32",
+            "JMR bagi air, H₂O = 2(JAR bagi H) + JAR bagi O = 2(1) + 16 = 18",
+            "Contoh 1: JMR glukosa, C₆H₁₂O₆ = 6(12) + 12(1) + 6(16) = 72 + 12 + 96 = 180",
+            "Jisim formula relatif (JFR) digunakan untuk bahan ion kerana jisim ion hampir sama dengan jisim atomnya",
+            "JFR dihitung dengan menjumlahkan JAR semua atom yang ditunjukkan oleh formula bahan ion",
+            "Contoh 2: JFR zink klorida, ZnCl₂ = 65 + 2(35.5) = 65 + 71 = 136",
+            "Contoh 2: JFR aluminium sulfat, Al₂(SO₄)₃ = 2(27) + 3[32 + 4(16)] = 54 + 3[96] = 342",
+            "Latihan: kira JMR/JFR bagi H₂, O₂, CO, NH₃, N₂O₅, CH₄, CuCl₂, Zn(OH)₂, K₂Cr₂O₇, Fe(NO₃)₃",
+            "Aktiviti tic-tac-toe: membaca formula kad, menghitung jisim relatif bahan dengan rujuk Jadual Data Unsur"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.2",
+      "title": "Konsep Mol",
+      "subtopics": [
+        {
+          "code": "3.2.1",
+          "title": "Maksud Mol",
+          "nodes": [
+            "Unit harian seperti pasang (2 objek) dan dozen (12 objek) mewakili kuantiti bahan",
+            "Dalam bidang kimia, unit mol digunakan dalam penyukatan kuantiti bahan",
+            "Definisi IUPAC: mol, simbolnya mol, ialah unit SI untuk kuantiti sesuatu bahan",
+            "Satu mol bahan mengandungi 6.02214076 × 10²³ entiti asas bahan tersebut",
+            "Nombor tetap itu ialah pemalar Avogadro, Nₐ, dinyatakan dalam unit mol⁻¹; juga dikenali sebagai nombor Avogadro",
+            "1 mol bahan mengandungi 6.02 × 10²³ zarah yang membentuk bahan itu (betul kepada tiga angka bererti)",
+            "Jenis zarah bergantung jenis bahan: bahan atom, bahan molekul atau bahan ion",
+            "1 mol Cu = 6.02 × 10²³ atom Cu; 1 mol H₂O = 6.02 × 10²³ molekul; 1 mol NaCl = 6.02 × 10²³ unit NaCl",
+            "Pemalar Avogadro dinamakan sempena ahli sains Itali Amedeo Avogadro (1776–1856)"
+          ]
+        },
+        {
+          "code": "3.2.2",
+          "title": "Hubung Kait Pemalar Avogadro, Bilangan Zarah dan Bilangan Mol",
+          "nodes": [
+            "Nₐ digunakan sebagai faktor penukaran antara bilangan mol dengan bilangan zarah (ibarat dozen = 12)",
+            "Bilangan mol, n = Bilangan zarah ÷ Nₐ",
+            "Bilangan zarah = Bilangan mol × Nₐ",
+            "Contoh 3: bilangan atom dalam 0.2 mol magnesium = 0.2 × 6.02 × 10²³ = 1.204 × 10²³ atom",
+            "Contoh 4: bilangan mol ZnCl₂ = 3.01 × 10²⁴ unit ÷ 6.02 × 10²³ mol⁻¹ = 5 mol",
+            "Contoh 5: 2 mol O₂ = 1.204 × 10²⁴ molekul O₂; setiap molekul ada 2 atom O → 2.408 × 10²⁴ atom O",
+            "Latihan: kira bilangan atom/molekul/unit formula bagi 0.1 mol C, 1.2 mol H₂, 3 mol NaCl, 0.25 mol KNO₃",
+            "Latihan: kira bilangan mol bagi 6.02 × 10²⁴ atom Pb, 9.03 × 10²² molekul Br₂, 3.612 × 10²⁴ molekul CO₂",
+            "Botol reagen 1.806 × 10²⁵ unit CuO: kira bilangan mol dan jumlah ion dalam botol itu"
+          ]
+        },
+        {
+          "code": "3.2.3",
+          "title": "Maksud Jisim Molar",
+          "nodes": [
+            "Bilangan mol mustahil ditentukan dengan menghitung bilangan zarah — jisim perlu disukat dan jisim molar diketahui",
+            "Jisim molar ialah jisim satu mol bahan",
+            "Unit bagi jisim molar ialah gram/mol atau g mol⁻¹",
+            "Nilai jisim molar sesuatu bahan sama dengan nilai jisim relatif bahan itu",
+            "JAR karbon = 12 → jisim molar karbon = 12 g mol⁻¹; 12 g karbon mengandungi 1 mol = 6.02 × 10²³ atom C",
+            "Kuprum: JAR 64 → jisim molar 64 g mol⁻¹; air: JMR 18 → 18 g mol⁻¹; NaCl: JFR 58.5 → 58.5 g mol⁻¹",
+            "Jisim pecahan mol boleh ditimbang: 12 g karbon untuk 1 mol, 6 g serbuk karbon untuk 0.5 mol",
+            "Jisim molar digunakan sebagai faktor penukaran antara bilangan mol dengan jisim bahan"
+          ]
+        },
+        {
+          "code": "3.2.4",
+          "title": "Hubung Kait Jisim Molar, Jisim dan Bilangan Mol",
+          "nodes": [
+            "Bilangan mol, n = Jisim (g) ÷ Jisim molar (g mol⁻¹)",
+            "Jisim (g) = Bilangan mol × Jisim molar",
+            "Jisim molar = Jisim ÷ Bilangan mol",
+            "Contoh 6: jisim 1.5 mol aluminium = 1.5 mol × 27 g mol⁻¹ = 40.5 g",
+            "Contoh 7: JMR SO₂ = 32 + 2(16) = 64 → jisim molar 64 g mol⁻¹; 32 g ÷ 64 g mol⁻¹ = 0.5 mol",
+            "Contoh 8: JFR K₂O = 2(39) + 16 = 94 → 4.7 g ÷ 94 g mol⁻¹ = 0.05 mol K₂O",
+            "Latihan: kira jisim bagi 0.4 mol besi, Fe dan 2.2 mol karbon monoksida, CO",
+            "Latihan: kira bilangan mol bagi 49 g asid sulfurik, H₂SO₄ dan 8.88 g magnesium nitrat, Mg(NO₃)₂",
+            "0.2 mol bahan Y berjisim 11 g — tentukan jisim molar bahan Y"
+          ]
+        },
+        {
+          "code": "3.2.5",
+          "title": "Maksud Isi Padu Molar",
+          "nodes": [
+            "Menyukat isi padu gas lebih mudah daripada menimbangnya kerana gas amat ringan",
+            "Isi padu bagi 1 mol sebarang gas mempunyai nilai sama pada suhu dan tekanan yang sama",
+            "Isi padu molar ialah isi padu yang ditempati oleh 1 mol gas",
+            "Isi padu molar = 22.4 dm³ mol⁻¹ pada STP; 24 dm³ mol⁻¹ pada keadaan bilik",
+            "STP: suhu 0 °C dan tekanan 1 atm; keadaan bilik: suhu 25 °C dan tekanan 1 atm",
+            "Pada STP, 1 mol gas neon, Ne dan 1 mol gas nitrogen dioksida, NO₂ masing-masing menempati 22.4 dm³",
+            "Ingat: isi padu molar hanya digunakan untuk gas, bukan untuk pepejal atau cecair"
+          ]
+        },
+        {
+          "code": "3.2.6",
+          "title": "Hubung Kait Isi Padu Molar, Isi Padu Gas dan Bilangan Mol",
+          "nodes": [
+            "Bilangan mol, n = Isi padu gas ÷ Isi padu molar",
+            "Isi padu gas = Bilangan mol × Isi padu molar",
+            "Tukaran unit isi padu: 1 dm³ = 1000 cm³",
+            "Contoh 9: 2.2 mol gas H₂ pada STP = 2.2 × 22.4 = 49.28 dm³",
+            "Contoh 10: 0.01 mol NH₃ pada keadaan bilik = 0.01 × 24 = 0.24 dm³ = 0.24 × 1000 = 240 cm³",
+            "Contoh 11: 600 cm³ O₂ = 600 ÷ 1000 = 0.6 dm³; n = 0.6 ÷ 24 = 0.025 mol",
+            "Latihan: isi padu 0.6 mol gas klorin, Cl₂ pada STP dan pada keadaan bilik",
+            "Latihan: bilangan mol bagi 48 cm³ gas argon, Ar pada keadaan bilik dan 39.2 dm³ gas CO₂ pada STP",
+            "0.2 mol CH₄ dan 0.3 mol C₂H₆ — hitungkan isi padu sampel pada keadaan bilik"
+          ]
+        },
+        {
+          "code": "3.2.7",
+          "title": "Masalah Numerikal: Bilangan Zarah, Mol, Jisim dan Isi Padu Gas",
+          "nodes": [
+            "Aktiviti 3.8: bina kad memori hubung kait bilangan zarah ↔ bilangan mol ↔ jisim bahan ↔ isi padu gas",
+            "Sentiasa tentukan bilangan mol dahulu sebelum menentukan bilangan zarah, jisim atau isi padu gas",
+            "Contoh 12: 26.4 g CO₂ → JMR 44 → n = 26.4 ÷ 44 = 0.6 mol → isi padu = 0.6 × 24 = 14.4 dm³",
+            "Contoh 13: 672 cm³ H₂ pada STP → n = 672 ÷ 22 400 = 0.03 mol → 0.03 × 6.02 × 10²³ = 1.806 × 10²² molekul",
+            "Aktiviti 3.9: bilangan atom dalam 6.75 g Al dan 5.1 g NH₃; isi padu STP bagi 5.6 g N₂ dan 1.204 × 10²³ atom He",
+            "Aktiviti 3.9: jisim CO₂ yang sama bilangan molekulnya dengan 8 g SO₃; molekul dan jisim sampel 9.84 dm³ CH₄",
+            "Latihan: jisim molar bagi Pb, CHCl₃, NaNO₃ dan Fe₂O₃",
+            "Latihan: bilangan molekul dalam 8 mol air; jisim bagi 0.5 mol ammonia, NH₃",
+            "Latihan: bilangan mol unit K₂O dalam 14.1 g K₂O; isi padu 16 g gas O₂ pada STP",
+            "Jisim bagi 4 dm³ gas ialah 12 g pada keadaan bilik — hitungkan jisim molar gas itu"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.3",
+      "title": "Formula Kimia",
+      "subtopics": [
+        {
+          "code": "3.3.1",
+          "title": "Maksud Formula Kimia, Formula Empirik dan Formula Molekul",
+          "nodes": [
+            "Formula kimia ialah perwakilan bahan kimia dengan huruf bagi atom dan nombor subskrip bagi bilangan setiap jenis atom",
+            "Nombor subskrip 1 tidak perlu ditulis dalam formula kimia",
+            "Unsur ialah bahan yang hanya terdiri daripada satu jenis atom sahaja",
+            "Logam dan gas lengai ialah bahan atom manakala gas oksigen ialah bahan molekul",
+            "Formula Mg menunjukkan magnesium hanya terdiri daripada atom magnesium; O₂ terdiri daripada dua atom oksigen",
+            "H₂O: subskrip menunjukkan dua atom hidrogen bergabung dengan satu atom oksigen",
+            "Al₂O₃: setiap dua atom aluminium bergabung dengan tiga atom oksigen",
+            "Formula empirik: formula yang menunjukkan nisbah paling ringkas bilangan atom setiap jenis unsur dalam sebatian",
+            "Formula molekul: formula yang menunjukkan bilangan sebenar atom setiap jenis unsur dalam satu molekul",
+            "Glukosa: formula molekul C₆H₁₂O₆ (6C:12H:6O) dan formula empirik CH₂O — nisbah paling ringkas 1:2:1",
+            "Sesetengah sebatian mempunyai formula empirik dan formula molekul yang sama, sesetengahnya berbeza"
+          ]
+        },
+        {
+          "code": "3.3.2",
+          "title": "Menentukan Formula Empirik Magnesium Oksida (MgO)",
+          "nodes": [
+            "Aktiviti 3.12 tujuan: menentukan formula empirik magnesium oksida",
+            "Bahan: 10 cm pita magnesium dan kertas pasir",
+            "Radas: mangkuk pijar dan penutup, penunu Bunsen, tungku kaki tiga, alas segi tiga tanah liat, penimbang elektronik",
+            "Gosok pita magnesium dengan kertas pasir sehingga berkilat sebelum digunakan",
+            "Timbang mangkuk pijar + penutup, kemudian timbang bersama gegelung pita magnesium dan rekod jisim",
+            "Masukkan pita magnesium ke dalam mangkuk pijar; panaskan mangkuk tanpa penutup terlebih dahulu",
+            "Apabila pita mula terbakar, tutup mangkuk pijar dengan penutup; buka penutup sekali-sekala untuk gas keluar",
+            "Minimumkan pembebasan wasap putih (magnesium oksida) ke persekitaran semasa langkah ini",
+            "Selepas pembakaran lengkap, panaskan kuat 1 hingga 2 minit, kemudian biar sejuk ke suhu bilik",
+            "Ulang pemanasan, penyejukan dan penimbangan sehingga jisim tetap diperoleh; rekod dalam Jadual 3.4",
+            "Jisim magnesium = jisim mangkuk + penutup + pita − jisim mangkuk + penutup",
+            "Jisim oksigen = jisim magnesium oksida − jisim magnesium; kira nisbah mol atom paling ringkas → MgO"
+          ]
+        },
+        {
+          "code": "3.3.3",
+          "title": "Menentukan Formula Empirik Kuprum(II) Oksida (CuO)",
+          "nodes": [
+            "Aktiviti 3.13 tujuan: menentukan formula empirik kuprum(II) oksida",
+            "Bahan: air, serbuk kuprum(II) oksida, ketulan zink, asid hidroklorik 1.0 mol dm⁻³, kayu uji",
+            "Radas: tabung didih, penyumbat getah, salur getah, salur kaca 12 cm dan 10 cm, lampu spirit, kaki retort, penimbang elektronik",
+            "Timbang salur kaca 12 cm; isi serbuk CuO di tengah salur, timbang salur kaca berserta kandungannya",
+            "Bekalkan gas hidrogen: ketulan zink + asid hidroklorik 1.0 mol dm⁻³; salur kaca 10 cm ke dalam tabung didih berisi air",
+            "Biarkan gas hidrogen mengalir selama 10 saat (gelembung gas) sebelum memulakan pemanasan",
+            "Panaskan kuprum(II) oksida dengan lampu spirit dalam aliran gas hidrogen yang berterusan",
+            "Hentikan pemanasan apabila warna hitam serbuk bertukar sepenuhnya kepada perang",
+            "Teruskan aliran gas hidrogen sehingga salur kaca mencapai suhu bilik",
+            "Tanggalkan salur, singkirkan titisan air dengan batang putik kapas dan timbang; ulang hingga jisim tetap",
+            "Kuprum kurang reaktif terhadap oksigen — H₂ menyingkirkan oksigen daripada oksida tersebut",
+            "Jisim oksigen = jisim kuprum(II) oksida − jisim kuprum; kira nisbah mol atom paling ringkas"
+          ]
+        },
+        {
+          "code": "3.3.4",
+          "title": "Masalah Numerikal Formula Empirik dan Formula Molekul",
+          "nodes": [
+            "Formula empirik diperoleh melalui analisis peratus komposisi bahan secara eksperimen",
+            "Langkah: tentukan jisim setiap unsur → jisim ÷ jisim molar = bilangan mol atom → nisbah paling ringkas",
+            "Contoh 14: 1.35 g Al + 1.2 g O; mol Al = 1.35 ÷ 27 = 0.05, mol O = 1.2 ÷ 16 = 0.075",
+            "Bahagi setiap nombor dengan nombor terkecil (0.05) → nisbah 1 : 1.5; darabkan dengan 2 → 2 : 3 → Al₂O₃",
+            "Latihan: 6.24 g kalium + 12.8 g bromin; 26.1 g stanum klorida mengandungi 11.9 g stanum",
+            "Latihan: sebatian bau pisang mengandungi 64.62% karbon, 10.77% hidrogen dan 24.61% oksigen",
+            "Formula molekul = (Formula empirik)ₙ, dengan n ialah integer positif",
+            "Contoh 15: empirik CH₂, JMR 56 → JMR = n[12 + 2(1)] = 14n; 14n = 56 → n = 4 → formula molekul C₄H₈",
+            "Contoh 16: 1.2 g unsur Y + 4.8 g bromin = 6 g sebatian; mol Br = 4.8 ÷ 80 = 0.06 → mol Y = 0.03",
+            "Contoh 16: berdasarkan formula empirik YBr₂, perkadaran 0.06 mol Br : 0.03 mol Y → JAR Y = 1.2 ÷ 0.03 = 40",
+            "Aktiviti 3.14: asid etanoik (jisim molar 60 g mol⁻¹, empirik CH₂O) dan hidrokarbon 5.7 g (4.8 g C, JMR 114)"
+          ]
+        },
+        {
+          "code": "3.3.5",
+          "title": "Membina Formula Kimia Sebatian",
+          "nodes": [
+            "Sebatian ion terdiri daripada kation (ion bercas positif) dan anion (ion bercas negatif)",
+            "Untuk menulis formula sebatian ion, formula kation dan anion perlu diketahui",
+            "Kaedah silang: tentukan kation dan anion, saling menukar cas secara silang bagi menentukan bilangan ion",
+            "Contoh: ion zink Zn²⁺ dan ion klorida Cl⁻ → formula ZnCl₂ (2 ion klorida bagi 1 ion zink)",
+            "Formula adalah neutral; cas ion tidak ditulis pada formula kimia",
+            "Formula ion lazim: K⁺, Zn²⁺, Fe²⁺, Fe³⁺, Cu²⁺, Ag⁺, NH₄⁺, Cl⁻",
+            "Aktiviti 3.15: guna kad formula ion untuk bina formula kalium oksida, natrium hidroksida, magnesium nitrat dll.",
+            "Penamaan sebatian ion: nama kation ditulis terlebih dahulu, diikuti nama anion (cth. zink bromida)",
+            "Logam berbilang jenis ion guna huruf Roman: ferum(II), Fe²⁺ dan ferum(III), Fe³⁺",
+            "Sebatian molekul ringkas: unsur lebih elektropositif dinamakan dulu, nama unsur kedua berakhir dengan \"ida\"",
+            "Awalan Yunani mono-, di- dan tri- mewakili bilangan satu, dua dan tiga atom"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.4",
+      "title": "Persamaan Kimia",
+      "subtopics": [
+        {
+          "code": "3.4.1",
+          "title": "Menulis Persamaan Kimia yang Seimbang",
+          "nodes": [
+            "Persamaan kimia boleh ditulis dalam bentuk perkataan atau menggunakan formula kimia",
+            "Bahan pemula/tindak balas di sebelah kiri, hasil tindak balas di sebelah kanan; anak panah → bermaksud \"menghasilkan\"",
+            "Keadaan fizik ditunjukkan: (p) pepejal, (ce) cecair, (g) gas, (ak) larutan akueus",
+            "Langkah: tulis dalam bentuk perkataan → tulis formula → semak keseimbangan → imbangkan dengan pekali → tulis keadaan fizik",
+            "H₂ + O₂ → H₂O tidak seimbang; 2H₂(g) + O₂(g) → 2H₂O(ce) telah seimbang",
+            "Persamaan kimia haruslah seimbang berdasarkan hukum keabadian jisim: jirim tidak boleh dicipta atau dimusnahkan",
+            "Oleh itu bilangan atom bagi setiap jenis unsur pada kedua-dua belah persamaan mestilah sama",
+            "Contoh persamaan seimbang: 2Na(p) + Cl₂(g) → 2NaCl(p)",
+            "Aktiviti 3.17: tulis persamaan seimbang bagi nitrogen + hidrogen → ammonia, natrium + air, penguraian kuprum(II) karbonat",
+            "Aktiviti 3.18: pemanasan kuprum(II) karbonat menghasilkan gas yang menggelapkan air kapur",
+            "Aktiviti 3.18: gas hidrogen + gas ammonia membentuk ammonium klorida; pemendakan kuning plumbum(II) iodida",
+            "Delta (Δ) di bawah anak panah menunjukkan pemanasan diperlukan dalam tindak balas kimia"
+          ]
+        },
+        {
+          "code": "3.4.2",
+          "title": "Mentafsir Persamaan Kimia Secara Kualitatif dan Kuantitatif",
+          "nodes": [
+            "Persamaan kimia boleh ditafsirkan secara kualitatif dan kuantitatif",
+            "Kualitatif: mengenal pasti bahan tindak balas dan hasil tindak balas serta keadaan fizik bahan",
+            "Kuantitatif: mengkaji stoikiometri persamaan kimia",
+            "Stoikiometri ialah kajian kuantitatif komposisi bahan yang terlibat dalam tindak balas kimia",
+            "Pekali dalam persamaan menunjukkan nisbah bahan: nisbah entiti asas dan nisbah bilangan mol",
+            "Contoh 2Na(p) + Cl₂(g) → 2NaCl(p): nisbah mol 2 : 1, juga boleh dibaca sebagai 1 : 0.5",
+            "Berdasarkan nisbah bilangan mol, masalah numerikal diselesaikan secara perkadaran",
+            "Bilangan mol ditukar kepada jisim, bilangan zarah atau isi padu gas melalui jisim molar, Nₐ atau isi padu molar",
+            "Aktiviti 3.19 (Think-Pair-Share): tafsirkan persamaan Aktiviti 3.18 dari aspek nisbah entiti asas dan nisbah mol"
+          ]
+        },
+        {
+          "code": "3.4.3",
+          "title": "Menyelesaikan Masalah Numerikal Stoikiometri",
+          "nodes": [
+            "Kaedah tiga langkah: bilangan mol → nisbah mol persamaan → kuantiti yang diminta",
+            "Langkah 1: Jisim ÷ Jisim molar; Langkah 2: guna nisbah bilangan mol; Langkah 3: Bilangan mol × Jisim molar",
+            "Contoh: 4Al(p) + 3O₂(g) → 2Al₂O₃(p); 5.4 g Al ÷ 27 g mol⁻¹ = 0.2 mol Al",
+            "Contoh: 4 mol Al menghasilkan 2 mol Al₂O₃ → 0.2 mol Al menghasilkan 0.1 mol Al₂O₃",
+            "Contoh: jisim Al₂O₃ = 0.1 × [2(27) + 3(16)] = 0.1 × 102 = 10.2 g",
+            "Latihan: CaCO₃(p) → CaO(p) + CO₂(g) — jisim CaCO₃ bagi 1.2 dm³ CO₂ pada keadaan bilik",
+            "Latihan: Zn(p) + 2HCl(ak) → ZnCl₂(ak) + H₂(g) — jisim zink bagi menghasilkan 0.5 mol H₂",
+            "Latihan: Fe₂O₃ + 3H₂ → 2Fe + 3H₂O — jisim sampel Fe₂O₃ bagi menghasilkan 5.6 g besi",
+            "Latihan: N₂ + 3H₂ → 2NH₃ — bilangan molekul NH₃ daripada 6.72 dm³ gas nitrogen pada STP",
+            "2KClO₃(p) → 2KCl(p) + 3O₂(g): lembaran kerja komputer untuk pelbagai kuantiti oksigen",
+            "Latihan: 2H₂O₂(ce) → 2H₂O(ce) + O₂(g) — isi padu O₂ pada STP daripada penguraian 30.6 g H₂O₂"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "JAR = jisim purata satu atom unsur ÷ (1/12 × jisim satu atom karbon-12); piawai karbon-12 sejak 1961",
+        "JMR = jumlah JAR semua atom dalam molekul; JFR = jumlah JAR semua atom dalam formula bahan ion",
+        "Mol ialah unit SI: 1 mol = 6.02214076 × 10²³ entiti asas = 6.02 × 10²³ zarah (pemalar Avogadro, Nₐ)",
+        "n = bilangan zarah ÷ Nₐ; n = jisim ÷ jisim molar; n = isi padu gas ÷ isi padu molar",
+        "Jisim molar = jisim satu mol bahan, unit g mol⁻¹, nilainya sama dengan jisim relatif bahan",
+        "Isi padu molar: 22.4 dm³ mol⁻¹ pada STP dan 24 dm³ mol⁻¹ pada keadaan bilik — untuk gas sahaja",
+        "Formula kimia = huruf atom + nombor subskrip; subskrip 1 tidak ditulis",
+        "Formula empirik = nisbah paling ringkas; formula molekul = bilangan sebenar atom dalam satu molekul",
+        "Formula empirik: jisim → bilangan mol → nisbah paling ringkas (Contoh 14: aluminium oksida = Al₂O₃)",
+        "Formula molekul = (Formula empirik)ₙ — n daripada JMR yang diberi (Contoh 15: CH₂, JMR 56 → C₄H₈)",
+        "Sebatian ion: kaedah silang kation dan anion; kation dinamakan dahulu; huruf Roman bagi ion berbilang cas",
+        "Persamaan kimia mesti seimbang (hukum keabadian jisim); tafsiran kualitatif dan kuantitatif",
+        "Stoikiometri: kira bilangan mol → guna nisbah mol persamaan → tukar ke kuantiti yang diminta"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "JAR = Jisim purata satu atom unsur ÷ (1/12 × Jisim satu atom karbon-12)",
+        "JMR = Σ JAR semua atom dalam molekul (cth. H₂O = 2(1) + 16 = 18; O₂ = 2(16) = 32)",
+        "JFR = Σ JAR semua atom dalam formula ion (cth. ZnCl₂ = 65 + 2(35.5) = 136)",
+        "Bilangan mol, n = Bilangan zarah ÷ Nₐ; Bilangan zarah = n × Nₐ",
+        "Pemalar Avogadro, Nₐ = 6.02214076 × 10²³ mol⁻¹ (pengiraan: 6.02 × 10²³ mol⁻¹)",
+        "n = Jisim (g) ÷ Jisim molar (g mol⁻¹); Jisim = n × Jisim molar",
+        "Jisim molar (g mol⁻¹) = nilai jisim relatif bahan (JAR/JMR/JFR)",
+        "Isi padu molar: 22.4 dm³ mol⁻¹ pada STP; 24 dm³ mol⁻¹ pada keadaan bilik",
+        "n = Isi padu gas ÷ Isi padu molar; Isi padu gas = n × Isi padu molar",
+        "Tukaran isi padu: 1 dm³ = 1000 cm³",
+        "Formula molekul = (Formula empirik)ₙ; n = JMR ÷ JMR bagi formula empirik",
+        "Nisbah mol atom setiap unsur = jisim (g) ÷ jisim molar unsur itu",
+        "STP: suhu 0 °C dan tekanan 1 atm; keadaan bilik: suhu 25 °C dan tekanan 1 atm"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Aktiviti 3.1: model atom karbon-12 dan unsur A, B, C pada neraca dua piring — deduksi JAR secara analogi",
+        "Aktiviti 3.2: model molekul X, Y, Z — deduksi JMR dan bandingkan dengan jumlah JAR atom penyusunnya",
+        "Tic-tac-toe dengan jisim relatif: kira jisim relatif bahan pada kad formula berpasangan",
+        "Aktiviti 3.8: bina kad memori hubung kait bilangan zarah, bilangan mol, jisim bahan dan isi padu gas",
+        "Aktiviti 3.11: tentukan formula empirik daripada data jisim dan peratus komposisi",
+        "Aktiviti 3.12: formula empirik MgO — bakar 10 cm pita magnesium dalam mangkuk pijar hingga jisim tetap",
+        "Aktiviti 3.13: formula empirik CuO — panaskan CuO dalam aliran gas hidrogen (zink + asid hidroklorik 1.0 mol dm⁻³)",
+        "Aktiviti 3.14: masalah formula empirik dan formula molekul (asid etanoik, hidrokarbon, pilihan baja)",
+        "Aktiviti 3.15: membina formula kimia sebatian ion menggunakan kad formula ion",
+        "Aktiviti 3.17: menulis persamaan kimia yang seimbang bagi pelbagai tindak balas",
+        "Aktiviti 3.18: pemanasan kuprum(II) karbonat + air kapur; pembentukan ammonium klorida; pemendakan plumbum(II) iodida",
+        "Aktiviti 3.19: mentafsir persamaan kimia secara kualitatif dan kuantitatif (Think-Pair-Share)"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Karbon-12 jadi piawai pada 1961: pepejal pada suhu bilik, mudah bergabung, kelimpahan isotop 99%",
+        "Satu atom karbon-12 diberi jisim tepat 12 unit; 1/12 jisimnya = 1 unit (jisim atom hidrogen)",
+        "JAR helium = 4; atom magnesium dua kali lebih berat daripada satu atom karbon-12",
+        "1 mol bahan mengandungi 6.02 × 10²³ zarah (betul kepada tiga angka bererti)",
+        "Nₐ dinamakan sempena Amedeo Avogadro (1776–1856), ahli sains Itali",
+        "12 g karbon = 1 mol; 6 g serbuk karbon = 0.5 mol",
+        "Pada STP, 1 mol gas neon dan 1 mol gas NO₂ masing-masing menempati 22.4 dm³",
+        "Nombor subskrip 1 tidak perlu ditulis dalam formula kimia",
+        "Ferum membentuk dua jenis ion: Fe²⁺ [ferum(II)] dan Fe³⁺ [ferum(III)]",
+        "Delta (Δ) di bawah anak panah menunjukkan pemanasan diperlukan"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Jisim atom relatif (JAR) — jisim purata satu atom unsur berbanding 1/12 jisim satu atom karbon-12",
+        "Jisim molekul relatif (JMR) — jisim purata satu molekul berbanding 1/12 jisim satu atom karbon-12",
+        "Jisim formula relatif (JFR) — jumlah JAR semua atom yang ditunjukkan oleh formula bahan ion",
+        "Mol — unit SI bagi kuantiti bahan; satu mol mengandungi 6.02214076 × 10²³ entiti asas",
+        "Pemalar Avogadro (Nₐ) — bilangan zarah dalam satu mol bahan, iaitu 6.02 × 10²³ mol⁻¹",
+        "Jisim molar — jisim satu mol bahan; unit g mol⁻¹",
+        "Isi padu molar — isi padu yang ditempati oleh 1 mol gas",
+        "STP — suhu dan tekanan piawai: 0 °C dan 1 atm",
+        "Formula kimia — perwakilan bahan kimia dengan huruf bagi atom dan nombor subskrip bagi bilangan atom",
+        "Formula empirik — formula dengan nisbah paling ringkas bilangan atom setiap jenis unsur",
+        "Formula molekul — formula dengan bilangan sebenar atom setiap jenis unsur dalam satu molekul",
+        "Kation — ion bercas positif dalam sebatian ion",
+        "Anion — ion bercas negatif dalam sebatian ion",
+        "Stoikiometri — kajian kuantitatif komposisi bahan yang terlibat dalam tindak balas kimia"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Apakah yang dimaksudkan dengan jisim molar dan isi padu molar?",
+        "Berikan hubung kait antara pemalar Avogadro, bilangan zarah dan bilangan mol.",
+        "Jisim atom relatif bagi nitrogen ialah 14 — nyatakan maksud pernyataan berdasarkan skala karbon-12.",
+        "Vitamin C, C₆H₈O₆: (a) apakah formula empiriknya? (b) berapakah jisim molekul relatifnya?",
+        "Berikan formula kimia bagi dua bahan aktif dalam antasid berlabel aluminium hidroksida dan magnesium karbonat.",
+        "Tulis persamaan kimia yang seimbang bagi respirasi aerobik glukosa, C₆H₁₂O₆.",
+        "Ferum(II) sulfat heptahidrat, FeSO₄·7H₂O: (a) jisim molar? (b) peratus besi di dalamnya?",
+        "Berikan takrifan jisim atom relatif berdasarkan skala karbon-12. (Uji Kendiri 3.1)",
+        "Hitungkan jisim molekul relatif atau jisim formula relatif bagi CH₄, Mg(NO₃)₂, H₂SO₄ dan HCOOH.",
+        "Hitungkan bilangan atom dalam 0.1 mol karbon, C dan 3.5 mol gas neon, Ne.",
+        "Satu sampel kalium bromida mengandungi 6.24 g kalium dan 12.8 g bromin — apakah formula empiriknya?"
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "JAR = jisim purata atom ÷ (1/12 × jisim atom karbon-12); piawai karbon-12 sejak 1961",
+          "JMR = jumlah JAR atom dalam molekul; JFR = jumlah JAR atom dalam formula ion",
+          "1 mol = 6.02214076 × 10²³ entiti asas = 6.02 × 10²³ zarah (Nₐ)",
+          "n = zarah ÷ Nₐ; n = jisim ÷ jisim molar; n = isi padu gas ÷ isi padu molar",
+          "Jisim molar = jisim 1 mol, unit g mol⁻¹, nilainya sama dengan jisim relatif",
+          "Isi padu molar: 22.4 dm³ mol⁻¹ (STP), 24 dm³ mol⁻¹ (keadaan bilik) — gas sahaja",
+          "Formula empirik = nisbah paling ringkas; formula molekul = (Formula empirik)ₙ",
+          "Sebatian ion: kaedah silang kation dan anion; kation dinamakan dahulu",
+          "Persamaan kimia mesti seimbang (hukum keabadian jisim); stoikiometri guna nisbah mol"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "JAR = jisim purata atom ÷ (1/12 × jisim atom karbon-12)",
+          "JMR = Σ JAR atom dalam molekul (H₂O = 18; O₂ = 32)",
+          "JFR = Σ JAR atom dalam formula ion (ZnCl₂ = 136)",
+          "n = bilangan zarah ÷ Nₐ; Nₐ = 6.02 × 10²³ mol⁻¹",
+          "n = jisim (g) ÷ jisim molar (g mol⁻¹); jisim = n × jisim molar",
+          "Isi padu molar: 22.4 dm³ mol⁻¹ (STP), 24 dm³ mol⁻¹ (keadaan bilik)",
+          "n = isi padu gas ÷ isi padu molar; 1 dm³ = 1000 cm³",
+          "Formula molekul = (Formula empirik)ₙ; n = JMR ÷ JMR empirik",
+          "STP: 0 °C, 1 atm; keadaan bilik: 25 °C, 1 atm"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Aktiviti 3.1 & 3.2: model sesendal pada neraca dua piring — analogi JAR dan JMR",
+          "Aktiviti 3.8: kad memori hubung kait zarah, mol, jisim dan isi padu gas",
+          "Aktiviti 3.12: formula empirik MgO — bakar pita magnesium hingga jisim tetap",
+          "Aktiviti 3.13: formula empirik CuO — panaskan dalam aliran gas hidrogen",
+          "Aktiviti 3.14: masalah formula empirik dan formula molekul",
+          "Aktiviti 3.15: bina formula sebatian ion dengan kad formula ion",
+          "Aktiviti 3.17: tulis persamaan kimia yang seimbang",
+          "Aktiviti 3.18: kuprum(II) karbonat + air kapur, ammonium klorida, plumbum(II) iodida",
+          "Aktiviti 3.19: tafsiran kualitatif dan kuantitatif (Think-Pair-Share)"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Karbon-12 piawai sejak 1961; kelimpahan isotop 99% → JAR tepat 12.0",
+          "1/12 jisim atom karbon-12 = 1 unit = jisim atom hidrogen",
+          "JAR helium = 4",
+          "1 mol = 6.02 × 10²³ zarah (tiga angka bererti)",
+          "Nₐ: Amedeo Avogadro (1776–1856)",
+          "12 g karbon = 1 mol; 6 g karbon = 0.5 mol",
+          "Pada STP: 1 mol Ne = 1 mol NO₂ = 22.4 dm³",
+          "Subskrip 1 tidak ditulis dalam formula kimia",
+          "Ferum: Fe²⁺ ferum(II), Fe³⁺ ferum(III)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Jisim atom relatif — jisim purata atom unsur ÷ (1/12 jisim atom karbon-12)",
+          "Jisim molekul relatif — jisim purata satu molekul berbanding 1/12 jisim atom karbon-12",
+          "Mol — unit SI kuantiti bahan; 6.02214076 × 10²³ entiti asas",
+          "Pemalar Avogadro — bilangan zarah dalam satu mol, 6.02 × 10²³ mol⁻¹",
+          "Jisim molar — jisim satu mol bahan (g mol⁻¹)",
+          "Isi padu molar — isi padu yang ditempati oleh 1 mol gas",
+          "Formula empirik — nisbah paling ringkas bilangan atom setiap unsur",
+          "Formula molekul — bilangan sebenar atom setiap unsur dalam satu molekul",
+          "Kation — ion bercas positif; Anion — ion bercas negatif",
+          "Stoikiometri — kajian kuantitatif komposisi bahan dalam tindak balas kimia"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Apakah yang dimaksudkan dengan jisim molar dan isi padu molar?",
+          "Berikan hubung kait antara pemalar Avogadro, bilangan zarah dan bilangan mol.",
+          "Nyatakan maksud JAR nitrogen (14) berdasarkan skala karbon-12.",
+          "Vitamin C, C₆H₈O₆: tentukan formula empirik dan jisim molekul relatifnya.",
+          "Berikan formula kimia bagi dua bahan aktif dalam antasid itu.",
+          "Tulis persamaan kimia seimbang bagi respirasi aerobik glukosa.",
+          "FeSO₄·7H₂O: hitungkan jisim molar dan peratus besi.",
+          "Hitungkan JMR/JFR bagi CH₄, Mg(NO₃)₂, H₂SO₄ dan HCOOH.",
+          "Kalium bromida (6.24 g K, 12.8 g Br) — apakah formula empiriknya?"
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "chapter": 4,
+  "slug": "bab-04-jadual-berkala-unsur",
+  "title": "Jadual Berkala Unsur",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 4: JADUAL BERKALA UNSUR",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "4.1",
+      "title": "Perkembangan Jadual Berkala Unsur",
+      "subtopics": [
+        {
+          "code": "4.1.1",
+          "title": "Menghuraikan sejarah perkembangan Jadual Berkala Unsur",
+          "nodes": [
+            "Jadual Berkala Unsur: pengelasan unsur kimia yang diketahui dalam bentuk jadual mengikut ciri-ciri tertentu",
+            "Lavoisier (1743–1794): mengelaskan unsur kepada kumpulan gas, bukan logam, logam dan oksida logam",
+            "Kelemahan Lavoisier: turut menganggap cahaya, haba dan sebatian sebagai unsur",
+            "Dobereiner (1780–1849): triad — jisim atom Sr hampir sama dengan purata Ca dan Ba; sifat kimia serupa",
+            "Contoh triad kedua: klorin (Cl), bromin (Br) dan iodin (I)",
+            "Klasifikasi Dobereiner terhad kepada beberapa unsur sahaja, tetapi mengaitkan sifat kimia dengan jisim atom",
+            "Newlands (1837–1898): menyusun unsur mengikut pertambahan jisim atom, tujuh unsur dalam satu baris",
+            "Hukum Oktaf: sifat unsur pertama berulang pada unsur kelapan; hanya dipatuhi 17 unsur pertama",
+            "Lothar Meyer (1830–1895): memplot isi padu atom melawan jisim atom; logam alkali berada pada puncak lengkung",
+            "Mendeleev (1834–1907): susun mengikut jisim atom, sifat serupa dalam lajur sama; tinggalkan ruang kosong",
+            "Mendeleev berjaya meramal sifat unsur yang belum ditemui melalui unsur di atas dan bawahnya",
+            "Moseley (1887–1915): kaji frekuensi sinar-X; menemui hubungan spektrum sinar-X dengan nombor proton",
+            "Moseley menyusun unsur mengikut tertib nombor proton menaik; ramal Tc, Pm, Hf dan Re"
+          ]
+        },
+        {
+          "code": "4.1.2",
+          "title": "Mendeduksikan prinsip asas penyusunan unsur dalam Jadual Berkala Unsur",
+          "nodes": [
+            "Unsur disusun mengikut tertib nombor proton yang menaik, iaitu daripada 1 hingga 118",
+            "Unsur yang mempunyai sifat kimia serupa diletakkan dalam lajur menegak yang sama",
+            "Pengelasan secara sistematik membolehkan ciri-ciri unsur diketahui melalui kedudukannya (cth. klorin)",
+            "Penemuan unsur baharu Kala 7: nihonium (Nh), moscovium (Mc), tennessine (Ts) dan oganesson (Og)",
+            "Unsur baharu dinamakan sempena nama lokasi atau nama ahli sains",
+            "Banyak teori ditemui ahli sains sebelum Jadual Berkala Unsur moden dihasilkan",
+            "Aktiviti 4.1 (Think-Pair-Share): membincangkan kepentingan pengelasan unsur"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.2",
+      "title": "Susunan Unsur dalam Jadual Berkala Unsur Moden",
+      "subtopics": [
+        {
+          "code": "4.2.1",
+          "title": "Memerihalkan Jadual Berkala Unsur moden",
+          "nodes": [
+            "JBU moden: pengelasan sistematik mengikut tertib menaik nombor proton dari kiri ke kanan dan atas ke bawah",
+            "Lajur menegak dinamakan Kumpulan; terdapat 18 kumpulan dalam Jadual Berkala Unsur",
+            "Kedudukan kumpulan sesuatu unsur ditentukan oleh bilangan elektron valens",
+            "Elektron valens 1 atau 2: kumpulan = bilangan elektron valens",
+            "Elektron valens 3 hingga 8: kumpulan = bilangan elektron valens + 10",
+            "Baris mengufuk dinamakan Kala; terdapat tujuh kala dalam Jadual Berkala Unsur",
+            "Kedudukan kala sesuatu unsur ditentukan oleh bilangan petala yang berisi elektron",
+            "Aktiviti 4.2 (Round Table): meramal kumpulan dan kala berdasarkan susunan elektron unsur",
+            "Contoh: Li (2.1) → kumpulan 1, kala 2; Kr (2.8.18.8) → kumpulan 18, kala 4"
+          ]
+        },
+        {
+          "code": "4.2.2",
+          "title": "Merumuskan hubungan antara nombor proton dengan kedudukan unsur dalam Jadual Berkala Unsur",
+          "nodes": [
+            "Jadual 4.1 mengaitkan nombor proton, susunan elektron, elektron valens, kumpulan dan kala",
+            "Litium: nombor proton 3, susunan 2.1, elektron valens 1 → kumpulan 1, kala 2",
+            "Kalsium: nombor proton 20, susunan 2.8.8.2, elektron valens 2 → kumpulan 2, kala 4",
+            "Aluminium: proton 13, susunan 2.8.3 → kumpulan 3 + 10 = 13, kala 3",
+            "Silikon: proton 14, susunan 2.8.4 → kumpulan 4 + 10 = 14, kala 3",
+            "Nitrogen: proton 7, susunan 2.5 → kumpulan 15, kala 2; Oksigen: proton 8, 2.6 → kumpulan 16",
+            "Bromin: proton 35, susunan 2.8.18.7 → kumpulan 17, kala 4",
+            "Kripton: proton 36, susunan 2.8.18.8 → kumpulan 18, kala 4",
+            "Bilangan petala yang berisi elektron sama dengan kala unsur tersebut"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.3",
+      "title": "Unsur dalam Kumpulan 18",
+      "subtopics": [
+        {
+          "code": "4.3.1",
+          "title": "Menghubungkaitkan sifat lengai unsur Kumpulan 18 dengan kestabilannya",
+          "nodes": [
+            "Kumpulan 18: helium (He), neon (Ne), argon (Ar), kripton (Kr), xenon (Xe), radon (Rn) dan oganesson (Og)",
+            "Unsur Kumpulan 18 dikenali sebagai gas adi; gas adi juga dikenali sebagai gas nadir",
+            "Gas adi tidak reaktif secara kimia kerana petala valens diisi penuh dengan elektron",
+            "Gas adi telah mencapai susunan elektron duplet atau oktet yang stabil",
+            "Atom gas adi tidak menderma, menerima atau berkongsi elektron dengan atom unsur lain",
+            "Atom gas adi wujud sebagai monoatom",
+            "Aktiviti 4.3: menghubungkaitkan sifat lengai dengan kestabilan susunan elektron duplet dan oktet"
+          ]
+        },
+        {
+          "code": "4.3.2",
+          "title": "Mengitlak perubahan sifat fizik unsur apabila menuruni Kumpulan 18",
+          "nodes": [
+            "Menuruni kumpulan: saiz jejari atom bertambah disebabkan pertambahan elektron dan petala",
+            "Jejari atom: He 0.050 nm, Ne 0.070 nm, Ar 0.094 nm, Kr 0.109 nm, Xe 0.130 nm",
+            "Takat lebur bertambah: He −270 °C, Ar −189 °C, Xe −122 °C, Rn −71 °C",
+            "Takat didih bertambah: He −269 °C, Ar −186 °C, Xe −108 °C, Rn −62 °C",
+            "Ketumpatan bertambah: He 0.00017, Ar 0.00170, Xe 0.00550 g cm⁻³",
+            "Pertambahan saiz atom meningkatkan daya tarikan antara atom",
+            "Daya tarikan semakin kuat → lebih banyak tenaga haba diperlukan untuk mengatasinya",
+            "Aktiviti 4.4 (Three Stray One Stay): model 2D/3D membandingkan sifat fizik unsur Kumpulan 18"
+          ]
+        },
+        {
+          "code": "4.3.3",
+          "title": "Memerihalkan kegunaan unsur Kumpulan 18 dalam kehidupan harian",
+          "nodes": [
+            "Diisikan ke dalam belon kaji cuaca",
+            "Digunakan di dalam tangki oksigen penyelam",
+            "Digunakan di dalam lampu papan iklan",
+            "Digunakan di dalam lampu denyar kilat pada kamera",
+            "Digunakan di dalam laser untuk rawatan retina mata",
+            "Digunakan untuk merawat kanser",
+            "Aktiviti: menonton video dan merumuskan kegunaan unsur Kumpulan 18 dalam bentuk grafik"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.4",
+      "title": "Unsur dalam Kumpulan 1",
+      "subtopics": [
+        {
+          "code": "4.4.1",
+          "title": "Mengitlak perubahan sifat fizik unsur apabila menuruni Kumpulan 1",
+          "nodes": [
+            "Kumpulan 1: litium (Li), natrium (Na), kalium (K), rubidium (Rb), sesium (Cs) dan fransium (Fr)",
+            "Unsur Kumpulan 1 dikenali sebagai logam alkali",
+            "Menuruni kumpulan: jejari atom meningkat — Li 0.133 nm, Na 0.186 nm, K 0.203 nm",
+            "Takat lebur berkurang: Li 186 °C, Na 98 °C, K 64 °C",
+            "Takat didih berkurang: Li 1342 °C, Na 880 °C, K 760 °C",
+            "Rendah berbanding ferum: takat lebur 1540 °C dan takat didih 2760 °C",
+            "Sebab: saiz atom bertambah → ikatan logam semakin lemah → kurang tenaga haba diperlukan",
+            "Logam yang lembut, ketumpatan rendah dan terapung di atas permukaan air",
+            "Permukaan kelabu yang berkilat pada suhu bilik"
+          ]
+        },
+        {
+          "code": "4.4.2",
+          "title": "Mengkaji sifat kimia melalui eksperimen bagi tindak balas antara unsur Kumpulan 1 dan air, gas oksigen serta klorin",
+          "nodes": [
+            "Eksperimen 4.1: mengkaji sifat kimia unsur Kumpulan 1 dengan air, oksigen dan klorin",
+            "Hipotesis: menuruni Kumpulan 1, tindak balas logam alkali dengan air semakin reaktif",
+            "Pemboleh ubah: dimanipulasikan jenis logam alkali; bergerak balas kereaktifan; dimalarkan saiz logam",
+            "Bahan: litium, natrium, kalium, air suling, kertas turas, litmus merah, gas oksigen dan klorin",
+            "Bahagian A (demonstrasi guru): potong litium kecil, keringkan, masukkan perlahan ke besen air suling",
+            "Uji larutan dengan kertas litmus merah selepas tindak balas; ulang dengan natrium dan kalium",
+            "Bahagian B: panaskan litium pada sudu balang gas, masukkan cepat ke balang gas oksigen",
+            "Tambah 10.0 cm³ air, goncang dan uji litmus merah; ulang dengan natrium dan kalium",
+            "Bahagian C: prosedur sama menggunakan gas klorin",
+            "2Li(p) + 2H₂O(ce) → 2LiOH(ak) + H₂(g): larutan hidroksida bersifat alkali dan gas hidrogen",
+            "4Li(p) + O₂(g) → 2Li₂O(p): pepejal putih oksida logam; Li₂O(p) + H₂O(ce) → 2LiOH(ak)",
+            "2Na(p) + Cl₂(g) → 2NaCl(p): pepejal putih logam klorida",
+            "Kesimpulan: hipotesis diterima; sediakan laporan lengkap selepas menjalankan eksperimen"
+          ]
+        },
+        {
+          "code": "4.4.3",
+          "title": "Mengitlak perubahan kereaktifan unsur apabila menuruni Kumpulan 1",
+          "nodes": [
+            "Melalui Eksperimen 4.1, kereaktifan unsur bertambah apabila menuruni Kumpulan 1",
+            "Kereaktifan dikaitkan dengan kecenderungan atom menderma elektron valens",
+            "Bilangan petala yang berisi elektron bertambah → pertambahan saiz atom",
+            "Elektron valens terletak semakin jauh daripada nukleus atom",
+            "Daya tarikan nukleus terhadap elektron valens semakin lemah",
+            "Elektron valens semakin mudah didermakan, menyebabkan atom lebih reaktif",
+            "Tertib kereaktifan menaik: litium < natrium < kalium"
+          ]
+        },
+        {
+          "code": "4.4.4",
+          "title": "Menaakul sifat fizik dan sifat kimia unsur lain dalam Kumpulan 1",
+          "nodes": [
+            "Rubidium, sesium dan fransium: logam lembut, permukaan berkilat, takat lebur dan didih rendah",
+            "Rubidium dan sesium merupakan logam yang sangat aktif dan mudah terbakar",
+            "Rubidium dan sesium biasanya bergabung dengan unsur lain, sukar dipisahkan secara kimia",
+            "Fransium merupakan isotop radioaktif yang tidak stabil dan mempunyai jangka masa hayat pendek",
+            "Ketiga-tiga unsur ini sangat reaktif, bertindak balas dengan air dan oksigen",
+            "Bateri litium boleh meletup apabila dicas berlebihan; guna pengecas asli dan berkualiti",
+            "Gambar foto 4.1: kegunaan beberapa unsur Kumpulan 1 dalam kehidupan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.5",
+      "title": "Unsur dalam Kumpulan 17",
+      "subtopics": [
+        {
+          "code": "4.5.1",
+          "title": "Mengitlak perubahan sifat fizik unsur apabila menuruni Kumpulan 17",
+          "nodes": [
+            "Kumpulan 17: fluorin (F), klorin (Cl), bromin (Br), iodin (I), astatin (At) dan tennessine (Ts)",
+            "Unsur Kumpulan 17 dikenali sebagai halogen dan wujud sebagai molekul dwiatom",
+            "Menuruni kumpulan: keadaan fizik berubah daripada gas → cecair → pepejal pada suhu bilik",
+            "Klorin (Cl₂) gas, bromin (Br₂) cecair, iodin (I₂) pepejal",
+            "Takat lebur bertambah: Cl₂ −101 °C, Br₂ −7 °C, I₂ 114 °C",
+            "Takat didih bertambah: Cl₂ −34 °C, Br₂ 59 °C, I₂ 184 °C",
+            "Ketumpatan bertambah: Cl₂ 0.00300, Br₂ 3.11900, I₂ 4.95000 g cm⁻³",
+            "Sebab: saiz molekul bertambah → daya tarikan antara molekul semakin kuat",
+            "Warna: klorin kuning kehijauan, bromin perang kemerahan, iodin hitam keunguan"
+          ]
+        },
+        {
+          "code": "4.5.2",
+          "title": "Merumuskan sifat kimia unsur Kumpulan 17",
+          "nodes": [
+            "Tujuh elektron dalam petala valens; menerima satu elektron → ion bercas −1 (X + e⁻ → X⁻)",
+            "Dengan air: larutan berasid terbentuk; klorin + air → asid hidroklorik dan asid hipoklorus",
+            "Dengan logam: halida logam terbentuk; ferum + bromin → ferum(III) bromida",
+            "Dengan larutan beralkali: halida logam, halat logam dan air terbentuk",
+            "I₂(p) + 2NaOH(ak) → NaI(ak) + NaOI(ak) + H₂O(ce)",
+            "Semua halogen larut dalam pelarut organik dan tidak mengkonduksikan haba serta elektrik",
+            "Fluorin: gas beracun kuning muda, sangat reaktif, bersifat mengakis; F₂ + H₂ boleh menghasilkan letupan kuat",
+            "Astatin: unsur radioaktif yang sukar dijumpai kerana tidak stabil secara kimia",
+            "Antoine Balard menemui asid hipoklorus daripada gas klorin dan ampian cair merkuri(II) oksida"
+          ]
+        },
+        {
+          "code": "4.5.3",
+          "title": "Mengitlak perubahan kereaktifan unsur apabila menuruni Kumpulan 17",
+          "nodes": [
+            "Kereaktifan unsur akan berkurang apabila menuruni Kumpulan 17",
+            "Pertambahan saiz atom menyebabkan petala valens semakin jauh daripada nukleus atom",
+            "Daya tarikan nukleus terhadap elektron menjadi semakin lemah",
+            "Keadaan ini menyebabkan kesukaran dalam menarik elektron untuk memenuhi petala valens",
+            "Tertib kereaktifan menaik: fluorin > klorin > bromin > iodin",
+            "Halogen merupakan unsur bukan logam yang reaktif",
+            "Halogen bertindak balas dengan air, logam dan alkali dengan kadar kereaktifan yang berbeza"
+          ]
+        },
+        {
+          "code": "4.5.4",
+          "title": "Menaakul sifat fizik dan sifat kimia unsur lain dalam Kumpulan 17",
+          "nodes": [
+            "Fluorin sangat reaktif berbanding iodin; tindak balas dengan hampir semua unsur lain sangat cergas",
+            "Astatin tidak digunakan di dalam makmal kerana radioaktif dan tidak stabil secara kimia",
+            "Klorin digunakan untuk membunuh bakteria atau organisma berbahaya dalam kolam renang",
+            "Bau kuat kolam renang daripada tindak balas urea (peluh) dengan klorin → trikloramina",
+            "Gambar foto 4.2: contoh kegunaan harian klorin, bromin dan iodin",
+            "Aktiviti 4.7: forum langkah keselamatan dalam mengendalikan unsur Kumpulan 17",
+            "Klorin dan bromin berbahaya; langkah keselamatan makmal perlu dipatuhi semasa mengendalinya"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.6",
+      "title": "Unsur dalam Kala 3",
+      "subtopics": [
+        {
+          "code": "4.6.1",
+          "title": "Menghuraikan trend perubahan sifat fizik unsur merentasi Kala 3",
+          "nodes": [
+            "Kala 3: natrium (Na), magnesium (Mg), aluminium (Al), silikon (Si), fosforus (P), sulfur (S), klorin (Cl) dan argon (Ar)",
+            "Merentasi kiri ke kanan: saiz atom berkurang — jejari 0.186 nm (Na) → 0.094 nm (Ar)",
+            "Keelektronegatifan meningkat: Na 1.2, Mg 1.5, Al 1.8, Si 2.1, P 2.5, S 3.0",
+            "Sebab: bilangan proton bertambah → cas nukleus bertambah → daya tarikan nukleus pada elektron bertambah",
+            "Keadaan fizik berubah daripada pepejal kepada gas",
+            "Logam (Na, Mg, Al) → separa logam/metaloid (Si) → bukan logam (P, S, Cl, Ar)",
+            "Magnesium digunakan sebagai bahan penyala api",
+            "Fosforus digunakan sebagai bahan racun bunga api"
+          ]
+        },
+        {
+          "code": "4.6.2",
+          "title": "Mengeksperimen untuk melihat perubahan sifat kimia oksida unsur apabila merentasi Kala 3",
+          "nodes": [
+            "Eksperimen 4.2: mengkaji perubahan sifat kimia oksida unsur merentasi Kala 3",
+            "Hipotesis: merentasi Kala 3, oksida unsur berubah sifat daripada bes kepada asid",
+            "Pemboleh ubah: jenis oksida (dimanipulasikan), perubahan sifat oksida (bergerak balas), isi padu air (dimalarkan)",
+            "Bahan: Na₂O, MgO, Al₂O₃, gas SO₂, SiO₂, air suling, NaOH 2.0 mol dm⁻³, HNO₃ 2.0 mol dm⁻³",
+            "Bahagian A: tuang 10.0 cm³ air suling ke separuh spatula oksida, goncang, ukur pH dengan meter pH",
+            "Ulang bahagian A dengan magnesium oksida, aluminium oksida dan sulfur dioksida",
+            "Bahagian B: 5.0 cm³ NaOH dan 5.0 cm³ HNO₃ dalam dua tabung berasingan + MgO, panaskan perlahan",
+            "Perhatikan keterlarutan oksida; ulang dengan aluminium oksida dan silikon(IV) oksida",
+            "Trend: oksida bes → oksida amfoterik → oksida asid (Na₂O, MgO → Al₂O₃ → SiO₂)",
+            "Oksida bes Kumpulan 1 dan 2: larut air → larutan beralkali; + asid → garam dan air",
+            "Aluminium oksida bersifat amfoterik: bertindak sebagai asid dan bes",
+            "Oksida Kumpulan 14, 15, 16 dan 17 bersifat asid: larut air → berasid; + alkali → garam dan air",
+            "Aktiviti (Round Table): meramal perubahan sifat unsur merentasi Kala 2"
+          ]
+        },
+        {
+          "code": "4.6.3",
+          "title": "Memerihalkan kegunaan unsur separa logam",
+          "nodes": [
+            "Unsur separa logam atau metaloid mempunyai sifat logam dan sifat bukan logam",
+            "Metaloid merupakan konduktor elektrik yang lemah",
+            "Metaloid merupakan konduktor elektrik yang baik pada suhu yang tinggi",
+            "Silikon digunakan sebagai semikonduktor dalam penghasilan mikrocip elektronik",
+            "Mikrocip elektronik digunakan dalam pembuatan komputer dan telefon bimbit",
+            "Silikon dan germanium digunakan dalam industri mikroelektronik",
+            "Aktiviti (Gallery Walk): penggunaan silikon dan germanium dalam industri mikroelektronik"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.7",
+      "title": "Unsur Peralihan",
+      "subtopics": [
+        {
+          "code": "4.7.1",
+          "title": "Mengenal pasti kedudukan unsur peralihan dalam Jadual Berkala Unsur",
+          "nodes": [
+            "Unsur peralihan terletak di antara Kumpulan 2 dan 13 dalam Jadual Berkala Unsur",
+            "Contoh unsur peralihan: kromium (Cr), mangan (Mn), ferum (Fe) dan kuprum (Cu)",
+            "Rajah 4.16 menunjukkan kedudukan unsur peralihan (bahagian kuning) dalam JBU",
+            "Semua unsur peralihan ialah logam",
+            "Ciri am: takat lebur dan takat didih tinggi, keras, permukaan berkilat, bersifat mulur serta boleh ditempa",
+            "Skandium dan zink tidak dianggap unsur peralihan kerana tidak menunjukkan ciri logam peralihan",
+            "Unsur peralihan turut merangkumi blok lantanid dan aktinid dalam JBU"
+          ]
+        },
+        {
+          "code": "4.7.2",
+          "title": "Menjelaskan dengan contoh ciri-ciri istimewa bagi beberapa unsur peralihan",
+          "nodes": [
+            "Ciri istimewa 1: unsur peralihan berupaya membentuk ion berwarna",
+            "Ion mangan(II) Mn²⁺(ak) merah jambu, ion manganat(VII) MnO₄⁻(ak) ungu, ion kuprum(II) Cu²⁺(ak) biru",
+            "Sebatian berwarna: CrCl₃, K₂Cr₂O₇, KMnO₄, Cu₂O, CuO, FeSO₄ dan FeCl₃",
+            "Ciri istimewa 2: mempunyai pelbagai nombor pengoksidaan — Mn (+2, +4, +7), Cu (+1, +2)",
+            "MnCl₂ (+2), MnO₂ (+4), KMnO₄ (+7), Cu₂O (+1), CuO (+2)",
+            "Ciri istimewa 3: membentuk ion kompleks — [Cu(NH₃)₄]²⁺ dan [Fe(CN)₆]⁴⁻",
+            "Ciri istimewa 4: berfungsi sebagai mangkin dalam bidang perindustrian",
+            "Batu permata: delima (kromium), nilam (ferum, titanium), kecubung (mangan)",
+            "Aktiviti pembelajaran berasaskan masalah: kumpulkan maklumat ciri-ciri istimewa unsur peralihan"
+          ]
+        },
+        {
+          "code": "4.7.3",
+          "title": "Menyenaraikan kegunaan unsur peralihan dalam industri",
+          "nodes": [
+            "Ferum digunakan dalam Proses Haber untuk menghasilkan ammonia, NH₃",
+            "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) pada 450–550 °C dengan mangkin Fe",
+            "Vanadium(V) oksida digunakan dalam Proses Sentuh untuk menghasilkan asid sulfurik, H₂SO₄",
+            "Mangan digunakan untuk membuat kaca tingkap berwarna",
+            "Ferum digunakan untuk membuat jembatan",
+            "Titanium digunakan untuk membuat cat",
+            "Aktiviti: hasilkan buku skrap, brosur, pamphlet atau poster kegunaan unsur peralihan dalam industri"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "JBU moden: unsur disusun ikut nombor proton menaik (1–118); sifat kimia serupa dalam lajur sama",
+        "Sejarah: Lavoisier → Dobereiner (triad) → Newlands (Hukum Oktaf) → Meyer → Mendeleev → Moseley",
+        "Moseley menyusun ikut nombor proton dan meramal empat unsur: Tc, Pm, Hf dan Re",
+        "18 kumpulan ditentukan oleh bilangan elektron valens; 7 kala ditentukan oleh petala berisi elektron",
+        "Kumpulan 18 gas adi: lengai kerana susunan duplet/oktet stabil; wujud sebagai monoatom",
+        "Menuruni Kumpulan 18: jejari atom, takat lebur, takat didih dan ketumpatan bertambah",
+        "Kumpulan 1 logam alkali: satu elektron valens → ion +1; kereaktifan bertambah menuruni kumpulan",
+        "Kumpulan 17 halogen dwiatom: tujuh elektron valens → ion −1; kereaktifan berkurang menuruni kumpulan",
+        "Kala 3: saiz atom berkurang, keelektronegatifan bertambah; oksida bes → amfoterik → asid",
+        "Metaloid (silikon) ialah semikonduktor dalam mikrocip elektronik",
+        "Unsur peralihan (Kumpulan 2–13): ion berwarna, pelbagai nombor pengoksidaan, ion kompleks dan mangkin"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "M → M⁺ + e⁻ (logam alkali menderma satu elektron)",
+        "X + e⁻ → X⁻ (halogen menerima satu elektron)",
+        "2Li(p) + 2H₂O(ce) → 2LiOH(ak) + H₂(g)",
+        "4Li(p) + O₂(g) → 2Li₂O(p)",
+        "Li₂O(p) + H₂O(ce) → 2LiOH(ak)",
+        "2Na(p) + Cl₂(g) → 2NaCl(p)",
+        "I₂(p) + 2NaOH(ak) → NaI(ak) + NaOI(ak) + H₂O(ce)",
+        "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) — 450–550 °C, mangkin Fe",
+        "Kumpulan = elektron valens (1–2) atau elektron valens + 10 (3–8)",
+        "Kala = bilangan petala yang berisi elektron",
+        "Unit: jejari atom nm, ketumpatan g cm⁻³, suhu °C, keelektronegatifan (tanpa unit)"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Eksperimen 4.1: sifat kimia unsur Kumpulan 1 dengan air, oksigen dan klorin",
+        "Hipotesis: kereaktifan logam alkali bertambah apabila menuruni Kumpulan 1",
+        "Pemboleh ubah: jenis logam alkali (dimalarkan: saiz logam)",
+        "Prosedur A: litium kecil + besen air suling, uji dengan litmus merah; ulang dengan Na dan K",
+        "Prosedur B: panaskan litium pada sudu balang gas → balang O₂; tambah 10.0 cm³ air, goncang, uji litmus",
+        "Prosedur C: prosedur sama menggunakan gas klorin",
+        "Eksperimen 4.2: sifat kimia oksida unsur merentasi Kala 3",
+        "Hipotesis: oksida unsur berubah daripada bes kepada asid merentasi Kala 3",
+        "Bahagian A: 10.0 cm³ air suling + oksida, ukur pH dengan meter pH",
+        "Bahagian B: 5.0 cm³ NaOH dan 5.0 cm³ HNO₃ 2.0 mol dm⁻³ + oksida, panaskan, perhatikan keterlarutan",
+        "Aktiviti 4.2 (Round Table): meramal kumpulan dan kala daripada susunan elektron"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Unsur baharu Kala 7: nihonium (Nh), moscovium (Mc), tennessine (Ts), oganesson (Og)",
+        "Moseley meramal teknetium (Tc), prometium (Pm), hafnium (Hf) dan renium (Re)",
+        "Gas adi = gas nadir; helium mencapai duplet, unsur lain mencapai oktet",
+        "Helium: jejari 0.050 nm, takat lebur −270 °C, ketumpatan 0.00017 g cm⁻³",
+        "Kalium: takat lebur 64 °C, takat didih 760 °C; ferum: 1540 °C dan 2760 °C",
+        "Logam alkali lembut, ketumpatan rendah dan terapung di atas air",
+        "Halogen: Cl₂ gas kuning kehijauan, Br₂ cecair perang kemerahan, I₂ pepejal hitam keunguan",
+        "Kala 3: jejari atom Na 0.186 nm → Ar 0.094 nm; keelektronegatifan Na 1.2 → S 3.0",
+        "Skandium dan zink bukan dianggap unsur peralihan",
+        "Ion warna: Mn²⁺ merah jambu, MnO₄⁻ ungu, Cu²⁺ biru",
+        "Bateri litium boleh meletup jika dicas berlebihan — guna pengecas asli dan berkualiti"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Jadual Berkala Unsur — pengelasan unsur kimia dalam bentuk jadual mengikut ciri-ciri tertentu",
+        "Triad — kumpulan tiga unsur yang mempunyai sifat kimia serupa (Dobereiner)",
+        "Hukum Oktaf — sifat unsur pertama berulang pada unsur kelapan (Newlands)",
+        "Kumpulan — lajur menegak dalam JBU; kedudukan ditentukan oleh bilangan elektron valens",
+        "Kala — baris mengufuk dalam JBU; kedudukan ditentukan oleh bilangan petala berisi elektron",
+        "Elektron valens — elektron pada petala terluar atom yang terlibat dalam tindak balas kimia",
+        "Gas adi — unsur Kumpulan 18 yang lengai; juga dikenali sebagai gas nadir",
+        "Duplet dan oktet — susunan elektron stabil berisi dua atau lapan elektron pada petala valens",
+        "Logam alkali — unsur Kumpulan 1 yang lembut, ketumpatan rendah dan sangat reaktif",
+        "Halogen — unsur Kumpulan 17 yang wujud sebagai molekul dwiatom",
+        "Oksida amfoterik — oksida yang berkeupayaan bertindak sebagai asid dan bes",
+        "Semikonduktor — bahan yang mengkonduksikan elektrik baik pada suhu tinggi (cth. silikon)",
+        "Unsur peralihan — logam antara Kumpulan 2 dan 13 yang mempunyai ciri-ciri istimewa",
+        "Mangkin — bahan yang mempercepat tindak balas dalam industri tanpa dimusnahkan"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Bagaimanakah Moseley menyusun unsur dalam Jadual Berkala Unsur?",
+        "Unsur X mempunyai nombor proton 35: nyatakan kumpulan dan kala unsur X dalam JBU.",
+        "Apakah bahan yang sesuai untuk membuat lampu elektrik berwarna-warni di restoran?",
+        "Nyatakan sifat fizik dan sifat kimia unsur dengan susunan elektron 2.8.8.1.",
+        "Nyatakan unsur dalam Kala 3 yang membentuk oksida amfoterik.",
+        "Tulis susunan elektron bagi atom X dan Y serta dua perbezaan sifat kimianya.",
+        "Mengapakah kereaktifan unsur kumpulan logam alkali bertambah menuruni kumpulan, tetapi halogen berkurang?",
+        "Jelaskan mengapa neon (Ne) tidak bertindak balas dengan unsur lain.",
+        "Bandingkan takat didih helium dan argon dan terangkan perbezaannya.",
+        "Nyatakan tiga sifat fizik unsur apabila menuruni Kumpulan 17.",
+        "Mengapakah fluorin lebih reaktif berbanding dengan iodin?",
+        "Jelaskan mengapa astatin tidak digunakan di dalam makmal."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "JBU moden: ikut nombor proton menaik (1–118); sifat serupa dalam lajur sama",
+          "Sejarah: Lavoisier → Dobereiner → Newlands → Meyer → Mendeleev → Moseley",
+          "18 kumpulan (elektron valens), 7 kala (petala berisi elektron)",
+          "Kumpulan 18 gas adi: duplet/oktet stabil → lengai, wujud sebagai monoatom",
+          "Menuruni Kumpulan 18: jejari, takat lebur/didih, ketumpatan bertambah",
+          "Kumpulan 1 logam alkali: ion +1; kereaktifan bertambah menuruni kumpulan",
+          "Kumpulan 17 halogen: ion −1; kereaktifan berkurang menuruni kumpulan",
+          "Kala 3: saiz atom berkurang, keelektronegatifan bertambah",
+          "Oksida: bes → amfoterik → asid merentasi Kala 3",
+          "Unsur peralihan: ion berwarna, pelbagai nombor pengoksidaan, ion kompleks, mangkin"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "M → M⁺ + e⁻ (logam alkali)",
+          "X + e⁻ → X⁻ (halogen)",
+          "2Li + 2H₂O → 2LiOH + H₂",
+          "4Li + O₂ → 2Li₂O; Li₂O + H₂O → 2LiOH",
+          "2Na + Cl₂ → 2NaCl",
+          "I₂ + 2NaOH → NaI + NaOI + H₂O",
+          "N₂ + 3H₂ ⇌ 2NH₃ (450–550 °C, mangkin Fe)",
+          "Kumpulan = elektron valens (+10 jika 3–8)",
+          "Kala = bilangan petala berisi elektron",
+          "Unit: nm, g cm⁻³, °C"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Eksperimen 4.1: sifat kimia Kumpulan 1 dengan air, oksigen, klorin",
+          "Hipotesis: kereaktifan logam alkali bertambah menuruni kumpulan",
+          "Pemboleh ubah: jenis logam alkali; kereaktifan; saiz logam dimalarkan",
+          "Litium + besen air suling, uji litmus merah; ulang dengan Na dan K",
+          "Litium dipanaskan dalam balang O₂; tambah 10.0 cm³ air, goncang, uji litmus",
+          "Prosedur sama dengan gas klorin",
+          "Eksperimen 4.2: sifat kimia oksida unsur merentasi Kala 3",
+          "Bahagian A: 10.0 cm³ air suling + oksida, ukur pH",
+          "Bahagian B: 5.0 cm³ NaOH dan 5.0 cm³ HNO₃ 2.0 mol dm⁻³, panaskan, perhatikan keterlarutan"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Unsur baharu Kala 7: Nh, Mc, Ts, Og; Moseley ramal Tc, Pm, Hf, Re",
+          "Gas adi = gas nadir; He duplet, yang lain oktet",
+          "He: jejari 0.050 nm, takat lebur −270 °C",
+          "K: takat lebur 64 °C, didih 760 °C; ferum 1540 °C / 2760 °C",
+          "Logam alkali terapung di atas air",
+          "Halogen: Cl₂ gas, Br₂ cecair, I₂ pepejal pada suhu bilik",
+          "Kala 3: jejari Na 0.186 nm → Ar 0.094 nm; keelektronegatifan Na 1.2 → S 3.0",
+          "Skandium dan zink bukan unsur peralihan",
+          "Ion warna: Mn²⁺ merah jambu, MnO₄⁻ ungu, Cu²⁺ biru",
+          "Bateri litium boleh meletup jika dicas berlebihan"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Jadual Berkala Unsur — pengelasan unsur mengikut ciri-ciri tertentu",
+          "Hukum Oktaf — sifat unsur pertama berulang pada unsur kelapan",
+          "Kumpulan — lajur menegak; ikut bilangan elektron valens",
+          "Kala — baris mengufuk; ikut petala berisi elektron",
+          "Gas adi — unsur Kumpulan 18 yang lengai (gas nadir)",
+          "Duplet/Oktet — susunan elektron stabil 2 atau 8 elektron",
+          "Logam alkali — unsur Kumpulan 1 yang lembut dan reaktif",
+          "Halogen — unsur Kumpulan 17, molekul dwiatom",
+          "Oksida amfoterik — oksida yang bertindak sebagai asid dan bes",
+          "Semikonduktor — konduktor elektrik baik pada suhu tinggi (silikon)",
+          "Unsur peralihan — logam Kumpulan 2–13 dengan ciri istimewa"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Bagaimanakah Moseley menyusun unsur dalam Jadual Berkala Unsur?",
+          "Unsur X (nombor proton 35): nyatakan kumpulan dan kala X.",
+          "Apakah bahan sesuai untuk lampu elektrik berwarna-warni restoran?",
+          "Nyatakan sifat fizik dan sifat kimia unsur dengan susunan elektron 2.8.8.1.",
+          "Nyatakan unsur Kala 3 yang membentuk oksida amfoterik.",
+          "Tulis susunan elektron atom X dan Y serta dua perbezaan sifat kimianya.",
+          "Mengapakah kereaktifan logam alkali bertambah, tetapi halogen berkurang menuruni kumpulan?",
+          "Jelaskan mengapa neon tidak bertindak balas dengan unsur lain.",
+          "Bandingkan takat didih helium dan argon dan terangkan.",
+          "Nyatakan tiga sifat fizik unsur menuruni Kumpulan 17.",
+          "Mengapakah fluorin lebih reaktif berbanding iodin?"
+        ]
+      }
+    ]
+  ]
+}

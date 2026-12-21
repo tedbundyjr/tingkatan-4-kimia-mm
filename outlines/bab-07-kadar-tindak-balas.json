@@ -1,0 +1,516 @@
+{
+  "chapter": 7,
+  "slug": "bab-07-kadar-tindak-balas",
+  "title": "Kadar Tindak Balas",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 7: KADAR TINDAK BALAS",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "7.1",
+      "title": "Penentuan Kadar Tindak Balas",
+      "subtopics": [
+        {
+          "code": "7.1.1",
+          "title": "Pengelasan Tindak Balas",
+          "nodes": [
+            "Pelbagai jenis tindak balas kimia berlaku di sekeliling kita dan juga di dalam tubuh badan",
+            "Tindak balas cepat: tindak balas sel elektrik dan nyalaan mancis",
+            "Tindak balas cepat: pembakaran bunga api dan pembakaran gas",
+            "Tindak balas perlahan: pereputan buah dan fotosintesis",
+            "Tindak balas perlahan: kakisan batu, pengaratan logam dan penapaian",
+            "Tindak balas kimia dalam tubuh badan berlaku sama ada dalam tempoh cepat atau perlahan",
+            "Rajah 7.1: contoh tindak balas yang berlaku dengan cepat dan perlahan",
+            "Uji Kendiri: kelaskan fotosintesis, pembakaran petrol, pengaratan pagar dan letupan kilang minyak"
+          ]
+        },
+        {
+          "code": "7.1.2",
+          "title": "Maksud Kadar Tindak Balas",
+          "nodes": [
+            "Kadar tindak balas ialah perubahan kuantiti bahan tindak balas per unit masa",
+            "Kadar tindak balas juga ialah perubahan kuantiti hasil tindak balas per unit masa",
+            "Kadar tindak balas = perubahan kuantiti bahan atau hasil tindak balas ÷ masa yang diambil",
+            "Semasa tindak balas: kuantiti bahan tindak balas berkurangan, kuantiti hasil bertambah",
+            "Unit kuantiti: jisim pepejal (g), isi padu gas (cm³ atau dm³), zat terlarut (mol dm⁻³)",
+            "Unit masa: saat bagi tindak balas cepat, minit bagi tindak balas perlahan",
+            "Unit kadar tindak balas: g s⁻¹ atau g minit⁻¹",
+            "Unit kadar: cm³ s⁻¹ atau cm³ minit⁻¹; mol dm⁻³ s⁻¹ atau mol dm⁻³ minit⁻¹",
+            "Jurutera kimia perlu tahu kadar tindak balas atau tempoh masa tindak balas selesai di kilang"
+          ]
+        },
+        {
+          "code": "7.1.3",
+          "title": "Perubahan yang Berlaku dalam Tindak Balas",
+          "nodes": [
+            "Penentuan kadar mesti berdasarkan perubahan yang boleh diperhatikan dan diukur dalam tempoh masa tertentu",
+            "Pembentukan mendakan: AgNO₃ + NaCl → AgCl + NaNO₃; larutan menjadi keruh",
+            "Masa tanda 'x' tidak kelihatan dan kuantiti mendakan yang terbentuk dapat diukur",
+            "Pengurangan jisim: HNO₃ + CaCO₃ → Ca(NO₃)₂ + CO₂ + H₂O; jisim batu kapur diukur dengan penimbang",
+            "Penambahan isi padu gas: HCl + Mg → MgCl₂ + H₂; gas hidrogen dikumpul dengan picagari gas",
+            "Perubahan tekanan berlaku dalam tindak balas bergas — diukur dengan tolok tekanan",
+            "Perubahan kekonduksian elektrik elektrolit — diukur dengan ammeter",
+            "Perubahan nilai pH bagi tindak balas asid atau alkali dalam larutan akueus — meter pH",
+            "Aktiviti 7.1 A: 20.0 cm³ H₂SO₄ 0.1 mol dm⁻³ + 5.0 g zink; isi padu gas dicatat setiap 0.5 minit selama 5 minit",
+            "Aktiviti 7.1 B: 100.0 cm³ HNO₃ 2.0 mol dm⁻³ + 10.0 g marmar; jisim direkod setiap 30 saat",
+            "Aktiviti 7.1 C: 2.0 g KI dan 2.0 g Pb(NO₃)₂ dalam piring Petri; masa tindak balas selesai direkod",
+            "Mendakan dicuci dengan air suling, dikeringkan dan ditimbang"
+          ]
+        },
+        {
+          "code": "7.1.4",
+          "title": "Kadar Tindak Balas Purata dan Kadar Tindak Balas pada Masa Tertentu",
+          "nodes": [
+            "Dua jenis kadar tindak balas: kadar tindak balas purata dan kadar tindak balas pada masa tertentu",
+            "Kadar tindak balas purata: nilai purata bagi kadar yang berlaku dalam satu tempoh masa tertentu",
+            "Purata keseluruhan = jumlah isi padu gas terkumpul ÷ tempoh masa yang diambil",
+            "Purata dalam t₁ saat pertama = isi padu gas dalam t₁ saat pertama ÷ t₁",
+            "Purata dari t₁ hingga t₂ = isi padu gas dari t₁ hingga t₂ ÷ tempoh masa (t₂ − t₁)",
+            "Kadar tindak balas pada masa tertentu: kadar yang berlaku pada satu ketika sahaja",
+            "Diperoleh dengan plot graf kuantiti bahan atau hasil tindak balas melawan masa",
+            "Ukur kecerunan tangen lengkung pada masa yang dikehendaki",
+            "Langkah: lukis tangen pada masa t → lengkapkan segi tiga bersudut tegak → hitung kecerunan",
+            "Segi tiga yang lebih besar memberi penghitungan kecerunan tangen yang lebih tepat",
+            "Kadar tindak balas pada masa t = kecerunan tangen = ΔV ÷ Δt (cm³ s⁻¹)"
+          ]
+        },
+        {
+          "code": "7.1.5",
+          "title": "Menyelesaikan Masalah Numerikal Kadar Tindak Balas",
+          "nodes": [
+            "Contoh: MgCO₃ berlebihan + H₂SO₄; isi padu CO₂ direkod setiap 1 minit selama 10 minit",
+            "Graf melengkung; tindak balas berhenti pada 7 minit dengan 70 cm³ gas terkumpul",
+            "Purata minit kelima = (63 − 58) cm³ ÷ (5 − 4) minit = 5 cm³ minit⁻¹",
+            "Purata keseluruhan = 70 cm³ ÷ 7 minit = 10 cm³ minit⁻¹ (guna masa tindak balas selesai)",
+            "Kadar pada minit kedua = kecerunan tangen pada minit kedua = 11.58 cm³ minit⁻¹",
+            "Latihan: H₂O₂ terurai dengan MnO₂; isi padu O₂ direkod setiap 0.5 minit selama 7 minit",
+            "Hitung kadar purata dalam minit pertama, minit kelima dan bagi keseluruhan tindak balas",
+            "Hitung kadar tindak balas pada masa 1.5 minit dan 4.0 minit melalui kecerunan tangen",
+            "Uji Kendiri: logam P, Q, R dengan 100 cm³ asid mengumpul 50 cm³ hidrogen — hitung kadar, susun kereaktifan menurun"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "7.2",
+      "title": "Faktor yang Mempengaruhi Kadar Tindak Balas",
+      "subtopics": [
+        {
+          "code": "7.2.1",
+          "title": "Saiz Bahan Tindak Balas",
+          "nodes": [
+            "Bahan tindak balas pepejal boleh mengalami perubahan saiz; batu kapur dipotong kepada ketulan lebih kecil",
+            "Ketulan 2 cm: jumlah luas permukaan 24 cm²; dipotong → 2 × 16 cm² = 32 cm²",
+            "Dipotong sekali lagi → 4 × 10 cm² = 40 cm²; ketulan lebih kecil = jumlah luas permukaan lebih besar",
+            "Bagi suatu jisim tertentu, serbuk mempunyai jumlah luas permukaan lebih besar daripada ketulan asal",
+            "Eksperimen 7.1: mengkaji kesan saiz bahan tindak balas ke atas kadar tindak balas",
+            "Hipotesis: semakin kecil saiz ketulan marmar CaCO₃, semakin tinggi kadar tindak balas",
+            "Pemboleh ubah: saiz ketulan (dimanipulasikan), kadar (bergerak balas), jisim, suhu, isi padu dan kepekatan HCl (dimalarkan)",
+            "Prosedur: 80.0 cm³ HCl 0.1 mol dm⁻³, 5.0 g ketulan marmar, buret terbalik bacaan 50.00 cm³",
+            "Catat bacaan buret setiap 30 saat; ulang langkah dengan ketulan marmar bersaiz kecil",
+            "Tafsiran: plot dua graf isi padu gas melawan masa pada satu set paksi yang sama",
+            "Tentukan kecerunan tangen pada t = 0 (kadar tindak balas awal) dan masa tindak balas tamat"
+          ]
+        },
+        {
+          "code": "7.2.2",
+          "title": "Kepekatan",
+          "nodes": [
+            "Kepekatan larutan diubah dengan menambah pelarut (kepekatan berkurang) atau menambah zat terlarut (bertambah)",
+            "Eksperimen 7.2: mengkaji kesan kepekatan bahan tindak balas ke atas kadar tindak balas",
+            "Hipotesis: semakin tinggi kepekatan larutan Na₂S₂O₃, semakin singkat masa untuk tanda 'X' tidak kelihatan",
+            "Pemboleh ubah: kepekatan Na₂S₂O₃ (dimanipulasikan), masa tanda 'X' tidak kelihatan (bergerak balas)",
+            "Dimalarkan: suhu, jumlah isi padu campuran, kepekatan dan isi padu H₂SO₄, saiz kelalang kon",
+            "Prosedur: 45.0 cm³ Na₂S₂O₃ 0.2 mol dm⁻³ + 5.0 cm³ H₂SO₄ 1.0 mol dm⁻³; jumlah campuran 50.0 cm³",
+            "Ulang empat kali: Na₂S₂O₃ 40.0, 30.0, 20.0 dan 10.0 cm³ (air 5.0, 15.0, 25.0, 35.0 cm³)",
+            "Kepekatan larutan yang telah dicairkan dihitung dengan formula M₁V₁ = M₂V₂",
+            "Kadar tindak balas berkadar songsang dengan masa tanda 'X' tidak kelihatan; kadar = 1 ÷ masa",
+            "Plot graf 1/masa melawan kepekatan dan rumuskan hubungan kepekatan dengan kadar tindak balas"
+          ]
+        },
+        {
+          "code": "7.2.3",
+          "title": "Suhu",
+          "nodes": [
+            "Hampir semua tindak balas berlaku dengan lebih cepat pada suhu tinggi",
+            "Setiap peningkatan suhu sebanyak 10 °C akan meningkatkan kadar tindak balas sebanyak 2 kali ganda",
+            "Eksperimen 7.3: hipotesis semakin tinggi suhu larutan Na₂S₂O₃, semakin singkat masa tanda 'X' tidak kelihatan",
+            "Pemboleh ubah: suhu (dimanipulasikan), masa tanda 'X' tidak kelihatan (bergerak balas), isi padu dan kepekatan H₂SO₄ (dimalarkan)",
+            "Prosedur: 50.0 cm³ Na₂S₂O₃ 0.2 mol dm⁻³ pada suhu bilik, 40 °C, 45 °C, 50 °C dan 55 °C + 5.0 cm³ H₂SO₄",
+            "Plot graf 1/masa melawan suhu dan rumuskan hubungan suhu dengan kadar tindak balas",
+            "Perbincangan: tulis persamaan ion tindak balas Na₂S₂O₃ dengan H₂SO₄; adakah HCl boleh digantikan?",
+            "Contoh 2: Ca(p) + 2H₂O(ce) → Ca(OH)₂(aq) + H₂(g); 0.7 g kepingan kalsium + 200 cm³ air",
+            "Suhu air dinaikkan 10 °C bagi eksperimen II; jumlah H₂ tetap 420 cm³ kerana bahan tindak balas sama",
+            "Lengkung eksperimen II menaik lebih cepat — peningkatan suhu meningkatkan kadar tindak balas"
+          ]
+        },
+        {
+          "code": "7.2.4",
+          "title": "Kehadiran Mangkin",
+          "nodes": [
+            "Mangkin: bahan kimia yang mengubah kadar tindak balas tanpa mengalami perubahan kimia pada akhir tindak balas",
+            "Sifat kimia mangkin tidak berubah, tetapi sifat fiziknya boleh berubah (cth. ketulan menjadi serbuk)",
+            "Mangkin tidak mengubah kuantiti hasil tindak balas",
+            "Eksperimen 7.4: hipotesis kehadiran mangkin meningkatkan kadar tindak balas",
+            "Pemboleh ubah: kehadiran mangkin (dimanipulasikan), kadar (bergerak balas), jisim MnO₂, suhu, isi padu H₂O₂ (dimalarkan)",
+            "Prosedur: 5.0 cm³ larutan H₂O₂ ke dalam dua tabung uji; 0.5 g serbuk MnO₂ ke tabung uji II",
+            "Dekatkan sebatang kayu uji berbara ke mulut kedua-dua tabung uji dan catat pemerhatian",
+            "Jisim mangkin tidak berubah sebelum dan selepas tindak balas — bandingkan jisim MnO₂",
+            "Contoh: serbuk hitam ditambah pada minit ke-5 penguraian H₂O₂ meningkatkan kadar tindak balas",
+            "Serbuk hitam bertindak sebagai mangkin bagi penguraian hidrogen peroksida"
+          ]
+        },
+        {
+          "code": "7.2.5",
+          "title": "Tekanan",
+          "nodes": [
+            "Tekanan juga merupakan faktor yang mempengaruhi kadar tindak balas",
+            "Peningkatan tekanan pada tindak balas yang melibatkan gas akan mengubah kadar tindak balas",
+            "Gas dimampatkan pada suhu tetap → zarah gas ditolak ke dalam ruang isi padu yang lebih kecil",
+            "Kepekatan gas bertambah dengan peningkatan tekanan",
+            "Peningkatan tekanan gas akan meningkatkan kadar tindak balas",
+            "Perubahan tekanan tidak memberi kesan pada bahan pepejal dan cecair kerana isi padu tidak berubah",
+            "Bagi tindak balas gas, perubahan tekanan adalah sama dengan perubahan kepekatan gas",
+            "Rajah 7.15: kepekatan ↑, saiz pepejal ↓, suhu ↑ atau mangkin hadir → kadar tindak balas meningkat"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "7.3",
+      "title": "Aplikasi Faktor yang Mempengaruhi Kadar Tindak Balas dalam Kehidupan",
+      "subtopics": [
+        {
+          "code": "7.3.1",
+          "title": "Faktor Saiz",
+          "nodes": [
+            "Aktiviti 7.5 Role Play: cara memasak dengan lebih cepat, mengekalkan susu segar, menghilangkan kesan darah",
+            "Tablet antasid digunakan oleh doktor untuk merawat gastrik",
+            "Doktor menggalakkan pesakit untuk mengunyah tablet berbanding dengan cara menelan",
+            "Memecahkan tablet kepada saiz yang lebih kecil menambah jumlah luas permukaan terdedah",
+            "Luas permukaan terdedah bertambah → kadar tindak balas ubat dengan asid di dalam perut meningkat",
+            "Kentang dipotong menjadi kepingan nipis atau jalur panjang supaya lebih cepat dimasak",
+            "Kepingan nipis kentang mempunyai luas permukaan terdedah lebih besar terhadap minyak masak",
+            "Uji Kendiri: daging cepat masak jika dipotong dalam saiz kecil; batu arang cepat terbakar sebagai serpihan"
+          ]
+        },
+        {
+          "code": "7.3.2",
+          "title": "Faktor Kepekatan",
+          "nodes": [
+            "Bangunan besi berhampiran kawasan perindustrian lebih cepat terkakis oleh hujan asid",
+            "Atmosfera kawasan perindustrian mengandungi kepekatan sulfur dioksida yang tinggi",
+            "Kepekatan bahan pencemar berasid ↑ → tahap keasidan hujan asid ↑ → kadar kakisan meningkat",
+            "Wap petrol dan udara dimampatkan di dalam kebuk pembakaran enjin sebelum dibakar",
+            "Mampatan meningkatkan kepekatan wap petrol → pembakaran berlaku sangat cepat sehingga meletup",
+            "Tenaga yang dibebaskan daripada pembakaran petrol digunakan untuk menggerakkan kereta",
+            "Aktiviti forum: pembakaran arang, penyimpanan makanan dalam peti sejuk, periuk tekanan, penapaian tapai",
+            "Uji Kendiri: nyatakan kesan penambahan suhu dan tekanan ke atas peratusan hasilan ammonia, NH₃"
+          ]
+        },
+        {
+          "code": "7.3.3",
+          "title": "Faktor Suhu",
+          "nodes": [
+            "Mencuci pakaian dengan serbuk detergen dan air panas menggabungkan dua faktor yang meningkatkan kadar",
+            "Proses mencuci pakaian bertambah cepat dalam keadaan ini",
+            "Makanan lebih cepat masak pada suhu yang tinggi",
+            "Air mendidih pada 100 °C, manakala minyak masak belum mendidih walaupun dipanaskan sehingga 180 °C",
+            "Oleh itu, makanan yang digoreng di dalam minyak akan lebih cepat masak",
+            "Di dalam peti sejuk, suhu rendah melambatkan pembiakan bakteria yang merosakkan makanan",
+            "Penyimpanan makanan di dalam peti sejuk melambatkan kadar tindak balas perosakan"
+          ]
+        },
+        {
+          "code": "7.3.4",
+          "title": "Faktor Mangkin",
+          "nodes": [
+            "Kereta moden dipasang dengan pengubah bermangkin untuk mengurangkan pencemaran udara",
+            "Gas ekzos mengandungi baki hidrokarbon CₓHᵧ, karbon monoksida CO dan nitrogen oksida NOₓ",
+            "Pengubah bermangkin menukarkan bahan pencemar kepada H₂O, CO₂ dan N₂ yang selamat dibebaskan",
+            "Mangkin platinum, Pt digunakan dalam pengubah bermangkin",
+            "Etanol, C₂H₅OH ialah bahan yang terdapat di dalam minuman beralkohol",
+            "Etanol dihasilkan melalui penapaian glukosa dengan bantuan enzim di dalam yis sebagai mangkin",
+            "Penapaian glukosa berlaku pada suhu 37 °C",
+            "Aktiviti forum: kumpul maklumat aplikasi faktor yang mempengaruhi kadar tindak balas dalam aktiviti harian"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "7.4",
+      "title": "Teori Perlanggaran",
+      "subtopics": [
+        {
+          "code": "7.4.1",
+          "title": "Teori Perlanggaran",
+          "nodes": [
+            "Menurut teori kinetik jirim, jirim terdiri daripada zarah halus dan diskrit yang sentiasa bergerak",
+            "Zarah pepejal bergetar pada kedudukan tetap; zarah cecair dan gas bergerak secara bebas",
+            "Semasa zarah berlanggar, pemindahan tenaga berlaku; tenaga kinetik zarah sentiasa berubah",
+            "Teori perlanggaran menerangkan interaksi zarah bahan tindak balas sehingga hasil tindak balas terbentuk",
+            "Prinsip 1: zarah bahan tindak balas mesti berlanggar antara satu sama lain untuk tindak balas berlaku",
+            "Prinsip 2: kadar tindak balas bergantung kepada frekuensi perlanggaran berkesan",
+            "Bukan semua perlanggaran antara zarah akan menyebabkan tindak balas berlaku",
+            "Perlanggaran berkesan: tenaga zarah ≥ tenaga pengaktifan DAN berlanggar pada orientasi yang betul",
+            "Perlanggaran dengan tenaga kurang daripada Ea atau orientasi tidak betul = perlanggaran tak berkesan",
+            "Orientasi betul membolehkan ikatan lama dipecahkan dan ikatan baharu terbentuk (Rajah 7.21)",
+            "Orientasi tidak betul: zarah terpantul dan tiada tindak balas berlaku (Rajah 7.22)",
+            "Frekuensi perlanggaran berkesan bertambah → tindak balas berlaku lebih cepat"
+          ]
+        },
+        {
+          "code": "7.4.2",
+          "title": "Tenaga Pengaktifan",
+          "nodes": [
+            "Zarah bahan tindak balas perlu mempunyai tenaga yang mencukupi untuk memulakan tindak balas",
+            "Tenaga pengaktifan: halangan tenaga yang perlu diatasi sebelum tindak balas bermula",
+            "Analogi: tenaga yang diperlukan seekor kuda untuk melepasi halangan (Gambar foto 7.8)",
+            "Tenaga minimum membolehkan zarah memecahkan ikatan lama dan membentuk ikatan baharu",
+            "Tindak balas yang berlainan mempunyai tenaga pengaktifan yang berlainan",
+            "Tenaga pengaktifan diwakili dengan simbol Ea",
+            "Pada gambar rajah profil tenaga, Ea ialah perbezaan tenaga bahan tindak balas dengan puncak lengkung",
+            "Semua tindak balas eksotermik dan endotermik mempunyai Ea yang mesti diatasi oleh zarah",
+            "Uji Kendiri: tanda dan labelkan tenaga pengaktifan pada gambar rajah profil tenaga"
+          ]
+        },
+        {
+          "code": "7.4.3",
+          "title": "Perlanggaran Berkesan dan Kadar Tindak Balas",
+          "nodes": [
+            "Kadar tindak balas bergantung kepada kadar perlanggaran berjaya antara zarah bahan tindak balas",
+            "Kepekatan ↑ → bilangan zarah per unit isi padu ↑ → perlanggaran berkesan ↑ → kadar ↑ (Rajah 7.23)",
+            "Bagi tindak balas gas, perubahan tekanan adalah sama dengan perubahan kepekatan gas",
+            "Ketulan dipecahkan → jumlah isi padu kekal, jumlah luas permukaan terdedah bertambah",
+            "Luas permukaan terdedah ↑ → frekuensi perlanggaran ↑ → perlanggaran berkesan ↑ → kadar ↑ (Rajah 7.24)",
+            "Suhu ↑ → tenaga kinetik zarah ↑ → lebih banyak zarah mengatasi Ea → perlanggaran berkesan ↑ (Rajah 7.25)",
+            "Suhu ialah satu ukuran purata tenaga kinetik zarah",
+            "Mangkin menyediakan lintasan tindak balas alternatif dengan Ea' yang kurang daripada Ea asal",
+            "Lebih banyak zarah mencapai tenaga pengaktifan itu → perlanggaran berkesan ↑ → kadar ↑ (Rajah 7.26)",
+            "Mangkin terlibat dalam tindak balas tetapi tidak berubah secara kimia pada akhir tindak balas",
+            "Gallery Walk: terangkan pengaruh saiz, kepekatan, tekanan, suhu dan mangkin dengan teori perlanggaran"
+          ]
+        },
+        {
+          "code": "7.4.4",
+          "title": "Tindak Balas Eksotermik dan Endotermik",
+          "nodes": [
+            "Tindak balas eksotermik: membebaskan tenaga haba ke persekitaran",
+            "Tindak balas endotermik: menyerap tenaga haba daripada persekitaran",
+            "Eksotermik: jumlah tenaga bahan tindak balas melebihi jumlah tenaga hasil tindak balas",
+            "Endotermik: jumlah tenaga hasil tindak balas melebihi jumlah tenaga bahan tindak balas",
+            "Gambar rajah profil tenaga menunjukkan bahan tindak balas, hasil tindak balas, Ea dan puncak lengkung",
+            "Rajah 7.27: eksotermik ΔH (Negatif); endotermik ΔH (Positif)",
+            "Haba tindak balas: perubahan kandungan tenaga semasa bahan tindak balas bertukar kepada hasil tindak balas",
+            "Haba tindak balas diwakili dengan simbol ΔH",
+            "Mentafsir profil tenaga: bandingkan paras tenaga bahan dan hasil serta magnitud tenaga pengaktifan",
+            "Uji Kendiri: lengkapkan \"tindak balas eksotermik membebaskan haba ke …\" dan \"endotermik menyerap haba dari …\""
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Kadar tindak balas = perubahan kuantiti bahan tindak balas atau hasil tindak balas per unit masa",
+        "Dua jenis: kadar tindak balas purata (tempoh masa) dan pada masa tertentu (kecerunan tangen)",
+        "Perubahan boleh diukur: mendakan, jisim, isi padu gas, tekanan, kekonduksian elektrik, nilai pH",
+        "Empat faktor: saiz bahan tindak balas, kepekatan, suhu dan kehadiran mangkin; tekanan bagi gas",
+        "Saiz ↓ atau kepekatan ↑ → luas permukaan dan bilangan zarah perlanggaran bertambah → kadar ↑",
+        "Suhu ↑ → kadar ↑; setiap kenaikan 10 °C meningkatkan kadar sebanyak 2 kali ganda",
+        "Mangkin mengubah kadar tanpa perubahan kimia dan tidak mengubah kuantiti hasil tindak balas",
+        "Aplikasi: tablet antasid dikunyah, kentang dipotong nipis, air panas untuk mencuci, pengubah bermangkin",
+        "Teori perlanggaran: zarah mesti berlanggar; kadar bergantung frekuensi perlanggaran berkesan",
+        "Perlanggaran berkesan memerlukan tenaga ≥ Ea dan orientasi yang betul",
+        "Eksotermik membebaskan haba (ΔH negatif); endotermik menyerap haba (ΔH positif)"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "Kadar tindak balas = perubahan kuantiti bahan atau hasil ÷ masa yang diambil",
+        "Kadar purata keseluruhan = jumlah isi padu gas terkumpul ÷ tempoh masa tindak balas",
+        "Kadar purata dari t₁ hingga t₂ = isi padu gas (t₁ ke t₂) ÷ (t₂ − t₁)",
+        "Kadar pada masa t = kecerunan tangen = ΔV ÷ Δt",
+        "Unit kuantiti: g (jisim), cm³ atau dm³ (isi padu gas), mol dm⁻³ (kepekatan)",
+        "Unit masa: s (tindak balas cepat), minit (tindak balas perlahan)",
+        "Unit kadar: g s⁻¹ atau g minit⁻¹",
+        "Unit kadar: cm³ s⁻¹ atau cm³ minit⁻¹",
+        "Unit kadar: mol dm⁻³ s⁻¹ atau mol dm⁻³ minit⁻¹",
+        "Pencairan larutan: M₁V₁ = M₂V₂; eksperimen Na₂S₂O₃: kadar = 1 ÷ masa",
+        "Kenaikan suhu 10 °C → kadar ×2; tenaga pengaktifan Ea, dengan mangkin Ea'"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Aktiviti 7.1: zink + H₂SO₄ (buret), marmar + HNO₃ (penimbang), KI + Pb(NO₃)₂ (mendakan)",
+        "Eksperimen 7.1: saiz — 80.0 cm³ HCl 0.1 mol dm⁻³ + 5.0 g marmar besar/kecil, catat setiap 30 saat",
+        "Eksperimen 7.2: kepekatan — 45.0 cm³ Na₂S₂O₃ + 5.0 cm³ H₂SO₄; ulang dicairkan 40/30/20/10 cm³",
+        "Eksperimen 7.3: suhu — 50.0 cm³ Na₂S₂O₃ pada bilik, 40, 45, 50, 55 °C + 5.0 cm³ H₂SO₄",
+        "Eksperimen 7.4: mangkin — 5.0 cm³ H₂O₂ + 0.5 g MnO₂; kayu uji berbara pada dua tabung",
+        "Aktiviti 7.5: Role Play menyelesaikan masalah kehidupan harian secara lakonan",
+        "Aktiviti forum: pembakaran arang, penyimpanan dalam peti sejuk, periuk tekanan, penapaian tapai",
+        "Aktiviti perbincangan: penguraian H₂O₂ dengan MnO₂, CuO dan Fe — MnO₂ paling berkesan",
+        "Contoh 2: 0.7 g kepingan kalsium + 200 cm³ air; suhu air +10 °C, jumlah H₂ 420 cm³",
+        "Latihan numerikal: MgCO₃ + H₂SO₄ (Jadual 7.2) dan H₂O₂ + MnO₂ (Jadual 7.3)",
+        "Uji Kendiri: logam P, Q, R mengumpul 50 cm³ hidrogen — hitung kadar, susun kereaktifan",
+        "Uji Kendiri 7.4: teori kinetik jirim, syarat perlanggaran berkesan, mangkin dan Ea"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Tindak balas cepat: nyalaan mancis, pembakaran bunga api, tindak balas sel elektrik",
+        "Tindak balas perlahan: pereputan buah, fotosintesis, kakisan batu, pengaratan logam",
+        "Ketulan 2 cm: luas permukaan 24 cm² → 32 cm² → 40 cm² apabila dipotong",
+        "Setiap peningkatan suhu 10 °C → kadar tindak balas 2 kali ganda",
+        "Mangkin tidak mengubah kuantiti hasil tindak balas",
+        "Jisim mangkin tidak berubah sebelum dan selepas tindak balas",
+        "Tekanan tidak memberi kesan ke atas bahan tindak balas pepejal dan cecair",
+        "Pengubah bermangkin menggunakan mangkin platinum, Pt",
+        "Penapaian etanol: enzim yis sebagai mangkin pada suhu 37 °C",
+        "Tindak balas berhenti pada 7 minit (70 cm³ gas), bukan pada 10 minit",
+        "Air mendidih pada 100 °C; minyak masak belum mendidih sehingga 180 °C"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Kadar tindak balas — perubahan kuantiti bahan tindak balas atau hasil tindak balas per unit masa",
+        "Kadar tindak balas purata — nilai purata bagi kadar tindak balas dalam satu tempoh masa tertentu",
+        "Kadar tindak balas pada masa tertentu — kadar tindak balas yang berlaku pada satu ketika sahaja",
+        "Kecurunan tangen — kecerunan tangen lengkung graf kuantiti melawan masa pada masa tertentu",
+        "Mangkin — bahan kimia yang mengubah kadar tindak balas tanpa perubahan kimia pada akhir tindak balas",
+        "Tenaga pengaktifan — tenaga minimum yang diperlukan oleh zarah untuk memulakan tindak balas",
+        "Perlanggaran berkesan — perlanggaran dengan tenaga ≥ Ea dan orientasi betul yang menyebabkan tindak balas",
+        "Perlanggaran tak berkesan — perlanggaran dengan tenaga kurang daripada Ea atau orientasi tidak betul",
+        "Orientasi perlanggaran — kedudukan zarah semasa berlanggar supaya ikatan lama dipecah dan ikatan baharu terbentuk",
+        "Tindak balas eksotermik — tindak balas yang membebaskan tenaga haba ke persekitaran",
+        "Tindak balas endotermik — tindak balas yang menyerap tenaga haba daripada persekitaran",
+        "Haba tindak balas — perubahan kandungan tenaga semasa bahan tindak balas bertukar kepada hasil tindak balas (ΔH)",
+        "Teori kinetik jirim — jirim terdiri daripada zarah halus dan diskrit yang sentiasa bergerak"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Terangkan maksud kadar tindak balas.",
+        "Kelaskan tindak balas berikut: fotosintesis, pembakaran petrol, pengaratan pagar besi, letupan di kilang minyak.",
+        "Nyatakan perubahan yang boleh diperhatikan dan diukur untuk menentukan kadar tindak balas.",
+        "Logam P, Q, R mengumpul 50 cm³ hidrogen daripada 100 cm³ asid — hitung kadar purata dan susun kereaktifan menurun.",
+        "Nyatakan empat faktor yang mempengaruhi kadar tindak balas.",
+        "Eksperimen marmar dengan HCl (Rajah 7.17): yang manakah mempunyai kadar tindak balas awal paling tinggi? Jelaskan.",
+        "Nyatakan dua syarat penting dalam perlanggaran berkesan.",
+        "Bagaimanakah mangkin dapat mempercepat sesuatu tindak balas kimia?",
+        "Apakah yang anda faham tentang tenaga pengaktifan? Labelkannya pada gambar rajah profil tenaga.",
+        "Susun mengikut tertib menurun: pereputan pisang, membakar kek, merebus telur, pembakaran gas dapur, pengaratan paku besi.",
+        "Terangkan kelebihan dan kelemahan penggunaan suhu 350 °C dan 550 °C dalam penghasilan ammonia."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Kadar tindak balas = perubahan kuantiti bahan atau hasil ÷ masa",
+          "Purata = jumlah isi padu gas ÷ tempoh masa; pada masa t = kecerunan tangen",
+          "Perubahan boleh diukur: mendakan, jisim, isi padu gas, tekanan, kekonduksian, pH",
+          "Faktor: saiz, kepekatan, suhu, mangkin; tekanan bagi gas",
+          "Saiz ↓ / kepekatan ↑ → luas permukaan dan bilangan zarah ↑ → kadar ↑",
+          "Suhu ↑ → kadar ↑; setiap +10 °C → 2 kali ganda",
+          "Mangkin: lintasan alternatif Ea' < Ea; kuantiti hasil tidak berubah",
+          "Perlanggaran berkesan: tenaga ≥ Ea dan orientasi betul",
+          "Eksotermik: ΔH negatif; endotermik: ΔH positif"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Kadar = perubahan kuantiti ÷ masa",
+          "Purata = jumlah isi padu gas ÷ tempoh masa",
+          "Kadar t = ΔV ÷ Δt (kecerunan tangen)",
+          "Unit kuantiti: g, cm³, dm³, mol dm⁻³",
+          "Unit masa: s (cepat), minit (perlahan)",
+          "g s⁻¹ / g minit⁻¹",
+          "cm³ s⁻¹ / cm³ minit⁻¹",
+          "mol dm⁻³ s⁻¹ / mol dm⁻³ minit⁻¹",
+          "M₁V₁ = M₂V₂; kadar = 1 ÷ masa; +10 °C → ×2"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Aktiviti 7.1: Zn + H₂SO₄ (buret), marmar + HNO₃ (penimbang), KI + Pb(NO₃)₂ (mendakan)",
+          "Eksperimen 7.1: saiz — 80.0 cm³ HCl + 5.0 g marmar besar/kecil",
+          "Eksperimen 7.2: kepekatan — 45.0 cm³ Na₂S₂O₃ + 5.0 cm³ H₂SO₄; masa tanda 'X'",
+          "Eksperimen 7.3: suhu — 50.0 cm³ Na₂S₂O₃ pada bilik hingga 55 °C",
+          "Eksperimen 7.4: mangkin — 5.0 cm³ H₂O₂ + 0.5 g MnO₂",
+          "Aktiviti 7.5: Role Play masak cepat, susu segar, kesan darah",
+          "Aktiviti forum: arang, peti sejuk, periuk tekanan, penapaian tapai",
+          "Contoh 2: 0.7 g kalsium + 200 cm³ air; suhu +10 °C, H₂ tetap 420 cm³"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Cepat: nyalaan mancis, bunga api, sel elektrik; perlahan: pereputan, fotosintesis, kakisan",
+          "Ketulan 2 cm: luas permukaan 24 cm² → 32 cm² → 40 cm²",
+          "Setiap +10 °C → kadar tindak balas 2 kali ganda",
+          "Mangkin tidak mengubah kuantiti hasil tindak balas",
+          "Tekanan tiada kesan ke atas bahan pepejal dan cecair",
+          "Pengubah bermangkin: mangkin platinum, Pt",
+          "Penapaian etanol: enzim yis sebagai mangkin, suhu 37 °C",
+          "Tindak balas berhenti pada 7 minit (70 cm³ gas)"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Kadar tindak balas — perubahan kuantiti bahan atau hasil per unit masa",
+          "Kadar purata — purata kadar dalam satu tempoh masa tertentu",
+          "Kadar pada masa tertentu — kadar yang berlaku pada satu ketika sahaja",
+          "Mangkin — bahan yang mengubah kadar tanpa perubahan kimia pada akhir tindak balas",
+          "Tenaga pengaktifan — tenaga minimum untuk memulakan tindak balas",
+          "Perlanggaran berkesan — tenaga ≥ Ea dan orientasi betul",
+          "Perlanggaran tak berkesan — tenaga kurang daripada Ea atau orientasi tidak betul",
+          "Tindak balas eksotermik — membebaskan tenaga haba ke persekitaran",
+          "Tindak balas endotermik — menyerap tenaga haba daripada persekitaran"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Terangkan maksud kadar tindak balas.",
+          "Kelaskan tindak balas cepat atau perlahan: fotosintesis, pembakaran petrol, pengaratan, letupan.",
+          "Nyatakan perubahan yang boleh diukur untuk menentukan kadar tindak balas.",
+          "Hitung kadar purata logam P, Q, R dan susun kereaktifan menurun.",
+          "Nyatakan empat faktor yang mempengaruhi kadar tindak balas.",
+          "Nyatakan dua syarat penting dalam perlanggaran berkesan.",
+          "Bagaimanakah mangkin mempercepat tindak balas kimia?",
+          "Apakah tenaga pengaktifan? Labelkannya pada gambar rajah profil tenaga."
+        ]
+      }
+    ]
+  ]
+}

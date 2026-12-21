@@ -1,0 +1,371 @@
+{
+  "chapter": 8,
+  "slug": "bab-08-bahan-buatan-dalam-industri",
+  "title": "Bahan Buatan dalam Industri",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 8: BAHAN BUATAN DALAM INDUSTRI",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "8.1",
+      "title": "Aloi dan Kepentingannya",
+      "subtopics": [
+        {
+          "code": "8.1.1",
+          "title": "Maksud dan Contoh Aloi",
+          "nodes": [
+            "Aloi: campuran dua atau lebih unsur yang mana unsur yang utama ialah logam",
+            "Tugu Negara (1966) merupakan monumen yang dibina menggunakan aloi",
+            "Contoh aloi: duralumin, gangsa, loyang, keluli, keluli nirkarat, piuter",
+            "Keluli nirkarat digunakan untuk membuat sudu dan garpu",
+            "Logam tulen: satu jenis atom bersaiz sama, disusun secara teratur dan berlapis-lapis",
+            "Daya menyebabkan lapisan atom logam tulen menggelongsor → mulur (mudah ditarik jadi dawai halus)",
+            "Logam tulen boleh ditempa: atom menggelongsor mengisi ruang kosong dan membentuk struktur baharu",
+            "Aloi terbentuk apabila atom asing (berlainan saiz) mengganggu susunan teratur → lapisan sukar menggelongsor",
+            "Pengaloian mencegah kakisan logam dan menjadikannya lebih keras dan kukuh",
+            "Superkonduktor: aloi tanpa rintangan elektrik pada suhu sangat rendah; digunakan untuk kereta api Maglev",
+            "Superkonduktor ditemui pada 1911 oleh Heike Kamerlingh Onnes (merkuri disejukkan pada suhu 4 K)"
+          ]
+        },
+        {
+          "code": "8.1.2",
+          "title": "Perbandingan Sifat Aloi dengan Logam Tulen",
+          "nodes": [
+            "Tujuan: mengkaji perbandingan sifat aloi dengan logam tulen",
+            "Pernyataan masalah: adakah aloi lebih tahan kakisan dan lebih keras daripada logam tulen?",
+            "Hipotesis: keluli nirkarat lebih tahan terhadap kakisan berbanding dengan besi",
+            "Pemboleh ubah: dimanipulasikan jenis kepingan; bergerak balas pengaratan; dimalarkan saiz kepingan dan isi padu air",
+            "Bahan: kepingan keluli nirkarat, kepingan besi, air suling, blok gangsa dan blok kuprum",
+            "Prosedur A: bersihkan kepingan dengan kertas pasir, rendam dalam 80.0 cm³ air suling, biarkan seminggu",
+            "Selepas seminggu: kepingan besi berkarat manakala keluli nirkarat kekal bersih",
+            "Prosedur B: jatuhkan pemberat 1 kg setinggi 50.0 cm ke atas bebola keluli pada permukaan blok",
+            "Ukur diameter lekuk yang terbentuk; ulang tiga kali pada permukaan berlainan dan ambil purata",
+            "Blok yang menghasilkan diameter lekuk lebih besar bersifat kurang keras",
+            "Kesimpulan: aloi lebih tahan kakisan dan lebih keras daripada logam tulen"
+          ]
+        },
+        {
+          "code": "8.1.3",
+          "title": "Kewajaran Penggunaan Aloi berdasarkan Komposisi dan Sifat",
+          "nodes": [
+            "Penggunaan aloi berdasarkan komposisi dan sifat; ahli sains mengubah komposisi unsur untuk sifat berbeza",
+            "Keluli dan keluli nirkarat berasal daripada besi yang sama tetapi sifat dan kegunaan berlainan",
+            "Duralumin: 93% Al, 3% Cu, 3% Mg, 1% Mn — kuat, ketumpatan rendah, tidak berkarat → badan kapal terbang",
+            "Gangsa: 90% kuprum, 10% stanum — lebih kuat, tidak berkarat → pingat, tugu, piala",
+            "Loyang: 70% kuprum, 30% zink — lebih kuat, tidak berkarat, berkilat → alatan muzik, tombol pintu, kunci",
+            "Keluli: 98% besi, 0.2–2% karbon — dikenali sebagai keluli karbon, lebih kuat dan keras, boleh tempa",
+            "Tiga jenis keluli: keluli karbon rendah, sederhana dan tinggi; kegunaan: struktur bangunan, landasan kereta api",
+            "Keluli nirkarat: 73% besi, 18% kromium, 8% nikel, 1% karbon — tahan kakisan → sudu, garpu, singki, alatan pembedahan",
+            "Piuter: 95% stanum, 3.5% antimoni, 1.5% kuprum — berkilat, tidak berkarat → perhiasan, piala, cenderamata",
+            "Peratusan komposisi logam mungkin berbeza dalam setiap aloi",
+            "Emas: unit karat (K); emas 24 K tulen, emas 18 K = 18 bahagian emas + 6 bahagian logam lain (kuprum)"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "8.2",
+      "title": "Komposisi Kaca dan Kegunaannya",
+      "subtopics": [
+        {
+          "code": "8.2.1",
+          "title": "Jenis Kaca, Komposisi, Sifat dan Kegunaannya",
+          "nodes": [
+            "Silika dipanaskan bersama bahan kimia lain menghasilkan pelbagai jenis kaca dengan sifat berbeza",
+            "Sifat asas semua kaca: lengai secara kimia, penebat elektrik dan lut sinar",
+            "Empat jenis kaca: kaca silika terlakur, soda kapur, borosilikat dan plumbum",
+            "Kaca silika terlakur: silika (SiO₂) sahaja; takat lebur tinggi sekitar 1800 °C",
+            "Kaca silika terlakur tidak mengecut atau mengembang banyak → sesuai untuk kanta teleskop",
+            "Kaca soda kapur: SiO₂ + soda (Na₂CO₃) + batu kapur (CaCO₃); takat lebur rendah sekitar 1000 °C",
+            "Soda menurunkan takat lebur silika; kaca soda kapur mudah dibentuk → botol dan jag",
+            "Kaca soda kapur tidak tahan haba dan mudah retak apabila suhu berubah mendadak",
+            "Kaca borosilikat: SiO₂, Na₂CO₃, CaCO₃, boron oksida (B₂O₃) dan aluminium oksida (Al₂O₃)",
+            "Kaca borosilikat: rintangan haba tinggi, pekali pengembangan rendah → bikar dan kelalang makmal",
+            "Kaca plumbum: SiO₂, Na₂CO₃ dan plumbum(II) oksida (PbO); Pb menggantikan Ca → lebih lembut dan tumpat",
+            "Kaca plumbum lebih berat dan indeks pembiasan tinggi → sesuai untuk membuat prisma"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "8.3",
+      "title": "Komposisi Seramik dan Kegunaannya",
+      "subtopics": [
+        {
+          "code": "8.3.1",
+          "title": "Maksud, Sifat dan Jenis Seramik",
+          "nodes": [
+            "Seramik: pepejal yang terdiri daripada bahan bukan organik dan bahan bukan logam",
+            "Terhasil melalui proses pembentukan dan pengerasan menggunakan pemanasan pada suhu yang tinggi",
+            "Komposisi: sebatian logam (Al₂O₃), sebatian bukan logam (TiC) atau sebatian separa logam (SiC)",
+            "Atom seramik diikat oleh ikatan kovalen dan ikatan ion yang kuat",
+            "Sifat asas: rintangan haba tinggi, penebat haba, penebat elektrik, lengai secara kimia, mudah pecah, keras dan kuat",
+            "Atom tidak menggelongsor apabila dikenakan daya → tenaga memecahkan ikatan → rapuh dan lemah terhadap regangan",
+            "Elektron tidak bebas bergerak → seramik tidak mengkonduksikan elektrik atau haba",
+            "Dua kumpulan seramik: seramik tradisional dan seramik termaju",
+            "Seramik tradisional: tanah liat kaolin (Al₂O₃·2SiO₂·2H₂O) dicampur air, dibentuk, dibakar suhu tinggi",
+            "Seramik tradisional digunakan dalam pembuatan batu-bata, tembikar dan pinggan mangkuk",
+            "Seramik termaju: bahan bukan organik (oksida, karbida, nitrida) — rintangan haba dan lelasan lebih tinggi",
+            "Seramik termaju lebih lengai secara kimia dan mempunyai sifat superkonduktiviti",
+            "Silikon karbida: cakera pemotong (keras dan kuat), cakera brek (tahan kejutan terma); cincin tungsten karbida tahan lelasan"
+          ]
+        },
+        {
+          "code": "8.3.2",
+          "title": "Aplikasi Penggunaan Seramik",
+          "nodes": [
+            "Piramid Giza yang terletak di Mesir dipercayai dibina daripada seramik",
+            "Seramik tradisional: batu-bata dan tembikar digunakan sebagai bahan binaan rumah",
+            "Pinggan mangkuk dan tembikar dibuat daripada seramik tradisional",
+            "Cakera pemotong dan cakera brek diperbuat daripada silikon kerana keras dan tahan kejutan terma",
+            "Cincin tungsten karbida keras dan tahan kepada lelasan",
+            "Sifat seramik dalam pembinaan rumah: rintangan haba tinggi dan lengai secara kimia",
+            "Aktiviti Three Stray One Stay: senaraikan bahan binaan seramik dan sifatnya dalam pembinaan rumah",
+            "Aktiviti: persembahan multimedia tentang pengelasan, sifat dan kegunaan seramik (Jadual 8.4)"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "8.4",
+      "title": "Bahan Komposit dan Kepentingannya",
+      "subtopics": [
+        {
+          "code": "8.4.1",
+          "title": "Maksud dan Sifat Bahan Komposit",
+          "nodes": [
+            "Bahan komposit: gabungan dua atau lebih bahan yang bukan homogen — bahan matriks dan bahan pengukuhan",
+            "Bahan matriks berfungsi untuk mengelilingi dan mengikat bahan pengukuhan bersama",
+            "Komponen bahan komposit mempunyai sifat fizik atau kimia yang berlainan",
+            "Apabila digabungkan, bahan komposit mempunyai sifat yang lebih baik daripada komponen asal",
+            "Kayu: bahan komposit semula jadi yang kuat dan kukuh — gentian selulosa (pengukuhan) dan lignin (matriks)",
+            "Gigi merupakan bahan komposit daripada hidroksiapatit dan kolagen",
+            "Konkrit diperkukuhkan: tetulang keluli atau jejaring dawai (pengukuhan) dibenamkan ke dalam konkrit (matriks)",
+            "Ahli sains bahan mengkaji struktur dan sifat bahan semula jadi serta buatan untuk mencipta bahan baharu"
+          ]
+        },
+        {
+          "code": "8.4.2",
+          "title": "Contoh Bahan Komposit dan Kegunaannya",
+          "nodes": [
+            "Konkrit diperkukuhkan: jambatan, empangan dan bangunan",
+            "Kaca gentian: plastik (matriks) diperkukuhkan dengan gentian kaca (pengukuhan)",
+            "Kaca gentian: topi keledar, bampar kereta dan papan litar tercetak",
+            "Gentian optik: teras gentian kaca silika, salutan kaca atau plastik, jaket pelindung plastik",
+            "Gentian optik menghantar maklumat sebagai cahaya melalui satu siri pantulan dalam yang penuh",
+            "Indeks biasan berbeza antara teras dan matriks → kapasiti banyak, tidak terjejas gangguan elektromagnet",
+            "Gentian optik menggantikan wayar kuprum dalam kamera video dan rangkaian LAN",
+            "Kaca fotokromik: kaca (matriks) + argentum klorida AgCl dan kuprum(I) klorida CuCl (pengukuhan)",
+            "Dedah cahaya matahari → atom Ag terbentuk → kaca gelap; keadaan malap → CuCl memangkinkan proses lut sinar semula",
+            "Kaca fotokromik melindungi pengguna daripada sinaran UV: tingkap kereta, tingkap bangunan, kanta kamera",
+            "Superkonduktor YBCO (seramik itrium barium kuprum oksida) — supermagnet ringan dan daya magnet sangat kuat",
+            "Supermagnet digunakan dalam pemecut zarah, peralatan NMR dan mesin MRI"
+          ]
+        },
+        {
+          "code": "8.4.3",
+          "title": "Perbandingan Sifat Bahan Komposit dengan Komponen Asal",
+          "nodes": [
+            "Konkrit: kekuatan mampatan tinggi, kekuatan regangan rendah, tahan kakisan",
+            "Tetulang keluli: kekuatan regangan tinggi tetapi mudah karat",
+            "Konkrit diperkukuhkan: mampatan tinggi + regangan tinggi + tahan kakisan",
+            "Plastik: lemah, lembut, mudah terbakar, regangan rendah; kaca gentian: regangan tinggi, penebat, tahan lasak",
+            "Gentian kaca: kekuatan mampatan rendah dan keras; gentian optik: mampatan tinggi dan fleksibel",
+            "Kaca: lut sinar, tidak menyerap sinaran UV dan tidak sensitif terhadap keamatan cahaya",
+            "Hablur AgCl: lut sinar kepada cahaya nampak, menyerap sinaran UV, sensitif terhadap keamatan cahaya",
+            "Kaca fotokromik: penyerapan sinaran UV bergantung pada keamatan cahaya",
+            "Bahan asal superkonduktor: rintangan elektrik tinggi; YBCO: tiada rintangan pada suhu sangat rendah"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Aloi: campuran dua atau lebih unsur dengan unsur utama logam — lebih keras, kukuh dan tahan kakisan",
+        "Komposisi → sifat → kegunaan: duralumin, gangsa, loyang, keluli, keluli nirkarat, piuter",
+        "Kaca: silika dipanaskan dengan bahan kimia; sifat asas: lengai kimia, penebat elektrik, lut sinar",
+        "Empat jenis kaca: silika terlakur (1800 °C), soda kapur (1000 °C), borosilikat dan plumbum",
+        "Seramik: pepejal bukan organik dan bukan logam; ikatan kovalen dan ion — keras, tahan mampatan, rapuh",
+        "Seramik tradisional (kaolin) untuk batu-bata dan tembikar; seramik termaju (oksida, karbida, nitrida)",
+        "Bahan komposit: matriks + pengukuhan → sifat lebih baik daripada komponen asal",
+        "Contoh komposit: konkrit diperkukuhkan, kaca gentian, gentian optik, kaca fotokromik, superkonduktor YBCO",
+        "Superkonduktor (aloi dan YBCO): tiada rintangan elektrik pada suhu sangat rendah — Maglev, MRI, NMR"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "Kaca silika terlakur: takat lebur ~1800 °C; kaca soda kapur: ~1000 °C",
+        "Kaca soda kapur: SiO₂ + Na₂CO₃ + CaCO₃",
+        "Kaca borosilikat: SiO₂, Na₂CO₃, CaCO₃, B₂O₃, Al₂O₃",
+        "Kaca plumbum: SiO₂ + Na₂CO₃ + PbO",
+        "Kaolin: Al₂O₃·2SiO₂·2H₂O",
+        "Duralumin: 93% Al, 3% Cu, 3% Mg, 1% Mn; gangsa: 90% Cu, 10% Sn; loyang: 70% Cu, 30% Zn",
+        "Keluli: 98% Fe, 0.2–2% C; keluli nirkarat: 73% Fe, 18% Cr, 8% Ni, 1% C",
+        "Piuter: 95% Sn, 3.5% Sb, 1.5% Cu; emas 18 K = 18 bahagian emas + 6 bahagian logam lain",
+        "Eksperimen aloi: 80.0 cm³ air suling; pemberat 1 kg jatuh dari 50.0 cm; suhu merkuri 4 K (1911)"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Uji A (tahan kakisan): rendam kepingan keluli nirkarat dan besi dalam 80.0 cm³ air suling selama seminggu",
+        "Hipotesis A: keluli nirkarat lebih tahan terhadap kakisan berbanding besi",
+        "Pemboleh ubah: jenis kepingan (manipulasi), pengaratan (bergerak balas), saiz kepingan dan isi padu air (dimalarkan)",
+        "Bersihkan kepingan dengan kertas pasir sebelum direndam supaya pemerhatian tepat",
+        "Uji B (kekerasan): jatuhkan pemberat 1 kg dari ketinggian 50.0 cm ke bebola keluli pada blok gangsa/kuprum",
+        "Ukur diameter lekuk, ulang tiga kali pada permukaan berlainan, ambil purata; saiz lekuk ↔ kekerasan bahan",
+        "Aktiviti 8.1: bina model susunan zarah aloi dengan bebola; aktiviti Gallery Walk poster aloi",
+        "Aktiviti: persembahan multimedia jenis kaca; klasifikasi seramik; bahan komposit rekaan"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Tugu Negara (1966) dibina menggunakan aloi",
+        "Superkonduktor ditemui pada 1911 — merkuri pada suhu 4 K tanpa rintangan elektrik (Onnes)",
+        "Kereta api Maglev digerakkan oleh magnet superkonduktor pada kelajuan sangat tinggi",
+        "Rainbow Skywalk, Georgetown, Pulau Pinang ialah jambatan yang dibina daripada kaca",
+        "Silika memerlukan suhu sekitar 1800 °C untuk melebur",
+        "Piramid Giza dipercayai dibina daripada seramik",
+        "Kaca fotokromik menjadi gelap di bawah cahaya matahari kerana pembentukan atom argentum",
+        "Kitar semula 1 tan kertas setahun menjimatkan 7000 gelen air, 4200 kWh tenaga dan 17 batang pokok"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Aloi — campuran dua atau lebih unsur yang mana unsur utama ialah logam",
+        "Logam tulen — logam yang terdiri daripada satu jenis atom bersaiz sama dan disusun teratur",
+        "Superkonduktor — bahan yang tidak mempunyai rintangan elektrik pada suhu yang sangat rendah",
+        "Silika — silikon dioksida (SiO₂), bahan utama semua jenis kaca",
+        "Kaca — bahan lut sinar yang lengai secara kimia dan menjadi penebat elektrik",
+        "Seramik — pepejal bukan organik dan bukan logam yang dierasakan pada suhu tinggi",
+        "Kaolin — tanah liat putih (Al₂O₃·2SiO₂·2H₂O) untuk seramik tradisional",
+        "Bahan komposit — gabungan dua atau lebih bahan bukan homogen (matriks dan pengukuhan)",
+        "Bahan matriks — bahan yang mengelilingi dan mengikat bahan pengukuhan bersama",
+        "Bahan pengukuhan — bahan yang memberi kekuatan kepada bahan komposit",
+        "Kaca fotokromik — kaca yang menjadi gelap apabila didedahkan kepada cahaya matahari",
+        "Gentian optik — gentian kaca silika yang menghantar maklumat dan data dalam bentuk cahaya"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Apakah yang dimaksudkan dengan aloi? Berikan dua contoh aloi.",
+        "Mengapakah aluminium tulen tidak digunakan untuk membuat badan kapal terbang?",
+        "Apakah dua unsur utama yang terdapat pada semua jenis kaca?",
+        "Hitungkan peratusan karbon yang perlu disingkir daripada besi tuang (4.0%) untuk menghasilkan keluli karbon tinggi (0.8%).",
+        "Nyatakan peratusan kromium, nikel dan karbon dalam keluli nirkarat dan jelaskan kesesuaiannya untuk mata pisau.",
+        "Apakah komposisi kaca plumbum? Terangkan kelebihan dan kelemahannya untuk kanta cermin mata.",
+        "Anda memilih antara kanta kaca plumbum atau polimer polikarbonat untuk cermin mata. Buat pilihan dan justifikasi.",
+        "Apakah maksud bahan komposit? Terangkan bagaimana konkrit boleh diperkukuhkan dan dua kegunaannya.",
+        "Namakan bahan matriks dan bahan pengukuhan dalam kaca gentian; mengapa sesuai untuk tangki simpanan air?",
+        "Namakan tiga struktur gentian optik dan terangkan bagaimana ia menghantar maklumat dan data."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Aloi: campuran dua+ unsur, unsur utama logam — lebih keras, kukuh, tahan kakisan",
+          "Duralumin, gangsa, loyang, keluli, keluli nirkarat, piuter: komposisi → sifat → kegunaan",
+          "Kaca: silika + bahan kimia; sifat asas: lengai kimia, penebat elektrik, lut sinar",
+          "Empat jenis kaca: silika terlakur, soda kapur, borosilikat, plumbum",
+          "Seramik: pepejal bukan organik dan bukan logam; ikatan kovalen dan ion — rapuh, tahan mampatan",
+          "Seramik tradisional (kaolin) vs seramik termaju (oksida, karbida, nitrida)",
+          "Bahan komposit: matriks + pengukuhan → sifat lebih baik daripada komponen asal",
+          "Contoh komposit: konkrit diperkukuhkan, kaca gentian, gentian optik, kaca fotokromik, YBCO"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Kaca silika terlakur: takat lebur ~1800 °C",
+          "Kaca soda kapur: takat lebur ~1000 °C",
+          "Kaca soda kapur: SiO₂ + Na₂CO₃ + CaCO₃",
+          "Kaca borosilikat: SiO₂, Na₂CO₃, CaCO₃, B₂O₃, Al₂O₃",
+          "Kaca plumbum: SiO₂ + Na₂CO₃ + PbO",
+          "Kaolin: Al₂O₃·2SiO₂·2H₂O",
+          "Keluli: 98% Fe, 0.2–2% C; keluli nirkarat: 73% Fe, 18% Cr, 8% Ni, 1% C",
+          "Duralumin: 93% Al, 3% Cu, 3% Mg, 1% Mn; gangsa: 90% Cu, 10% Sn",
+          "Emas: 24 K tulen; 18 K = 18 bahagian emas + 6 bahagian logam lain"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Uji A: rendam kepingan keluli nirkarat dan besi dalam 80.0 cm³ air suling selama seminggu",
+          "Hipotesis A: keluli nirkarat lebih tahan kakisan daripada besi",
+          "Pemboleh ubah: jenis kepingan; pengaratan; saiz kepingan dan isi padu air",
+          "Uji B: jatuhkan pemberat 1 kg dari 50.0 cm ke bebola keluli pada blok gangsa/kuprum",
+          "Ukur diameter lekuk, ulang 3 kali, ambil purata — saiz lekuk ↔ kekerasan bahan",
+          "Aktiviti 8.1: model susunan zarah aloi; Gallery Walk poster aloi",
+          "Aktiviti: multimedia jenis kaca; klasifikasi seramik; bahan komposit rekaan"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Tugu Negara (1966) dibina menggunakan aloi",
+          "Superkonduktor ditemui 1911 — merkuri 4 K tanpa rintangan elektrik",
+          "Kereta api Maglev digerakkan oleh magnet superkonduktor",
+          "Rainbow Skywalk Pulau Pinang — jambatan daripada kaca",
+          "Piramid Giza dipercayai dibina daripada seramik",
+          "Kitar 1 tan kertas: jimat 7000 gelen air, 4200 kWh, 17 batang pokok",
+          "Kaca fotokromik gelap di bawah cahaya matahari kerana atom Ag terbentuk"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Aloi — campuran dua atau lebih unsur dengan unsur utama logam",
+          "Logam tulen — logam satu jenis atom yang disusun teratur",
+          "Superkonduktor — bahan tanpa rintangan elektrik pada suhu sangat rendah",
+          "Silika — silikon dioksida (SiO₂), bahan utama semua jenis kaca",
+          "Seramik — pepejal bukan organik dan bukan logam yang dierasakan pada suhu tinggi",
+          "Kaolin — tanah liat putih (Al₂O₃·2SiO₂·2H₂O) untuk seramik tradisional",
+          "Bahan komposit — gabungan bahan bukan homogen: matriks dan pengukuhan",
+          "Bahan matriks — bahan yang mengelilingi dan mengikat bahan pengukuhan",
+          "Kaca fotokromik — kaca yang menjadi gelap apabila terkena cahaya matahari",
+          "Gentian optik — gentian kaca yang menghantar data dalam bentuk cahaya"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Apakah yang dimaksudkan dengan aloi? Berikan dua contoh.",
+          "Mengapakah aluminium tulen tidak sesuai untuk badan kapal terbang?",
+          "Hitungkan peratusan karbon yang disingkir daripada besi tuang (4.0%) untuk keluli karbon tinggi (0.8%).",
+          "Nyatakan komposisi keluli nirkarat dan kesesuaiannya untuk mata pisau.",
+          "Apakah komposisi kaca plumbum? Kelebihan dan kelemahannya untuk kanta cermin mata?",
+          "Pilih antara kanta kaca plumbum atau polikarbonat; justifikasi pilihan anda.",
+          "Namakan bahan matriks dan pengukuhan dalam kaca gentian; mengapa sesuai untuk tangki air?",
+          "Terangkan bagaimana kaca fotokromik melindungi pengguna daripada sinaran UV."
+        ]
+      }
+    ]
+  ]
+}

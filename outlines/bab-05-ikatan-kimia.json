@@ -1,0 +1,441 @@
+{
+  "chapter": 5,
+  "slug": "bab-05-ikatan-kimia",
+  "title": "Ikatan Kimia",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 5: IKATAN KIMIA",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "5.1",
+      "title": "Asas Pembentukan Sebatian",
+      "subtopics": [
+        {
+          "code": "5.1.1",
+          "title": "Menerangkan asas pembentukan sebatian",
+          "nodes": [
+            "Sebatian terbentuk apabila dua atau lebih unsur bergabung",
+            "Ikatan kimia terbentuk melalui pemindahan atau perkongsian elektron",
+            "Ikatan kimia hanya melibatkan elektron valens sahaja",
+            "Elektron dalaman tidak terlibat dalam pembentukan ikatan kimia",
+            "Kestabilan dicapai melalui susunan elektron oktet atau duplet yang stabil",
+            "Gas adi wujud sebagai gas monoatom dan tidak reaktif secara kimia",
+            "Gas adi telah mencapai susunan elektron duplet dan oktet yang stabil",
+            "Natrium dipanaskan dengan gas klorin membentuk pepejal putih — garam biasa",
+            "Tiada sebatian terbentuk apabila natrium dipanaskan dengan gas neon",
+            "Dua jenis ikatan kimia: ikatan ion (pemindahan) dan ikatan kovalen (perkongsian)",
+            "Aktiviti: tonton video pembentukan sebatian melalui pemindahan dan perkongsian elektron",
+            "Rajah 5.1: Na menderma elektron dan Cl menerima elektron untuk mencapai oktet"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.2",
+      "title": "Ikatan Ion",
+      "subtopics": [
+        {
+          "code": "5.2.1",
+          "title": "Menjelaskan dengan contoh pembentukan ikatan ion",
+          "nodes": [
+            "Ikatan ion terbentuk melalui pemindahan elektron antara atom logam dengan atom bukan logam",
+            "Analogi Rajah 5.3: bekas 8 biji telur — penderma beri 1 telur kepada penerima yang kurang 1",
+            "Atom logam menderma elektron valens untuk membentuk ion positif atau kation",
+            "Na (2.8.1) menderma 1 elektron → Na⁺ (2.8) dengan susunan oktet yang stabil",
+            "Ion natrium, Na⁺ mempunyai 11 proton dan 10 elektron, maka casnya +1",
+            "Persamaan setengah bagi pembentukan ion natrium: Na → Na⁺ + e⁻",
+            "Menderma satu elektron lebih mudah daripada menerima tujuh elektron",
+            "Atom bukan logam menerima elektron untuk membentuk ion negatif atau anion",
+            "F (2.7) menerima 1 elektron → F⁻ (2.8) dengan susunan oktet yang stabil",
+            "Ion fluorida, F⁻ mempunyai 9 proton dan 10 elektron, maka casnya −1",
+            "Persamaan setengah bagi pembentukan ion fluorida: F + e⁻ → F⁻",
+            "Na⁺ dan F⁻ yang berlainan cas tertarik oleh daya tarikan elektrostatik yang kuat",
+            "Daya tarikan elektrostatik ini disebut ikatan ion; sebatian NaF terbentuk",
+            "Contoh lain: MgO, NaCl dan Na₂O; NaF ditambah ke ubat gigi untuk menguatkan gigi"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.3",
+      "title": "Ikatan Kovalen",
+      "subtopics": [
+        {
+          "code": "5.3.1",
+          "title": "Menjelaskan dengan contoh pembentukan ikatan kovalen",
+          "nodes": [
+            "Ikatan kovalen terbentuk apabila atom bukan logam berkongsi elektron untuk capai oktet/duplet",
+            "Tiga jenis ikatan kovalen: ikatan tunggal, ikatan ganda dua dan ikatan ganda tiga",
+            "Ikatan tunggal terbentuk apabila dua atom berkongsi sepasang elektron",
+            "Dua atom Cl (2.8.7) masing-masing menyumbang 1 elektron → molekul Cl₂ (2.8.8)",
+            "Ikatan ganda dua terbentuk apabila dua atom berkongsi dua pasang elektron",
+            "Dua atom O (2.6) masing-masing menyumbang 2 elektron → molekul O₂ (2.8)",
+            "Ikatan ganda tiga terbentuk apabila dua atom berkongsi tiga pasang elektron",
+            "Dua atom N (2.5) masing-masing menyumbang 3 elektron → molekul N₂ (2.8)",
+            "Struktur Lewis hanya menunjukkan elektron valens bagi atom yang terlibat",
+            "Sepasang elektron dikongsi diganti dengan satu garisan: Cl—Cl, O=O, N≡N",
+            "Berlian antara bahan paling keras di dunia kerana ikatan kovalen antara atom karbon",
+            "Setiap atom karbon membentuk empat ikatan kovalen dengan empat atom karbon yang lain",
+            "Aktiviti 5.3: bina model pembentukan ikatan kovalen secara Three Stray One Stay"
+          ]
+        },
+        {
+          "code": "5.3.2",
+          "title": "Membandingkan ikatan ion dengan ikatan kovalen",
+          "nodes": [
+            "Persamaan: kedua-dua ikatan hanya melibatkan elektron valens sahaja",
+            "Persamaan: atom mencapai susunan elektron duplet atau oktet yang stabil",
+            "Ikatan ion melibatkan pemindahan elektron valens; ikatan kovalen perkongsian elektron",
+            "Ikatan ion terbentuk antara atom logam dengan atom bukan logam",
+            "Ikatan kovalen terbentuk antara atom bukan logam dengan atom bukan logam",
+            "Ikatan ion membentuk ion positif dan ion negatif",
+            "Ikatan kovalen membentuk molekul",
+            "Contoh: sebatian ion NaF dan NaCl; sebatian kovalen Cl₂ dan H₂O",
+            "Uji Kendiri: nyatakan satu persamaan dan dua perbezaan antara kedua-dua ikatan"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.4",
+      "title": "Ikatan Hidrogen",
+      "subtopics": [
+        {
+          "code": "5.4.1",
+          "title": "Menjelaskan dengan contoh pembentukan ikatan hidrogen",
+          "nodes": [
+            "Ikatan hidrogen ialah daya tarikan antara atom H yang terikat dengan atom berkeelektronegatifan tinggi",
+            "Atom berkeelektronegatifan tinggi: nitrogen, N, oksigen, O dan fluorin, F",
+            "Daya tarikan berlaku dengan atom N, O atau F di dalam molekul lain",
+            "Molekul air H₂O: atom H dan O terikat melalui ikatan kovalen (berkongsi elektron)",
+            "Atom oksigen, O mempunyai keelektronegatifan yang tinggi",
+            "Daya tarikan antara H dalam satu molekul air dengan O molekul air lain membentuk ikatan hidrogen",
+            "Contoh lain: hidrogen fluorida, HF dan ammonia, NH₃ membentuk ikatan hidrogen",
+            "Dalam rambut, molekul protein membentuk ikatan hidrogen antara satu sama lain",
+            "Rambut basah: protein membentuk ikatan hidrogen dengan molekul air → rambut melekat",
+            "Selulosa di dalam kertas mempunyai atom H yang terikat dengan atom oksigen, O",
+            "Jari basah: molekul air membentuk ikatan hidrogen dengan selulosa → kertas melekat pada jari"
+          ]
+        },
+        {
+          "code": "5.4.2",
+          "title": "Menerangkan kesan ikatan hidrogen ke atas sifat fizik bahan",
+          "nodes": [
+            "Sebatian cecair mencapai takat didih apabila daya tarikan antara molekul dapat diatasi",
+            "Etanol C₂H₅OH mempunyai ikatan hidrogen antara molekul selain van der Waals yang lemah",
+            "Ikatan hidrogen yang kuat menyebabkannya susah diputuskan",
+            "Lebih banyak tenaga haba diperlukan untuk memutuskan ikatan hidrogen → takat didih etanol tinggi",
+            "Molekul klorin tidak membentuk ikatan hidrogen → takat didih lebih rendah berbanding etanol",
+            "Etanol larut di dalam air kerana ikatan hidrogen antara molekul etanol dan molekul air",
+            "Atom oksigen dalam etanol membentuk ikatan hidrogen dengan atom H molekul air",
+            "Ketumpatan ais lebih rendah berbanding air; ais boleh terapung di permukaan laut",
+            "Aktiviti 5.5: bandingkan keterlarutan dan takat didih HF serta NH₃ dengan molekul tanpa ikatan hidrogen"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.5",
+      "title": "Ikatan Datif",
+      "subtopics": [
+        {
+          "code": "5.5.1",
+          "title": "Menjelaskan dengan contoh pembentukan ikatan datif",
+          "nodes": [
+            "Ikatan datif atau ikatan koordinat ialah sejenis ikatan kovalen",
+            "Pasangan elektron yang dikongsi berasal daripada satu atom sahaja",
+            "Ion hidrogen, H⁺ tidak mempunyai elektron di dalam petala",
+            "Dalam ion hidroksonium H₃O⁺, atom O mencapai oktet dan H mencapai duplet yang stabil",
+            "Pasangan elektron bebas dalam molekul air tidak terlibat dalam ikatan kovalen",
+            "Pasangan elektron bebas itu dikongsikan dengan ion H⁺ melalui pembentukan ikatan datif",
+            "Gas HCl bercampur dengan gas NH₃ membentuk wasap putih ammonium klorida, NH₄Cl",
+            "Ikatan datif terbentuk antara ion H⁺ dengan atom nitrogen di dalam ammonia, NH₃",
+            "Atom boron dalam BF₃ hanya mempunyai enam elektron valens dan belum mencapai oktet",
+            "Uji Kendiri: bolehkah atom B membentuk ikatan datif dengan atom N dalam NH₃?"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.6",
+      "title": "Ikatan Logam",
+      "subtopics": [
+        {
+          "code": "5.6.1",
+          "title": "Menerangkan pembentukan ikatan logam",
+          "nodes": [
+            "Atom logam tersusun secara rapat dan teratur dalam keadaan pepejal",
+            "Elektron valens atom logam boleh didermakan dengan mudah",
+            "Elektron valens boleh dinyahsetempatkan walaupun dalam keadaan pepejal",
+            "Ion logam bercas positif terbentuk apabila elektron valens dinyahsetempatkan",
+            "Semua elektron valens yang dinyahsetempatkan bergerak bebas di antara struktur logam",
+            "Pergerakan elektron valens ini membentuk lautan elektron",
+            "Daya tarikan elektrostatik antara lautan elektron dan ion logam positif membentuk ikatan logam",
+            "Lautan elektron terbentuk apabila tumpang tindih (overlap) petala valens atom logam"
+          ]
+        },
+        {
+          "code": "5.6.2",
+          "title": "Menaakul sifat kekonduksian elektrik logam",
+          "nodes": [
+            "Wayar elektrik daripada logam boleh mengkonduksikan elektrik; mengapakah logam boleh berbuat demikian?",
+            "Elektron dinyahsetempatkan: elektron bebas bergerak dan tidak dimiliki oleh mana-mana atom atau ion",
+            "Apabila elektron atom logam dinyahsetempatkan di dalam lautan elektron, logam dapat mengkonduksikan elektrik",
+            "Elektron yang bergerak bebas membawa cas dari terminal negatif ke terminal positif",
+            "Elektron membawa cas apabila elektrik dibekalkan kepada logam (Rajah 5.20)",
+            "Ion logam bercas positif kekal dalam struktur manakala elektron valens bergerak bebas di sekelilingnya",
+            "Uji Kendiri: gunakan logam aluminium, Al sebagai contoh kekonduksian elektrik logam"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.7",
+      "title": "Sebatian Ion dan Sebatian Kovalen",
+      "subtopics": [
+        {
+          "code": "5.7.1",
+          "title": "Mengeksperimen untuk mengkaji perbezaan sifat sebatian kovalen dan sebatian ion",
+          "nodes": [
+            "Eksperimen 5.1: mengkaji perbezaan sifat sebatian ion dan sebatian kovalen",
+            "Bahan: plumbum(II) bromida PbBr₂, naftalena C₁₀H₈, magnesium klorida MgCl₂, sikloheksana C₆H₁₂, air suling",
+            "Bahagian A hipotesis: ion konduksi dalam leburan tetapi tidak pepejal; kovalen tidak konduksi",
+            "Pemboleh ubah: jenis sebatian (dimanipulasikan), kekonduksian (bergerak balas), elektrod karbon (dimalarkan)",
+            "Prosedur A: isi PbBr₂ dalam mangkuk pijar, hidupkan suis, panaskan hingga lebur, hidupkan suis lagi",
+            "Ulang prosedur A dengan naftalena C₁₀H₈; rekod nyalaan mentol dalam Jadual 5.1",
+            "AWAS: jalankan eksperimen dalam kebuk wasap; gas bromin beracun; naftalena mudah terbakar",
+            "Bahagian B: keterlarutan — 5.0 cm³ air suling, ulang dengan sikloheksana, ganti MgCl₂ dengan naftalena",
+            "Bahagian C: panaskan MgCl₂ dan naftalena dalam kukus air; perhati perubahan dan buat inferens",
+            "Sebatian ion tidak konduksi sebagai pepejal tetapi konduksi sebagai leburan dan larutan akueus",
+            "Sebatian kovalen tidak konduksi dalam semua keadaan kerana molekulnya neutral dan tidak bercas",
+            "Air meruntuhkan struktur kekisi sebatian ion; Na⁺ tertarik ke bahagian O dan Cl⁻ ke bahagian H air",
+            "Sebatian ion: takat lebur dan takat didih tinggi (NaCl); molekul ringkas kovalen rendah (CH₄)",
+            "Struktur molekul: ringkas (H₂O, CO₂) dan gergasi (SiO₂) — gergasi takat tinggi kerana ikatan kuat"
+          ]
+        },
+        {
+          "code": "5.7.2",
+          "title": "Menjelaskan dengan contoh kegunaan sebatian ion dan sebatian kovalen dalam kehidupan harian",
+          "nodes": [
+            "Kegunaan merangkumi sektor perindustrian, pertanian, perubatan dan kegunaan rumah",
+            "Litium iodida, LiI (sebatian ion) digunakan di dalam bateri",
+            "Cat mengandungi sebatian kovalen seperti pigmen dan pelarut turpentin",
+            "Ammonium nitrat, NH₄NO₃ dan kalium klorida, KCl (sebatian ion) digunakan di dalam baja",
+            "Racun perosak: bromoetana, C₂H₅Br dan kloropikrin, CCl₃NO₂ (sebatian kovalen)",
+            "Natrium bikarbonat, NaHCO₃ (sebatian ion) dalam antasid untuk melegakan gastrik",
+            "Parasetamol, C₈H₉NO₂ (sebatian kovalen) merawat sakit seperti demam atau keradangan",
+            "Natrium klorat(V), NaClO₃ (sebatian ion) dalam detergen untuk kerja pembersihan rumah",
+            "Gliserol, C₃H₅(OH)₃ (sebatian kovalen) dalam penjagaan kulit untuk melembapkan kulit",
+            "Projek penyelesaian masalah: zarah plastik di lautan memberi masalah kepada hidupan akuatik",
+            "Bahan kimia dalam plastik menyerap ke dalam tisu hidupan akuatik",
+            "Bincangkan cara menyelesaikan masalah penggunaan bahan dalam perindustrian, pertanian, perubatan dan rumah"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Ikatan kimia: pemindahan atau perkongsian elektron valens → susunan oktet/duplet stabil",
+        "Ikatan ion: logam menderma → kation, bukan logam menerima → anion; daya tarikan elektrostatik (NaF, NaCl)",
+        "Ikatan kovalen: perkongsian elektron antara atom bukan logam — tunggal (Cl₂), ganda dua (O₂), ganda tiga (N₂)",
+        "Ikatan hidrogen: daya tarikan atom H (terikat N/O/F) dengan N/O/F molekul lain (H₂O, HF, NH₃)",
+        "Ikatan datif: sejenis kovalen, pasangan elektron dikongsi daripada satu atom sahaja (H₃O⁺, NH₄⁺)",
+        "Ikatan logam: ion logam positif dalam lautan elektron → logam mengkonduksikan elektrik",
+        "Persamaan ikatan ion dan kovalen: elektron valens sahaja, atom capai duplet atau oktet stabil",
+        "Sebatian ion: konduksi dalam leburan/larutan sahaja, larut dalam air, takat lebur/didih tinggi",
+        "Sebatian kovalen: tidak konduksi, larut dalam pelarut organik, molekul ringkas takat rendah",
+        "Struktur sebatian kovalen: molekul ringkas (H₂O, CO₂) dan molekul gergasi (SiO₂)",
+        "Kegunaan: LiI, NH₄NO₃, NaHCO₃, NaClO₃ (ion); cat, racun perosak, parasetamol, gliserol (kovalen)"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "Persamaan setengah: Na → Na⁺ + e⁻ dan F + e⁻ → F⁻",
+        "Na (2.8.1) → Na⁺ (2.8), cas +1; 11 proton, 10 elektron",
+        "F (2.7) → F⁻ (2.8), cas −1; 9 proton, 10 elektron",
+        "Susunan elektron: Cl 2.8.7, O 2.6, N 2.5; molekul Cl₂ 2.8.8",
+        "Ikatan tunggal sepasang elektron (Cl—Cl); ganda dua dua pasang (O=O); ganda tiga tiga pasang (N≡N)",
+        "Sebatian ion: NaF, NaCl, MgO, Na₂O, AlF₃, KCl, PbBr₂, MgCl₂, LiI",
+        "Sebatian kovalen: Cl₂, O₂, N₂, H₂O, CO₂, CH₄, SiO₂, C₂H₅OH, C₁₀H₈",
+        "Kegunaan: NH₄NO₃, NaHCO₃, NaClO₃ (ion); C₈H₉NO₂, C₃H₅(OH)₃, C₂H₅Br, CCl₃NO₂ (kovalen)",
+        "Eksperimen 5.1: air suling 5.0 cm³; bahan PbBr₂, C₁₀H₈, MgCl₂, C₆H₁₂",
+        "Nombor proton: H = 1, C = 6; unsur Q = 12 dan unsur R = 8 (Penilaian Prestasi 5)"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Eksperimen 5.1A kekonduksian: PbBr₂ pepejal vs leburan; ulang dengan naftalena C₁₀H₈",
+        "Hipotesis A: sebatian ion konduksi dalam leburan sahaja; sebatian kovalen tidak konduksi",
+        "Pemboleh ubah: jenis sebatian (dimanipulasikan), kekonduksian (bergerak balas), elektrod karbon",
+        "Langkah berjaga-jaga: jalankan dalam kebuk wasap; gas bromin beracun; naftalena mudah terbakar",
+        "Bahagian B keterlarutan: 5.0 cm³ air suling vs sikloheksana; ganti MgCl₂ dengan naftalena",
+        "Bahagian C takat lebur dan takat didih: panaskan dalam kukus air dan buat inferens",
+        "Perbincangan: ramalkan kekonduksian, keterlarutan, takat lebur dan takat didih NaCl",
+        "Aktiviti 5.2 Gallery Walk: pembentukan ikatan ion MgO, NaCl dan Na₂O dengan persamaan setengah",
+        "Aktiviti 5.3 Three Stray One Stay: bina model pembentukan ikatan kovalen",
+        "Aktiviti 5.4 Think-Pair-Share: ikatan hidrogen dalam HF dan NH₃",
+        "Aktiviti 5.5 Round Table: keterlarutan dan takat didih HF serta NH₃ berbanding molekul lain"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Gas adi monoatom dan tidak reaktif — telah mencapai susunan oktet dan duplet stabil",
+        "Ikatan kimia hanya melibatkan elektron valens sahaja",
+        "Na + Cl₂ dipanaskan → pepejal putih; Na + neon tidak membentuk sebatian",
+        "Berlian antara bahan paling keras di dunia — ikatan kovalen antara atom karbon",
+        "NaF ditambah ke ubat gigi untuk menguatkan gigi",
+        "Rambut basah melekat sesama sendiri — ikatan hidrogen antara protein dan molekul air",
+        "Jari basah membantu menyelak kertas — air membentuk ikatan hidrogen dengan selulosa",
+        "Etanol mempunyai takat didih tinggi dan larut dalam air kerana ikatan hidrogen",
+        "Lapisan nilon dan Teflon sut angkasa ialah makromolekul sebatian kovalen",
+        "Wayar logam mengkonduksikan elektrik kerana elektron valens dinyahsetempatkan",
+        "Cicak boleh melekat pada dinding kerana daya tarikan van der Waals"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Ikatan kimia — daya tarikan yang terbentuk melalui pemindahan atau perkongsian elektron",
+        "Kation — ion positif yang terbentuk apabila atom logam menderma elektron valens",
+        "Anion — ion negatif yang terbentuk apabila atom bukan logam menerima elektron",
+        "Ikatan ion — daya tarikan elektrostatik antara ion positif dan ion negatif",
+        "Ikatan kovalen — ikatan yang terbentuk apabila atom bukan logam berkongsi elektron",
+        "Struktur Lewis — rajah yang hanya menunjukkan elektron valens bagi atom yang terlibat",
+        "Keelektronegatifan — keupayaan atom menarik elektron; tinggi bagi N, O dan F",
+        "Ikatan hidrogen — daya tarikan antara H terikat N/O/F dengan N/O/F dalam molekul lain",
+        "Ikatan datif — sejenis ikatan kovalen yang mana pasangan elektron dikongsi daripada satu atom sahaja",
+        "Elektron dinyahsetempatkan — elektron bebas bergerak dan tidak dimiliki oleh mana-mana atom atau ion",
+        "Lautan elektron — elektron valens yang dinyahsetempatkan dan bergerak bebas dalam struktur logam",
+        "Struktur kekisi — susunan teratur atom, ion atau molekul di dalam pepejal kristal",
+        "Molekul gergasi — struktur yang sangat besar dan biasanya wujud dalam bentuk pepejal",
+        "Daya tarikan van der Waals — daya tarikan yang lemah antara molekul ringkas sebatian kovalen"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Apakah yang dimaksudkan dengan ikatan kovalen?",
+        "Mengapakah silikon dioksida, SiO₂ mempunyai takat lebur dan takat didih yang tinggi?",
+        "Nyatakan unsur yang boleh bergabung untuk membentuk sebatian ion (Rajah 1).",
+        "Unsur D bertindak balas dengan unsur E membentuk sebatian kovalen — tulis formula kimianya.",
+        "Atom unsur H membentuk molekul dwiatom kovalen — terangkan takat lebur dan takat didih molekul H.",
+        "Unsur Q (12 proton) dan unsur R (8 proton) membentuk sebatian S — jenis ikatan dan prosesnya?",
+        "Apakah maksud ikatan kimia? Nyatakan dua jenis ikatan kimia.",
+        "Nyatakan satu persamaan dan dua perbezaan antara ikatan ion dengan ikatan kovalen.",
+        "Terangkan pembentukan ion ammonium melalui ikatan datif antara ion H⁺ dengan atom N dalam NH₃.",
+        "Apakah yang dimaksudkan dengan elektron dinyahsetempatkan?",
+        "Bandingkan takat lebur dan takat didih sebatian ion dan sebatian kovalen."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Ikatan kimia: pemindahan atau perkongsian elektron valens → oktet/duplet stabil",
+          "Ikatan ion: kation + anion, daya tarikan elektrostatik (NaF, NaCl, MgO)",
+          "Ikatan kovalen: perkongsian elektron antara atom bukan logam (Cl₂, O₂, N₂)",
+          "Ikatan hidrogen: daya tarikan H dengan N, O atau F antara molekul (H₂O, HF, NH₃)",
+          "Ikatan datif: pasangan elektron dikongsi daripada satu atom sahaja (H₃O⁺, NH₄⁺)",
+          "Ikatan logam: ion logam positif dalam lautan elektron",
+          "Sebatian ion: konduksi leburan/larutan, larut air, takat tinggi",
+          "Sebatian kovalen: tidak konduksi, larut pelarut organik, takat rendah",
+          "Molekul ringkas (H₂O, CO₂) dan molekul gergasi (SiO₂)"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Na → Na⁺ + e⁻; F + e⁻ → F⁻",
+          "Na 2.8.1 → Na⁺ 2.8 (+1); F 2.7 → F⁻ 2.8 (−1)",
+          "Na⁺: 11 proton, 10 elektron; F⁻: 9 proton, 10 elektron",
+          "Cl 2.8.7; O 2.6; N 2.5",
+          "Ikatan tunggal —; ganda dua =; ganda tiga ≡",
+          "Sebatian ion: NaF, NaCl, MgO, Na₂O, KCl, PbBr₂, MgCl₂, LiI",
+          "Sebatian kovalen: Cl₂, H₂O, CO₂, CH₄, SiO₂, C₂H₅OH",
+          "Eksperimen 5.1: air suling 5.0 cm³; PbBr₂, C₁₀H₈, MgCl₂, C₆H₁₂",
+          "Nombor proton: H = 1, C = 6; Q = 12, R = 8"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "5.1A kekonduksian: PbBr₂ pepejal vs leburan; ulang dengan naftalena",
+          "Hipotesis: ion konduksi leburan sahaja; kovalen tidak konduksi",
+          "Pemboleh ubah: jenis sebatian; kekonduksian; elektrod karbon",
+          "AWAS: kebuk wasap; gas bromin beracun; naftalena mudah terbakar",
+          "5.1B keterlarutan: 5.0 cm³ air suling vs sikloheksana",
+          "5.1C takat lebur dan takat didih dalam kukus air",
+          "Aktiviti 5.2: ikatan ion MgO, NaCl, Na₂O (Gallery Walk)",
+          "Aktiviti 5.3 model kovalen; 5.4 HF & NH₃; 5.5 keterlarutan & takat didih"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Gas adi monoatom dan tidak reaktif — sudah oktet stabil",
+          "Ikatan kimia hanya melibatkan elektron valens",
+          "Na + Cl₂ → pepejal putih; Na + neon tiada sebatian",
+          "Berlian antara bahan paling keras — ikatan kovalen atom karbon",
+          "NaF digunakan dalam ubat gigi untuk menguatkan gigi",
+          "Rambut basah melekat — ikatan hidrogen protein dengan air",
+          "Etanol takat didih tinggi dan larut air kerana ikatan hidrogen",
+          "Wayar logam konduksi elektrik — elektron dinyahsetempatkan",
+          "Cicak melekat pada dinding — daya tarikan van der Waals"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Ikatan ion — daya tarikan elektrostatik antara ion positif dan negatif",
+          "Ikatan kovalen — perkongsian elektron antara atom bukan logam",
+          "Kation — ion positif daripada atom logam",
+          "Anion — ion negatif daripada atom bukan logam",
+          "Ikatan hidrogen — daya tarikan H dengan N, O atau F molekul lain",
+          "Ikatan datif — pasangan elektron dikongsi daripada satu atom sahaja",
+          "Lautan elektron — elektron valens dinyahsetempatkan dalam struktur logam",
+          "Elektron dinyahsetempatkan — elektron bebas, tidak dimiliki atom atau ion",
+          "Struktur kekisi — susunan teratur di dalam pepejal kristal",
+          "Molekul gergasi — struktur sangat besar, biasanya pepejal"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Apakah yang dimaksudkan dengan ikatan kovalen?",
+          "Mengapakah SiO₂ mempunyai takat lebur dan takat didih yang tinggi?",
+          "Nyatakan unsur yang membentuk sebatian ion; tulis formula sebatian D dan E.",
+          "Terangkan takat lebur dan takat didih molekul dwiatom H.",
+          "Unsur Q (12 proton) dan R (8 proton) membentuk S — jenis ikatan dan prosesnya?",
+          "Nyatakan satu persamaan dan dua perbezaan ikatan ion dan kovalen.",
+          "Terangkan pembentukan ion ammonium melalui ikatan datif.",
+          "Apakah yang dimaksudkan dengan elektron dinyahsetempatkan?"
+        ]
+      }
+    ]
+  ]
+}

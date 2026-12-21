@@ -1,0 +1,371 @@
+{
+  "chapter": 1,
+  "slug": "bab-01-pengenalan-kepada-kimia",
+  "title": "Pengenalan kepada Kimia",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 1: PENGENALAN KEPADA KIMIA",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "1.1",
+      "title": "Perkembangan Bidang Kimia dan Kepentingan dalam Kehidupan",
+      "subtopics": [
+        {
+          "code": "1.1.1",
+          "title": "Maksud Kimia",
+          "nodes": [
+            "Kimia: bidang ilmu sains yang mengkaji struktur, sifat, komposisi dan interaksi antara jirim",
+            "Pembelajaran kimia merangkumi bahan kimia di makmal dan bahan dalam kehidupan harian (cth. garam, sabun)",
+            "Kimia membantu kita memahami jirim di sekeliling kita",
+            "Perkataan kimia berasal daripada perkataan Arab \"al-kimiya\"",
+            "Nanokimia: kajian sintesis dan ciri bahan pada skala nano (sekecil 10⁻⁹ m)",
+            "Nanokimia menjalinkan nanoteknologi, bioteknologi, kimia, biologi, fizik dan matematik",
+            "Manfaat nanokimia: perubatan, kesihatan, pertanian, elektronik, tenaga dan industri pembuatan",
+            "Penguasaan konsep asas kimia di sekolah menengah ialah permulaan kepada perkembangan ilmu kimia",
+            "Aktiviti 1.1: membincangkan maksud kimia secara Round Table berdasarkan pengetahuan dan pengalaman",
+            "Aktiviti 1.2: mengumpul dan mentafsir asal usul perkataan kimia secara Think-Pair-Share"
+          ]
+        },
+        {
+          "code": "1.1.2",
+          "title": "Bahan Kimia dalam Kehidupan Harian",
+          "nodes": [
+            "Semua bahan di sekeliling kita terdiri daripada bahan kimia",
+            "Aktiviti harian yang kita lakukan turut melibatkan tindak balas kimia",
+            "Makanan: pengawet, pewarna, perisa, pengantioksida, penstabil",
+            "Perubatan: antibiotik, antiseptik, vitamin, kemoterapi, analgesik",
+            "Pertanian: herbisid, pestisid, fungisid, baja, hormon",
+            "Industri: cat, polimer, kaca, seramik, detergen, pewarna, aloi",
+            "Rajah 1.2: bahan kimia yang lazim digunakan dalam makanan, perubatan, pertanian dan industri"
+          ]
+        },
+        {
+          "code": "1.1.3",
+          "title": "Perkembangan Bidang Kimia dan Sumbangan Teknologi Kimia",
+          "nodes": [
+            "Kajian kimia merangkumi pelbagai disiplin seperti biokimia, botani dan forensik",
+            "Keperluan menyelesaikan masalah mendorong perkembangan teknologi kimia",
+            "Teknologi zaman 1960-an dan 1970-an berkemungkinan sudah tidak sesuai pada zaman sekarang",
+            "Contoh perkembangan: pengawetan makanan dengan garam atau gula → pembekuan → nanoteknologi",
+            "Pengawetan makanan melalui nanoteknologi menggunakan nanokapsul (cth. roti dengan nanokapsul)",
+            "Sumbangan teknologi kimia kepada manusia: bahan api, ubat-ubatan, baja dan bahan sintetik",
+            "Aktiviti 1.3 (Gallery Walk): poster tentang sumbangan ahli kimia, perkembangan teknologi kimia, kerjaya dan bahan kimia harian"
+          ]
+        },
+        {
+          "code": "1.1.4",
+          "title": "Kerjaya Berkaitan dengan Bidang Kimia",
+          "nodes": [
+            "Kebanyakan kerjaya dalam era perkembangan industri yang pesat memerlukan pengetahuan kimia",
+            "Bidang kerjaya: kosmetik, farmaseutikal, bioteknologi, nanoteknologi dan teknologi hijau",
+            "Bidang kosmetik: ahli kimia kosmetik, pakar runding kosmetik",
+            "Bidang perubatan dan farmaseutikal: ahli farmasi, doktor",
+            "Bidang teknologi hijau: ahli kimia teknologi hijau, jurutera",
+            "Aktiviti 1.4: main peranan (Role Play) kerjaya dalam bidang kimia",
+            "Situasi kerjaya: pencarian penawar demam denggi; penghasilan kelapa sawit dengan kandungan minyak tinggi"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "1.2",
+      "title": "Penyiasatan Saintifik dalam Kimia",
+      "subtopics": [
+        {
+          "code": "1.2.1",
+          "title": "Kaedah Saintifik",
+          "nodes": [
+            "Penyiasatan saintifik: kaedah saintifik digunakan bagi penyelesaian masalah dalam sains",
+            "Penyiasatan bermula dengan pemerhatian terhadap sesuatu masalah (cth. ketulan garam tidak larut)",
+            "Kaedah saintifik: kaedah sistematik yang digunakan ahli sains untuk menyelesaikan masalah",
+            "Langkah 1: membuat pemerhatian",
+            "Langkah 2: membuat inferens — kesimpulan awal berdasarkan data dan pengalaman lalu",
+            "Langkah 3: mengenal pasti masalah",
+            "Langkah 4: membuat hipotesis — penyataan umum hubungan pemboleh ubah dimanipulasikan dan bergerak balas; boleh diuji",
+            "Langkah 5: mengenal pasti pemboleh ubah — satu dimanipulasikan, satu bergerak balas, yang lain dimalarkan",
+            "Langkah 6: merancang eksperimen",
+            "Langkah 7: mengumpul data — membuat pemerhatian atau pengukuran dan merekodkan data secara teratur",
+            "Langkah 8: mentafsir data dan membuat kesimpulan — hipotesis diterima atau ditolak",
+            "Langkah 9: menulis laporan"
+          ]
+        },
+        {
+          "code": "1.2.2",
+          "title": "Eksperimen 1.1: Kesan Suhu terhadap Keterlarutan Garam",
+          "nodes": [
+            "Tujuan: mengkaji kesan suhu terhadap keterlarutan garam di dalam air",
+            "Pernyataan masalah: adakah suhu air mempengaruhi keterlarutan garam di dalam air?",
+            "Hipotesis: peningkatan suhu air akan meningkatkan kadar keterlarutan garam di dalam air",
+            "Pemboleh ubah dimanipulasikan: suhu air",
+            "Pemboleh ubah bergerak balas: keterlarutan garam di dalam air",
+            "Pemboleh ubah dimalarkan: isi padu air, jisim garam, masa",
+            "Bahan: air suling dan garam",
+            "Radas: bikar 150 cm³, silinder penyukat 100 cm³, termometer, penimbang elektronik, rod kaca, penunu Bunsen, jam randik, kasa dawai, tungku kaki tiga",
+            "Prosedur 1: sukat 50.0 cm³ air suling pada 10.0 °C ke dalam bikar",
+            "Prosedur 2: tambah 40.0 g garam dan kacau selama 2 minit dengan rod kaca",
+            "Prosedur 3: perhatikan keterlarutan garam di dalam bikar",
+            "Prosedur 4: ulang langkah 1–3 dengan air suling pada suhu 30.0 °C dan 80.0 °C",
+            "Rekod pemerhatian dalam Jadual 1.1: suhu 10.0 °C, 30.0 °C, 80.0 °C",
+            "Mentafsir data: tentukan pada suhu berapakah kesemua garam larut di dalam air",
+            "Kesimpulan: nyatakan sama ada hipotesis diterima atau ditolak; sediakan laporan lengkap"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "1.3",
+      "title": "Penggunaan, Pengurusan dan Pengendalian Radas serta Bahan Kimia",
+      "subtopics": [
+        {
+          "code": "1.3.1",
+          "title": "Alat Pelindung Diri, Peralatan Keselamatan dan Peraturan Makmal",
+          "nodes": [
+            "Makmal: tempat penting dalam pembelajaran kimia dan juga tempat yang berbahaya",
+            "Segala peraturan dan langkah keselamatan di dalam makmal perlu dipatuhi",
+            "Kaca mata keselamatan: mengelakkan debu atau percikan bahan kimia daripada terkena mata",
+            "Topeng muka: melindungi organ pernafasan daripada bahan kimia berbentuk serbuk atau wasap",
+            "Sarung tangan: melindungi tangan daripada tercedera, terkena bahan kimia atau jangkitan",
+            "Baju makmal: melindungi badan dan pakaian daripada tumpahan asid, alkali dan pelarut organik",
+            "Kasut keselamatan: melindungi kaki daripada tumpahan kimia, objek tajam atau bahan toksik",
+            "Peraturan am: jangan masuk tanpa kebenaran, jangan makan atau minum, jangan rasa atau hidu bahan kimia",
+            "Peraturan am: pakai alat pelindung diri, ikat rambut, gunakan kuantiti bahan kimia yang diperlukan sahaja",
+            "Kebuk wasap: eksperimen yang membebaskan wasap beracun, mudah terbakar atau berbau sengit",
+            "Contoh wasap berbahaya: asid sulfurik pekat, gas klorin, gas ammonia, gas bromin, alkohol, benzena",
+            "Alat pemadam kebakaran: memadamkan api semasa kebakaran berlaku di makmal",
+            "Pancuran air: membasuh dan membersihkan badan; memadamkan api pada bahagian badan",
+            "Eyewash: membasuh dan membersihkan mata apabila kemalangan berlaku",
+            "CSDS (Chemical Safety Data Sheet): helaian data maklumat bahan kimia untuk pengurusan risiko",
+            "CSDS mengandungi maklumat keracunan bahan kimia serta kaedah pengurusan, penyimpanan dan pengendalian kecemasan"
+          ]
+        },
+        {
+          "code": "1.3.2",
+          "title": "Kaedah Pengurusan dan Pengendalian Radas serta Bahan Kimia",
+          "nodes": [
+            "Kemahiran menggunakan dan mengendalikan radas serta bahan kimia penting ketika penyiasatan saintifik",
+            "Aktiviti 1.5 Stesen 1: penimbangan dan pemanasan bahan pepejal",
+            "Aktiviti 1.5 Stesen 2: penurasan dan penyulingan",
+            "Aktiviti 1.5 Stesen 3: elektrolisis, pengumpulan gas dan ujian gas",
+            "Aktiviti 1.5 Stesen 4: pentitratan",
+            "Penyimpanan bahan kimia mengikut kategori; kebanyakan bahan kimia di makmal adalah berbahaya",
+            "Logam reaktif (litium, natrium, kalium): disimpan dalam minyak parafin",
+            "Hidrokarbon dan pelarut organik: di tempat teduh, jauh daripada cahaya matahari dan sumber haba",
+            "Bahan senang terurai (asid nitrik pekat, hidrogen peroksida, argentum nitrat, bromin, klorin): botol gelap",
+            "Bahan mengakis (pH < 5 dan pH > 9): kabinet penyimpanan khas yang dikuncikan",
+            "Logam berat dan bahan toksik: bekas khas berlabel, bilik berkunci dan bebas daripada sumber haba",
+            "Pelupusan hidrogen peroksida kepekatan rendah: terus ke dalam singki makmal",
+            "Hidrogen peroksida kepekatan tinggi: cairkan dengan air, tambah natrium sulfit sebelum ke singki",
+            "Sisa pepejal seperti kaca dan getah: dibuang ke dalam bekas khas",
+            "Pelarut organik dan hidrokarbon: toksik, karsinogenik, mudah meruap dan mudah terbakar; simpan dalam bekas khas kaca atau plastik",
+            "Sisa asid kuat dan alkali kuat: masukkan ke dalam bekas bertutup yang berlabel semasa pelupusan",
+            "Logam berat dan bahan toksik: beg plastik, sejatkan larutan dalam kebuk wasap, ikat dan lupuskan mengikut prosedur",
+            "Bahan meruap (alkohol, ammonia, bromin): bekas bertutup, jauh daripada sumber cahaya dan haba",
+            "Buangan terjadual Malaysia: dilupuskan mengikut prosedur dan garis panduan Jabatan Alam Sekitar (JAS)"
+          ]
+        },
+        {
+          "code": "1.3.3",
+          "title": "Langkah Pengurusan Kemalangan di dalam Makmal",
+          "nodes": [
+            "Tumpahan bahan kimia tetap berlaku walaupun langkah keselamatan diamalkan",
+            "Langkah 1: maklumkan kemalangan kepada guru atau pembantu makmal dengan segera",
+            "Langkah 2: jadikan kawasan tumpahan sebagai kawasan larangan untuk murid",
+            "Langkah 3: sekat tumpahan daripada merebak dengan sempadan pasir",
+            "Langkah 4: bersihkan tumpahan bahan kimia",
+            "Langkah 5: lupuskan tumpahan kimia mengikut prosedur yang betul",
+            "Termometer merkuri pecah: risiko tumpahan merkuri walaupun dalam kuantiti kecil",
+            "Merkuri mudah meruap pada suhu bilik; wap merkuri menjadikan udara beracun",
+            "Jangan sentuh tumpahan merkuri kerana merkuri boleh diserap melalui kulit",
+            "Tumpahan merkuri: maklumkan guru, kawasan larangan, tabur serbuk sulfur, hubungi Jabatan Bomba dan Penyelamat",
+            "Keracunan merkuri: jauhkan diri daripada sumber merkuri dan pergi ke hospital untuk rawatan",
+            "Aktiviti 1.6 (Gallery Walk): berkomunikasi tentang langkah pengurusan kemalangan di dalam makmal"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Kimia: kajian struktur, sifat, komposisi dan interaksi antara jirim; asal perkataan Arab \"al-kimiya\"",
+        "Bahan kimia dalam kehidupan harian: makanan, perubatan, pertanian dan industri",
+        "Nanokimia: kajian bahan pada skala nano (10⁻⁹ m) — perubatan, pertanian, elektronik, tenaga",
+        "Kerjaya kimia: kosmetik, farmaseutikal, bioteknologi, nanoteknologi, teknologi hijau",
+        "Kaedah saintifik: pemerhatian → inferens → masalah → hipotesis → pemboleh ubah → eksperimen → data → tafsir → kesimpulan → laporan",
+        "Hipotesis: penyataan hubungan pemboleh ubah dimanipulasikan dan bergerak balas yang boleh diuji",
+        "Pemboleh ubah: dimanipulasikan (diubah), bergerak balas (diukur), dimalarkan (tetap)",
+        "Alat pelindung diri: kaca mata, topeng muka, sarung tangan, baju makmal, kasut keselamatan",
+        "Peralatan keselamatan: kebuk wasap, alat pemadam kebakaran, pancuran air, eyewash",
+        "Penyimpanan: logam reaktif dalam minyak parafin; bahan senang terurai dalam botol gelap; bahan mengakis dalam kabinet berkunci",
+        "Pelupusan sisa mengikut kategori; buangan terjadual ikut garis panduan JAS"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "Skala nano: 10⁻⁹ m (satu nanometer = satu persemilion meter)",
+        "Suhu eksperimen: 10.0 °C, 30.0 °C, 80.0 °C",
+        "Isi padu air suling: 50.0 cm³; jisim garam: 40.0 g",
+        "Masa mengacau: 2 minit",
+        "pH < 5: asid (mengakis); pH > 9: alkali (mengakis)",
+        "Unit S.I. asas: m, kg, s, K, A, mol, cd",
+        "CSDS — Chemical Safety Data Sheet",
+        "JAS — Jabatan Alam Sekitar (buangan terjadual)"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Eksperimen 1.1: kesan suhu terhadap keterlarutan garam dalam air",
+        "Hipotesis: peningkatan suhu air meningkatkan kadar keterlarutan garam",
+        "Pemboleh ubah: suhu (dimanipulasikan), keterlarutan garam (bergerak balas), isi padu air, jisim garam, masa (dimalarkan)",
+        "Prosedur: 50.0 cm³ air suling (10.0 °C, 30.0 °C, 80.0 °C) + 40.0 g garam, kacau 2 minit",
+        "Aktiviti 1.5: stesen penimbangan & pemanasan, penurasan & penyulingan, elektrolisis & ujian gas, pentitratan",
+        "Aktiviti 1.4: main peranan kerjaya kimia"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Kimia mengkaji jirim pada skala makro dan nano",
+        "Nanokimia menggabungkan kimia dengan fizik, biologi dan matematik",
+        "Bahan kimia lazim: pengawet, pewarna, perisa, antibiotik, baja, detergen",
+        "Litium, natrium dan kalium disimpan dalam minyak parafin",
+        "Hidrogen peroksida kepekatan tinggi dicairkan dan diuraikan dengan natrium sulfit",
+        "Tumpahan merkuri ditutup dengan serbuk sulfur dan dilaporkan kepada Bomba",
+        "Merkuri boleh diserap melalui kulit dan wapnya beracun"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Kimia — bidang ilmu sains yang mengkaji struktur, sifat, komposisi dan interaksi antara jirim",
+        "Nanokimia — kajian sintesis dan ciri bahan pada skala nano",
+        "Bahan kimia — bahan yang membentuk semua objek dan bahan di sekeliling kita",
+        "Penyiasatan saintifik — kaedah saintifik bagi penyelesaian masalah dalam sains",
+        "Inferens — kesimpulan awal berdasarkan pemerhatian dan pengalaman lalu",
+        "Hipotesis — penyataan umum hubungan dua pemboleh ubah yang boleh diuji",
+        "Pemboleh ubah dimanipulasikan — pemboleh ubah yang diubah dalam penyiasatan",
+        "Pemboleh ubah bergerak balas — pemboleh ubah yang diukur",
+        "Pemboleh ubah dimalarkan — pemboleh ubah yang dijaga tetap",
+        "Alat pelindung diri — peralatan yang dipakai untuk melindungi diri di dalam makmal",
+        "Kebuk wasap — alat untuk eksperimen yang membebaskan wasap beracun atau mudah terbakar",
+        "CSDS — helaian data keselamatan bahan kimia (Chemical Safety Data Sheet)",
+        "Minyak parafin — cecair digunakan untuk menyimpan logam reaktif",
+        "Buangan terjadual — bahan buangan yang dilupuskan mengikut peraturan tertentu"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Apakah yang dimaksudkan dengan kimia?",
+        "Senaraikan lima bahan kimia yang lazim digunakan dalam kehidupan harian dan kegunaannya.",
+        "Berikan tiga industri yang menggunakan pengetahuan kimia di Malaysia.",
+        "Senaraikan tiga alat pelindung diri dan nyatakan fungsi setiap alat.",
+        "Lengkapkan carta alir langkah-langkah kaedah saintifik.",
+        "Nyatakan langkah keselamatan untuk menangani tumpahan merkuri di dalam makmal.",
+        "Terangkan fungsi kebuk wasap, pancuran air dan baju makmal.",
+        "Bagaimanakah anda menguruskan sisa pepejal seperti kaca dan getah?",
+        "Rancangkan satu eksperimen untuk menentukan sama ada gula meningkatkan kadar pencairan ais."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Kimia: kajian struktur, sifat, komposisi dan interaksi antara jirim",
+          "Bahan kimia dalam makanan, perubatan, pertanian dan industri",
+          "Nanokimia: bahan pada skala nano (10⁻⁹ m)",
+          "Kerjaya kimia: kosmetik, farmaseutikal, bioteknologi, nanoteknologi, teknologi hijau",
+          "Kaedah saintifik: pemerhatian → inferens → masalah → hipotesis → pemboleh ubah → eksperimen → data → kesimpulan → laporan",
+          "Pemboleh ubah: dimanipulasikan, bergerak balas, dimalarkan",
+          "Alat pelindung diri: kaca mata, topeng muka, sarung tangan, baju makmal, kasut keselamatan",
+          "Peralatan keselamatan: kebuk wasap, alat pemadam kebakaran, pancuran air, eyewash"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Skala nano: 10⁻⁹ m",
+          "Suhu: 10.0 °C, 30.0 °C, 80.0 °C",
+          "Isi padu air suling: 50.0 cm³",
+          "Jisim garam: 40.0 g",
+          "Masa mengacau: 2 minit",
+          "pH < 5: asid; pH > 9: alkali",
+          "CSDS — Chemical Safety Data Sheet",
+          "JAS — Jabatan Alam Sekitar"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Eksperimen 1.1: kesan suhu terhadap keterlarutan garam",
+          "Pemboleh ubah: suhu; keterlarutan garam; isi padu air, jisim garam, masa",
+          "50.0 cm³ air suling + 40.0 g garam, kacau 2 minit",
+          "Ulang pada suhu 10.0 °C, 30.0 °C dan 80.0 °C",
+          "Aktiviti 1.5: penimbangan & pemanasan, penurasan & penyulingan, elektrolisis & ujian gas, pentitratan"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Perkataan kimia berasal daripada \"al-kimiya\"",
+          "Litium, natrium dan kalium disimpan dalam minyak parafin",
+          "Bahan senang terurai disimpan dalam botol gelap",
+          "Hidrogen peroksida kepekatan tinggi diuraikan dengan natrium sulfit",
+          "Tumpahan merkuri ditutup dengan serbuk sulfur; hubungi Bomba",
+          "Merkuri boleh diserap melalui kulit; wapnya beracun",
+          "Buangan terjadual mengikut garis panduan JAS"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Kimia — kajian struktur, sifat, komposisi dan interaksi antara jirim",
+          "Nanokimia — kajian bahan pada skala nano",
+          "Inferens — kesimpulan awal berdasarkan pemerhatian",
+          "Hipotesis — penyataan hubungan dua pemboleh ubah yang boleh diuji",
+          "Pemboleh ubah — kuantiti yang diubah, diukur atau dimalarkan",
+          "Kebuk wasap — alat untuk eksperimen yang membebaskan wasap berbahaya",
+          "CSDS — helaian data keselamatan bahan kimia",
+          "Minyak parafin — cecair untuk menyimpan logam reaktif",
+          "Eyewash — alat membasuh mata apabila kemalangan berlaku",
+          "Buangan terjadual — bahan buangan yang dilupuskan mengikut peraturan"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Apakah yang dimaksudkan dengan kimia?",
+          "Senaraikan lima bahan kimia lazim dalam kehidupan harian.",
+          "Berikan tiga industri yang menggunakan pengetahuan kimia di Malaysia.",
+          "Senaraikan tiga alat pelindung diri dan fungsinya.",
+          "Lengkapkan carta alir langkah-langkah kaedah saintifik.",
+          "Nyatakan langkah keselamatan menangani tumpahan merkuri.",
+          "Terangkan fungsi kebuk wasap, pancuran air dan baju makmal.",
+          "Bagaimanakah anda menguruskan sisa pepejal kaca dan getah?"
+        ]
+      }
+    ]
+  ]
+}

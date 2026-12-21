@@ -1,0 +1,452 @@
+{
+  "chapter": 2,
+  "slug": "bab-02-jirim-dan-struktur-atom",
+  "title": "Jirim dan Struktur Atom",
+  "subject": "Kimia Tingkatan 4 · KSSM",
+  "footer": "Sumber: Buku Teks Digital Kimia KSSM Tingkatan 4 (KPM)",
+  "root_title": "BAB 2: JIRIM DAN STRUKTUR ATOM",
+  "overview_cap": 6,
+  "sections": [
+    {
+      "code": "2.1",
+      "title": "Konsep Asas Jirim",
+      "subtopics": [
+        {
+          "code": "2.1.1",
+          "title": "Memerihal jirim",
+          "nodes": [
+            "Jirim ialah sesuatu yang mempunyai jisim dan memenuhi ruang",
+            "Jirim terdiri daripada zarah-zarah yang halus dan diskrit",
+            "Jirim boleh wujud dalam tiga keadaan: pepejal, cecair dan gas",
+            "Pelangi bukan jirim kerana tidak mempunyai jisim dan isi padu (Rajah 2.1)",
+            "Plasma ialah keadaan jirim keempat selain pepejal, cecair dan gas; plasma merupakan gas terion",
+            "Plasma jarang dijumpai di Bumi tetapi jirim paling banyak di alam semesta; kebanyakan bintang wujud dalam plasma",
+            "Jirim boleh wujud dalam bentuk unsur atau sebatian (Rajah 2.3)",
+            "Unsur terdiri daripada zarah atom atau molekul; sebatian terdiri daripada molekul atau ion",
+            "Contoh: karbon C (atom), oksigen O₂ (molekul), air H₂O (molekul), natrium klorida NaCl (ion)",
+            "Ion terbentuk melalui pemindahan elektron antara atom: atom natrium derma 1 elektron, atom klorin terima 1 elektron",
+            "Aktiviti 2.1: lukis susunan zarah dalam keadaan pepejal, cecair dan gas dalam bentuk 2D"
+          ]
+        },
+        {
+          "code": "2.1.2",
+          "title": "Menerangkan perubahan keadaan jirim",
+          "nodes": [
+            "Perubahan keadaan jirim disebabkan oleh pemanasan atau penyejukan",
+            "Penyerapan/pembebasan haba mengubah tenaga kinetik, susunan zarah dan daya tarikan antara zarah (Rajah 2.2)",
+            "Pepejal: zarah disusun padat dan teratur, tenaga kinetik rendah, daya tarikan antara zarah kuat",
+            "Cecair: zarah padat tetapi tidak teratur, tenaga kinetik lebih tinggi, daya tarikan kurang daripada pepejal",
+            "Gas: zarah berjauhan antara satu sama lain, tenaga kinetik sangat tinggi, daya tarikan lemah",
+            "Tenaga haba diserap semasa peleburan, pemejalwapan serta pendidihan/penyejatan",
+            "Tenaga haba dibebaskan semasa pembekuan, pengendapan serta kondensasi",
+            "Aiskrim dibiarkan pada suhu bilik menyerap haba dan bertukar daripada pepejal kepada cecair",
+            "Wap air kehilangan tenaga pada permukaan cermin sejuk lalu membentuk titisan air",
+            "Aktiviti 2.1: pamerkan lukisan susunan zarah 2D ketiga-tiga keadaan jirim di papan kenyataan kelas"
+          ]
+        },
+        {
+          "code": "2.1.3",
+          "title": "Menentukan takat lebur dan takat beku naftalena",
+          "nodes": [
+            "Takat lebur ialah suhu malar bahan bertukar daripada pepejal kepada cecair pada tekanan tertentu",
+            "Takat beku ialah suhu malar bahan bertukar daripada cecair kepada pepejal pada tekanan tertentu",
+            "Aktiviti 2.2: menentukan takat lebur dan takat beku naftalena, C₁₀H₈",
+            "Radas: tabung didih, bikar 250 cm³, termometer, tungku kaki tiga, penunu Bunsen, jam randik, kelalang kon",
+            "Prosedur: pemanasan secara kukus air; catat suhu dan keadaan jirim pada selang masa 30 saat",
+            "Pemanasan dicatat dari 60.0 °C hingga suhu mencapai 90.0 °C; penyejukan hingga menurun ke 60.0 °C",
+            "Penyejukan: keluarkan tabung didih, keringkan, letakkan dalam kelalang kon dan kacau berterusan",
+            "Graf pemanasan (Rajah 2.6): A–B pepejal suhu naik; B–C peleburan suhu malar; C–D cecair suhu naik",
+            "Suhu malar semasa peleburan kerana tenaga haba digunakan mengatasi daya tarikan antara zarah",
+            "Graf penyejukan (Rajah 2.7): E–F cecair suhu turun; F–G pembekuan suhu malar; G–H pepejal suhu turun",
+            "Naftalena tidak dipanaskan terus dengan api penunu Bunsen; kaedah kukus air digunakan",
+            "Asid laurik, C₁₂H₂₄O₂ daripada buah kelapa, sesuai digunakan sebagai pengganti naftalena"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.2",
+      "title": "Perkembangan Model Atom",
+      "subtopics": [
+        {
+          "code": "2.2.1",
+          "title": "Menyatakan zarah subatom dalam pelbagai atom unsur",
+          "nodes": [
+            "Atom terdiri daripada tiga jenis zarah subatom: proton, neutron dan elektron (Rajah 2.8)",
+            "Proton: simbol p, cas relatif +1, jisim relatif 1",
+            "Neutron: simbol n, cas relatif 0 (neutral), jisim relatif 1",
+            "Elektron: simbol e, cas relatif −1, jisim relatif 1/1840",
+            "Proton dan neutron terletak di dalam nukleus atom",
+            "Elektron mengorbit mengelilingi nukleus di luar nukleus",
+            "Atom neutral mempunyai bilangan elektron yang sama dengan bilangan proton",
+            "Aktiviti 2.3: banding dan bezakan jisim relatif serta cas relatif proton, elektron dan neutron"
+          ]
+        },
+        {
+          "code": "2.2.2",
+          "title": "Membanding dan membezakan jisim relatif dan cas relatif",
+          "nodes": [
+            "Proton: cas relatif +1 dan jisim relatif 1 — zarah bercas positif",
+            "Neutron: cas relatif 0 dan jisim relatif 1 — zarah neutral",
+            "Elektron: cas relatif −1 dan jisim relatif 1/1840 — jisim jauh lebih kecil",
+            "Proton dan neutron mempunyai jisim relatif yang sama, iaitu 1",
+            "Cas relatif proton dan elektron sama besar tetapi bertentangan tanda: +1 dan −1",
+            "Elektron mempunyai cas relatif negatif manakala proton cas relatif positif",
+            "Aktiviti 2.3: tonton klip video zarah subatom dan persembahkan perbandingan secara grafik"
+          ]
+        },
+        {
+          "code": "2.2.3",
+          "title": "Membuat urutan model struktur atom",
+          "nodes": [
+            "Kajian atom bermula dengan teori Democritus, ahli falsafah Yunani, kira-kira 500 SM",
+            "Model Dalton (1766–1844): jirim terdiri daripada zarah yang dipanggil atom",
+            "Dalton: atom ialah jasad berbentuk sfera kecil yang tidak boleh dicipta, dimusnahkan atau dibahagi lagi",
+            "Dalton: unsur yang sama mempunyai atom yang sama",
+            "Model Thomson (1856–1940): menemui zarah bercas negatif elektron; atom sfera bercas positif dengan elektron",
+            "Model Rutherford (1871–1937): nukleus sebagai pusat atom dan menemui proton; hampir seluruh jisim atom bertumpu di nukleus",
+            "Rutherford: elektron bergerak di luar nukleus",
+            "Model Bohr (1885–1962): elektron bergerak di dalam petala di sekeliling nukleus",
+            "Model Chadwick (1891–1974): menemui neutron di dalam nukleus; neutron menyumbang hampir separuh jisim atom",
+            "Urutan perkembangan: Dalton → Thomson → Rutherford → Bohr → Chadwick",
+            "Aktiviti 2.4: main peranan (Role Play) tentang perkembangan model struktur atom",
+            "Uji Diri 2.2: kenal pasti zarah subatom pada nukleus atom nitrogen dan bandingkan cas/jisim relatif (Rajah 2.10)"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.3",
+      "title": "Struktur Atom",
+      "subtopics": [
+        {
+          "code": "2.3.1",
+          "title": "Mendefinisi nombor proton dan nombor nukleon",
+          "nodes": [
+            "Nombor proton ialah bilangan proton di dalam nukleus sesuatu atom",
+            "Nombor nukleon ialah jumlah bilangan proton dan neutron di dalam nukleus sesuatu atom",
+            "Nombor nukleon = bilangan proton + bilangan neutron",
+            "Nombor nukleon = nombor proton + bilangan neutron",
+            "Jadual 2.1: oksigen 8 proton dan 8 neutron → nombor proton 8, nombor nukleon 16",
+            "Jadual 2.1: natrium 11 proton dan 12 neutron → 11 dan 23",
+            "Jadual 2.1: klorin 17 proton dan 18 neutron → 17 dan 35",
+            "Atom unsur yang berlainan mempunyai nombor proton yang berlainan",
+            "Contoh: natrium mempunyai nombor proton 11 dan klorin mempunyai nombor proton 17"
+          ]
+        },
+        {
+          "code": "2.3.2",
+          "title": "Menentukan nombor nukleon, nombor proton dan bilangan elektron",
+          "nodes": [
+            "Atom neutral: bilangan elektron = bilangan proton, contohnya oksigen mempunyai 8 proton dan 8 elektron",
+            "Contoh 1: aluminium 13 proton dan 14 neutron → nombor proton 13, nombor nukleon 27",
+            "Contoh 2: kalium nombor nukleon 39 dan 19 proton → 19 elektron dan 20 neutron",
+            "Bilangan neutron = nombor nukleon − bilangan proton",
+            "Jadual 2.2: atom klorin Cl — 17 proton, 18 neutron, 17 elektron",
+            "Jadual 2.2: ion klorida Cl⁻ — 17 proton, 18 neutron, 18 elektron",
+            "Semasa pembentukan ion, bilangan proton dan neutron di dalam nukleus tidak berubah",
+            "Bilangan elektron bertambah semasa pembentukan anion dan berkurang semasa pembentukan kation"
+          ]
+        },
+        {
+          "code": "2.3.3",
+          "title": "Menulis perwakilan piawai bagi atom",
+          "nodes": [
+            "Perwakilan piawai atom (Rajah 2.11): A = nombor nukleon, Z = nombor proton, X = simbol unsur",
+            "Contoh: ¹²₆C — simbol unsur karbon C, nombor nukleon 12, nombor proton 6",
+            "Atom natrium mengandungi 11 proton dan 12 neutron dalam nukleus",
+            "Perwakilan piawai atom natrium ialah ²³₁₁Na",
+            "Aktiviti 2.5: menjawab soalan kod misteri bagi perwakilan piawai atom",
+            "Fluorin: nombor nukleon 19 dan nombor proton 9 → 9 elektron dan 10 neutron",
+            "Atom oksigen ¹⁶₈O menerima 2 elektron untuk membentuk ion oksida O²⁻",
+            "Atom kalsium 20 proton dan nombor nukleon 40 → ion Ca²⁺ mempunyai 20 neutron"
+          ]
+        },
+        {
+          "code": "2.3.4",
+          "title": "Membina rajah struktur atom dan susunan elektron",
+          "nodes": [
+            "Elektron mengorbit mengelilingi nukleus pada petala; isi petala terdekat dengan nukleus dahulu",
+            "Petala pertama maksimum 2 elektron, petala kedua 8 elektron, petala ketiga 8 elektron",
+            "Petala ketiga boleh dipenuhi dengan 18 elektron bagi unsur nombor proton melebihi 20",
+            "Aluminium mempunyai 13 elektron: susunan elektron 2.8.3",
+            "Petala terluar yang diisi elektron ialah petala valens; elektronnya dikenali sebagai elektron valens",
+            "Aluminium mempunyai bilangan elektron valens = 3",
+            "Sifat kimia sesuatu unsur bergantung kepada bilangan elektron valens pada atom",
+            "Unsur yang mempunyai bilangan elektron valens yang sama mempunyai sifat kimia yang sama",
+            "Rajah susunan elektron menunjukkan nukleus dan susunan elektron (Rajah 2.13 aluminium)",
+            "Rajah struktur atom menunjukkan proton dan neutron dalam nukleus serta susunan elektron (Rajah 2.14: 13 p, 14 n)",
+            "Aktiviti 2.6: tulis susunan elektron dan lukis rajah struktur atom bagi 20 unsur pertama",
+            "Aktiviti 2.7: hasilkan model struktur atom menggunakan barang kitar semula"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.4",
+      "title": "Isotop dan Penggunaannya",
+      "subtopics": [
+        {
+          "code": "2.4.1",
+          "title": "Mendeduksi maksud isotop",
+          "nodes": [
+            "Tiga atom hidrogen (Rajah 2.15): ¹₁H, ²₁H dan ³₁H mempunyai nombor proton sama tetapi nombor nukleon berbeza",
+            "Isotop ialah atom-atom bagi unsur yang sama dengan bilangan proton yang sama tetapi bilangan neutron yang berbeza",
+            "Klorin mempunyai dua isotop, iaitu klorin-35 dan klorin-37",
+            "Jadual 2.4: klorin-35 — 17 proton, 18 neutron, 17 elektron",
+            "Jadual 2.4: klorin-37 — 17 proton, 20 neutron, 17 elektron",
+            "Atom klorin-35 dan klorin-37 mempunyai jisim yang tidak sama kerana bilangan neutron berbeza",
+            "Atom klorin dengan nombor nukleon 35 boleh diwakili sebagai Cl-35, ³⁵₁₇Cl atau ³⁵Cl",
+            "Aktiviti 2.8: banding dan bezakan proton, elektron dan neutron dalam isotop silikon, magnesium dan fosforus",
+            "Contoh isotop dalam Aktiviti 2.8: ²⁸₁₄Si, ²⁹₁₄Si, ³⁰₁₄Si; ²⁴₁₂Mg, ²⁵₁₂Mg, ²⁶₁₂Mg; ³¹₁₅P dan ³²₁₅P"
+          ]
+        },
+        {
+          "code": "2.4.2",
+          "title": "Menghitung jisim atom relatif bagi isotop",
+          "nodes": [
+            "Kebanyakan unsur wujud secara semula jadi dalam dua atau lebih isotop",
+            "Kelimpahan semula jadi ialah peratusan isotop yang wujud dalam suatu sampel semula jadi unsur",
+            "Jisim atom relatif = Σ(% isotop × jisim isotop) ÷ 100",
+            "Jisim atom relatif unsur bergantung kepada kelimpahan semula jadi isotopnya",
+            "Contoh 3: klorin terdiri daripada ³⁵Cl (75%) dan ³⁷Cl (25%)",
+            "Jisim atom relatif klorin = [(75 × 35) + (25 × 37)] ÷ 100 = 35.5",
+            "Uji Diri 2.4: magnesium 79.0% ²⁴Mg, 10.0% ²⁵Mg dan 11.0% ²⁶Mg — hitung jisim atom relatif magnesium"
+          ]
+        },
+        {
+          "code": "2.4.3",
+          "title": "Mewajarkan penggunaan isotop dalam pelbagai bidang",
+          "nodes": [
+            "Perubatan: kobalt-60 dalam radioterapi membunuh sel kanser tanpa pembedahan dan mensterilkan alat perubatan",
+            "Perubatan: iodin-131 untuk rawatan penyakit tiroid seperti hipertiroidisme dan kanser tiroid",
+            "Pertanian: fosforus-32 digunakan untuk mengkaji metabolisme tumbuhan",
+            "Nuklear: uranium-235 dalam penjana kuasa nuklear untuk menjana kuasa elektrik",
+            "Arkeologi: karbon-14 untuk menganggar umur bahan artifak atau fosil",
+            "Arkeologi: plumbum-210 untuk menetapkan umur lapisan pasir dan tanah sehingga 80 tahun",
+            "Industri: hidrogen-3 sebagai pengesan mengkaji kumbahan dan bahan buangan cecair",
+            "Kejuruteraan: natrium-24 untuk mengesan kebocoran paip bawah tanah",
+            "Radioisotop ialah isotop yang mempamerkan keradioaktifan; digunakan sebagai penyurih dalam imbasan PET-CT",
+            "Penggunaan isotop mendatangkan kesan positif dan juga kesan negatif terhadap alam sekitar dan masyarakat",
+            "Aktiviti 2.9: forum isu penggunaan isotop dengan peranan ahli kimia, ahli perubatan dan pihak penguat kuasa"
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "title": "Inti Pati",
+      "nodes": [
+        "Jirim: mempunyai jisim dan memenuhi ruang; terdiri daripada zarah halus dan diskrit; pepejal, cecair, gas (plasma = keadaan keempat)",
+        "Peleburan, pemejalwapan dan pendidihan menyerap haba; pembekuan, pengendapan dan kondensasi membebaskan haba",
+        "Perubahan keadaan mengubah tenaga kinetik, susunan zarah dan daya tarikan antara zarah",
+        "Takat lebur dan takat beku naftalena C₁₀H₈ ditentukan melalui graf suhu melawan masa (suhu malar semasa perubahan keadaan)",
+        "Zarah subatom: proton (+1, jisim 1), neutron (0, jisim 1), elektron (−1, jisim 1/1840)",
+        "Model atom: Dalton → Thomson → Rutherford → Bohr → Chadwick (Democritus, ~500 SM)",
+        "Nombor proton = bilangan proton; nombor nukleon = proton + neutron; bilangan elektron = bilangan proton",
+        "Perwakilan piawai ᴬ_Z X: A nombor nukleon, Z nombor proton, X simbol unsur",
+        "Susunan elektron petala pertama 2, kedua 8, ketiga 8 (unsur nombor proton 1–20); petala valens menentukan sifat kimia",
+        "Isotop: unsur sama, proton sama, neutron berbeza (cth. klorin-35 dan klorin-37)",
+        "Jisim atom relatif = Σ(% isotop × jisim isotop) ÷ 100 (contoh klorin = 35.5)",
+        "Penggunaan isotop: perubatan, pertanian, nuklear, arkeologi, industri dan kejuruteraan"
+      ]
+    },
+    {
+      "title": "Rumus & Unit",
+      "nodes": [
+        "Nombor nukleon = bilangan proton + bilangan neutron",
+        "Nombor nukleon = nombor proton + bilangan neutron",
+        "Bilangan neutron = nombor nukleon − bilangan proton",
+        "Bilangan elektron = bilangan proton (atom neutral)",
+        "Jisim atom relatif = Σ(% isotop × jisim isotop) ÷ 100",
+        "Perwakilan piawai: ᴬ_Z X — A = nombor nukleon, Z = nombor proton",
+        "Petala: 2, 8, 8 elektron (nombor proton 1–20); petala ketiga maksimum 18 elektron jika > 20",
+        "Proton: cas +1, jisim 1; neutron: cas 0, jisim 1; elektron: cas −1, jisim 1/1840",
+        "Naftalena C₁₀H₈; asid laurik C₁₂H₂₄O₂; takat lebur asid laurik 43.0 °C",
+        "Suhu eksperimen naftalena: 60.0 °C → 90.0 °C dan turun semula ke 60.0 °C, selang 30 saat",
+        "Contoh: aluminium 13 p + 14 n → nombor nukleon 27; kalium 39 − 19 = 20 neutron",
+        "Jisim atom relatif klorin = [(75 × 35) + (25 × 37)] ÷ 100 = 35.5",
+        "Plumbum-210: menetapkan umur lapisan pasir dan tanah sehingga 80 tahun"
+      ]
+    },
+    {
+      "title": "Eksperimen & Amali",
+      "nodes": [
+        "Aktiviti 2.1: lukis susunan zarah pepejal, cecair dan gas dalam bentuk 2D",
+        "Aktiviti 2.2: tentukan takat lebur dan takat beku naftalena C₁₀H₈ secara kukus air",
+        "Aktiviti 2.2: catat suhu pada selang 30 saat dari 60.0 °C hingga 90.0 °C, kemudian sejukkan hingga 60.0 °C",
+        "Graf: labelkan keadaan jirim dan tentukan takat lebur serta takat beku daripada graf pemanasan/penyejukan",
+        "Aktiviti 2.3: banding dan bezakan jisim relatif serta cas relatif zarah subatom",
+        "Aktiviti 2.4: main peranan (Role Play) perkembangan model struktur atom — Dalton hingga Chadwick",
+        "Aktiviti 2.5: cari kod misteri melalui soalan perwakilan piawai atom",
+        "Aktiviti 2.6: tulis susunan elektron dan lukis rajah struktur atom bagi 20 unsur pertama",
+        "Aktiviti 2.7: hasilkan model struktur atom menggunakan barang kitar semula",
+        "Aktiviti 2.8: mengitlak maksud isotop daripada isotop silikon, magnesium dan fosforus",
+        "Aktiviti 2.9: forum isu penggunaan isotop (kesan positif dan negatif)"
+      ]
+    },
+    {
+      "title": "Fakta Pantas",
+      "nodes": [
+        "Pelangi bukan jirim kerana tiada jisim dan isi padu",
+        "Plasma: keadaan jirim keempat, gas terion, paling banyak di alam semesta; kebanyakan bintang berbentuk plasma",
+        "Unsur: atom (karbon) atau molekul (O₂); sebatian: molekul (H₂O) atau ion (NaCl)",
+        "Naftalena dipanaskan secara kukus air, bukan terus dengan api Bunsen",
+        "Asid laurik C₁₂H₂₄O₂ daripada buah kelapa — pengganti naftalena; takat lebur 43.0 °C",
+        "Elektron hampir tiada jisim: jisim relatif 1/1840 berbanding proton dan neutron (1)",
+        "Urutan model atom: Dalton → Thomson → Rutherford → Bohr → Chadwick",
+        "Atom klorin dan ion klorida: proton serta neutron kekal 17 dan 18; elektron 17 → 18",
+        "Aluminium: susunan elektron 2.8.3, bilangan elektron valens 3",
+        "Klorin-35 (18 neutron) dan klorin-37 (20 neutron) — jisim berbeza, proton tetap 17",
+        "Jisim atom relatif klorin 35.5; magnesium: 79.0% ²⁴Mg, 10.0% ²⁵Mg, 11.0% ²⁶Mg",
+        "Kobalt-60 untuk radioterapi kanser; uranium-235 untuk penjana kuasa nuklear"
+      ]
+    },
+    {
+      "title": "Glosari",
+      "nodes": [
+        "Jirim — sesuatu yang mempunyai jisim dan memenuhi ruang",
+        "Unsur — jirim yang terdiri daripada zarah atom atau molekul",
+        "Sebatian — jirim yang terdiri daripada molekul atau ion",
+        "Ion — zarah bercas yang terbentuk melalui pemindahan elektron antara atom",
+        "Takat lebur — suhu malar bahan bertukar daripada pepejal kepada cecair",
+        "Takat beku — suhu malar bahan bertukar daripada cecair kepada pepejal",
+        "Zarah subatom — proton, neutron dan elektron yang membentuk atom",
+        "Nombor proton — bilangan proton di dalam nukleus sesuatu atom",
+        "Nombor nukleon — jumlah bilangan proton dan neutron di dalam nukleus",
+        "Petala — lapisan tempat elektron mengorbit mengelilingi nukleus",
+        "Elektron valens — elektron pada petala terluar yang diisi; menentukan sifat kimia unsur",
+        "Isotop — atom unsur sama dengan bilangan proton sama tetapi bilangan neutron berbeza",
+        "Kelimpahan semula jadi — peratusan isotop dalam sampel semula jadi unsur",
+        "Jisim atom relatif — jisim isotop purata bagi unsur berdasarkan kelimpahan semula jadi"
+      ]
+    },
+    {
+      "title": "Soalan Ulang Kaji",
+      "nodes": [
+        "Apakah yang dimaksudkan dengan jirim? Mengapakah pelangi bukan jirim?",
+        "Nyatakan tiga keadaan jirim dan ciri susunan zarah serta tenaga kinetik setiap keadaan.",
+        "Terangkan mengapa suhu malar semasa peleburan dan pembekuan naftalena berlaku.",
+        "Nyatakan perbezaan jisim relatif dan cas relatif proton, elektron dan neutron.",
+        "Susunkan model struktur atom Dalton, Thomson, Rutherford, Bohr dan Chadwick mengikut urutan.",
+        "Apakah nombor proton dan nombor nukleon bagi atom yang mempunyai 13 proton dan 14 neutron?",
+        "Tulis perwakilan piawai bagi atom yang mengandungi 11 proton dan 12 neutron.",
+        "Tulis susunan elektron dan lukis rajah struktur atom aluminium.",
+        "Nyatakan definisi isotop dan bandingkan klorin-35 dengan klorin-37.",
+        "Hitungkan jisim atom relatif magnesium (79.0% ²⁴Mg, 10.0% ²⁵Mg dan 11.0% ²⁶Mg).",
+        "Isotop manakah sesuai digunakan untuk merawat kanser? Huraikan kesan positif dan negatif penggunaannya.",
+        "Kelaskan bahan A hingga E mengikut keadaan jirim pada suhu bilik berdasarkan takat lebur dan takat didihnya."
+      ]
+    }
+  ],
+  "revision_columns": [
+    [
+      {
+        "title": "Inti Pati",
+        "color": "#2B5FA3",
+        "style": "ul",
+        "items": [
+          "Jirim: mempunyai jisim dan memenuhi ruang; zarah halus dan diskrit; pepejal, cecair, gas (plasma keempat)",
+          "Peleburan, pemejalwapan, pendidihan serap haba; pembekuan, pengendapan, kondensasi bebaskan haba",
+          "Takat lebur/takat beku naftalena C₁₀H₈: suhu malar pada graf suhu melawan masa",
+          "Zarah subatom: proton (+1, 1), neutron (0, 1), elektron (−1, 1/1840)",
+          "Model atom: Dalton → Thomson → Rutherford → Bohr → Chadwick",
+          "Nombor nukleon = proton + neutron; elektron = proton (atom neutral)",
+          "Susunan elektron 2, 8, 8 (unsur p 1–20); petala valens tentukan sifat kimia",
+          "Isotop: proton sama, neutron berbeza; jisim atom relatif = Σ(% isotop × jisim) ÷ 100"
+        ]
+      },
+      {
+        "title": "Rumus & Unit",
+        "color": "#B4531F",
+        "style": "ul",
+        "items": [
+          "Nombor nukleon = bilangan proton + bilangan neutron",
+          "Bilangan neutron = nombor nukleon − bilangan proton",
+          "Bilangan elektron = bilangan proton (neutral)",
+          "Jisim atom relatif = Σ(% isotop × jisim isotop) ÷ 100",
+          "Perwakilan piawai ᴬ_Z X: A nombor nukleon, Z nombor proton",
+          "Petala: 2, 8, 8; petala ketiga maks 18 jika nombor proton > 20",
+          "Proton: cas +1, jisim 1; neutron: cas 0, jisim 1; elektron: cas −1, jisim 1/1840",
+          "Naftalena C₁₀H₈; asid laurik C₁₂H₂₄O₂ (takat lebur 43.0 °C)",
+          "Naftalena: 60.0 °C → 90.0 °C → 60.0 °C, selang 30 saat",
+          "Jisim atom relatif klorin = 35.5"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Eksperimen & Amali",
+        "color": "#2E6B4F",
+        "style": "ul",
+        "items": [
+          "Aktiviti 2.1: lukis susunan zarah 2D pepejal, cecair, gas",
+          "Aktiviti 2.2: takat lebur/beku naftalena secara kukus air",
+          "Rekod suhu setiap 30 saat; label keadaan jirim pada graf",
+          "Aktiviti 2.3: banding jisim dan cas relatif zarah subatom",
+          "Aktiviti 2.4: Role Play model atom Dalton hingga Chadwick",
+          "Aktiviti 2.5: cari kod misteri perwakilan piawai atom",
+          "Aktiviti 2.6: susunan elektron + rajah struktur 20 unsur",
+          "Aktiviti 2.7: model struktur atom daripada barang kitar semula",
+          "Aktiviti 2.8: mengitlak maksud isotop (Si, Mg, P)",
+          "Aktiviti 2.9: forum isu penggunaan isotop"
+        ]
+      },
+      {
+        "title": "Fakta Pantas",
+        "color": "#8A6A12",
+        "style": "ul",
+        "items": [
+          "Pelangi bukan jirim — tiada jisim dan isi padu",
+          "Plasma: gas terion, paling banyak di alam semesta",
+          "Naftalena dipanaskan secara kukus air, bukan api terus",
+          "Asid laurik C₁₂H₂₄O₂ — pengganti naftalena, takat lebur 43.0 °C",
+          "Elektron jisim relatif 1/1840; proton dan neutron 1",
+          "Cl dan Cl⁻: proton/neutron kekal 17/18; elektron 17 → 18",
+          "Aluminium: susunan elektron 2.8.3, elektron valens 3",
+          "Klorin-35 (18 n) dan klorin-37 (20 n), proton tetap 17",
+          "Kobalt-60: radioterapi kanser; uranium-235: kuasa nuklear",
+          "Plumbum-210: umur lapisan pasir dan tanah sehingga 80 tahun"
+        ]
+      }
+    ],
+    [
+      {
+        "title": "Glosari",
+        "color": "#8B3A6B",
+        "style": "gloss",
+        "items": [
+          "Jirim — mempunyai jisim dan memenuhi ruang",
+          "Plasma — keadaan jirim keempat, gas terion",
+          "Ion — zarah bercas daripada pemindahan elektron",
+          "Takat lebur — suhu malar pepejal → cecair",
+          "Takat beku — suhu malar cecair → pepejal",
+          "Nombor proton — bilangan proton dalam nukleus",
+          "Nombor nukleon — jumlah proton dan neutron",
+          "Elektron valens — elektron petala terluar",
+          "Isotop — proton sama, neutron berbeza",
+          "Kelimpahan semula jadi — peratusan isotop dalam sampel",
+          "Radioisotop — isotop yang mempamerkan keradioaktifan"
+        ]
+      },
+      {
+        "title": "Soalan Ulang Kaji",
+        "color": "#9A3B3B",
+        "style": "ol",
+        "items": [
+          "Apakah maksud jirim? Mengapakah pelangi bukan jirim?",
+          "Terangkan ciri susunan zarah pepejal, cecair dan gas.",
+          "Mengapakah suhu malar semasa peleburan naftalena?",
+          "Bandingkan jisim relatif dan cas relatif proton, elektron, neutron.",
+          "Susunkan model atom: Dalton, Thomson, Rutherford, Bohr, Chadwick.",
+          "Aluminium: 13 proton, 14 neutron — berapa nombor nukleon?",
+          "Tulis perwakilan piawai bagi atom 11 proton dan 12 neutron.",
+          "Tulis susunan elektron dan rajah struktur atom aluminium.",
+          "Nyatakan definisi isotop; bandingkan klorin-35 dan klorin-37.",
+          "Hitung jisim atom relatif magnesium (79.0% ²⁴Mg, 10.0% ²⁵Mg, 11.0% ²⁶Mg)."
+        ]
+      }
+    ]
+  ]
+}
